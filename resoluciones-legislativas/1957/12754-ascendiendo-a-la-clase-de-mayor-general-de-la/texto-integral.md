@@ -1,0 +1,37 @@
+RESOLUCION LEGISLATIVA
+N* 12754
+
+Ascendiendo a la clase de Mayor Gene-
+
+ral de la Fuerza Aérea del Perú, al Co-
+
+ronel de la misma arma, don Angel Santa María Raygada.
+
+Lima, 31 de enero de 1957.
+
+Señor:
+
+El Congreso, en vista de la propuesta del Poder Ejecutivo y en ejercicio de las atribuciones que le confiere el inciso 13% del artículo 123% de la Constitución del Estado, ha resuelto ascender a la Clase de Mayor General de la Fuerza Aérea del Perú, al Coronel de la misma Arma, don Angel Santa María Raygada.
+
+Lo comunicamos a usted para su Conocimiento y demás fines.
+
+Dios guarde a Ud.
+
+RAUL PORRAS BARRENECHEA,
+Primer Vice-Presidente del Senado.
+
+CARLOS A. LEDGARD, Presidente de la Cámara de Diputados.
+
+E. MARTINELLI TIZON, Senador Secretario.
+
+ERNESTO GUZMAN, Diputado Secretario.
+
+Al Señor Presidente Constitucional de la República.
+
+Lima, primero de febrero de mil novecientos cincuentisiete.
+
+Cúmplase, comuníquese, regístrese, publíquese y archívese.
+
+MANUEL PRADO.
+
+MANUEL P. GARCIA.
