@@ -1,0 +1,20 @@
+# Firma
+
+Por tanto: no habiendo sido promulgada oportunamente por el Poder Ejecutivo, en observancia de lo dispuesto en el artículo 129? de la Constitución, mando se publique y se comunique al Ministerio de Gobierno y Policía, para su cumplimiento.
+
+Casa del Congreso, en Lima, a los veinticuatro días del mes de noviembre de mil novecientos cincuentinueve.
+
+ENRIQUE MARTINELII TIZON,
+Presidente del Congreso.
+
+ENRIQUE VERDEGUER, Senador Secretario del Congreso.
+
+MANUEL B. MONTESINOS, Diputado Secretario del Congreso.
+
+Lima, 10 de Diciembre de 1959.
+
+Cúmplase, comuníquese, regístrese,
+
+publíquese y archívese.
+
+CARLOS CARRILLO SMITH.
