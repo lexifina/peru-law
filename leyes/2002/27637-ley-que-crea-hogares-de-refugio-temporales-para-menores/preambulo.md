@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 27637
+
+CARLOS FERRERO
+Presidente del Congreso de la República POR CUANTO:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY QUE CREA HOGARES DE REFUGIO
+
+TEMPORALES PARA MENORES VÍCTIMAS
+DE VIOLACIÓN SEXUAL
