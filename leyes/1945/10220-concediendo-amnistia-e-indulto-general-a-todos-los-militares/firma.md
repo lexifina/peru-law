@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiocho días del mes de julio de mil novecientos cuarenta y
+
+cinco.
+
+J. L. BUSTAMANTE.
+
+Rafael Belaunde.
