@@ -1,0 +1,13 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla, Lima, 25 de Setiembre de 1984
+
+FERNANDO BELAUNDE TERRY
+
+LUIS PERCOVICH ROCA
+
+MAX ARIAS SCHREIBER PEZET
+
+EEAAAEFA FERRERA EA
