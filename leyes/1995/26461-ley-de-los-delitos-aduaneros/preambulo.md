@@ -1,0 +1,12 @@
+# Preámbulo
+
+Ley N° 26461 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso Constituyente Democrático ha dado la Ley siguiente:
+
+TITULO I
+DE LOS DELITOS ADUANEROS
+
+CAPITULO I
+
+DELITO DE CONTRABANDO
