@@ -1,0 +1,11 @@
+# Preámbulo
+
+Ley N° 26937 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPUBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE CONTEMPLA EL LIBRE EJERCICIO DE LA ACTIVIDAD PERIODISTICA
