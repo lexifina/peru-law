@@ -1,0 +1,1 @@
+EN TESTIMONIO DE LO CUAL, los infrascritos Plenipotenciarios, debidamente autorizados, suscriben el presente Tratado. HECHO en Washington, el primer día del mes de diciembre de mil novecientos cincuenta y nueve.
