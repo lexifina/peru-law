@@ -1,0 +1,24 @@
+# Preámbulo
+
+DECRETO LEY N? 25927
+EL PRESIDENTE DE LA REPUBLICA
+POR CUANTO:
+
+El Gobierno de Emergencia y Reconstruccion Nacional;
+
+Con el voto aprobatorio del Consejo de MinisrO8;
+
+Ha dado el Decreto Ley siguiente:
+
+LEY ORGANICA DEL MINISTERIO DE
+
+TRABAJO Y PROMOCION SOCIAL
+
+TITULO I
+
+DE LOS SECTORES DE TRABAJO Y
+DE PROMOCION SOCIAL
+
+CAPITULOI
+
+CONTENIDO Y ALCANCE
