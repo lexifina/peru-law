@@ -1,0 +1,6 @@
+# Decreto Ley N° 25805, Exceptúan a la Contraloría General de la República de prohibiciones contenidas en la Ley N° 25388
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/25805.pdf>
+- Date: 1992-10-31 (día siguiente de su publicación en el diario oficial El Peruano (1992-10-30), según su propio texto: "entrará en vigencia al día siguiente de su publicación en el Diario Oficial "El Peruano"")
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 4
