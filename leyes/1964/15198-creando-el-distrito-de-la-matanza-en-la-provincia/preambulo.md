@@ -1,0 +1,15 @@
+# Preámbulo
+
+LEY N* 15198
+
+Creando el Distrito de La Matanza, en la Provincia de Morropón.
+
+EL PRESIDENTE DE LA REPUBLICA.
+
+POR CUANTO:
+
+El Congreso ha dado la ley siguiente:
+
+EL CONGRESO DE LA REPUBLICA PERUANA
+
+Ha dado la ley siguiente:
