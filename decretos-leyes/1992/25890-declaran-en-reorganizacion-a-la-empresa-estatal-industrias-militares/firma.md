@@ -1,0 +1,80 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los dieciocho días del mes de noviembre de mil novecientos noventidós.,
+
+ALBERTO FUJIMORI FUJIMORI
+
+Presidente Constitucional de la República
+
+OSCAR DE LA PUENTE RAYGADA
+
+Presidente del Consejo de Ministros y Ministro de Relaciones Exteriores
+
+VICTOR MALCA VILLANUEVA
+
+Ministro de Defensa
+
+CARLOS BOLONA BEHR
+
+Ministro de Economía y Finanzas
+
+JUAN BRIONES DAVILA
+
+Ministro del Interior
+
+FERNANDO VEGA SANTA GADEA
+Ministro de Justicia
+
+VICTOR PAREDES GUERRA
+
+Ministro de Salud
+
+ABSALON VASQUEZ VILLANUEVA
+Ministro de Agricultura
+
+JORGE C 'T DICKMANN
+
+Ministro de Industria, Turismo, Integración y Negociaciones Comerciales Internacionales
+
+DANIEL HOKAMA TOKASHIKI
+
+Ministro de Energía Minas
+
+AUGUSTO ANT NTOLI VASQUEZ
+
+Ministro de Trabajo y Promoción Social
+
+ALFREDO ROSS ANTEZANA
+
+Ministro de Transportes, Comunicaciones, Vi.
+
+vienda y Construcción
+
+JAIME SOBERO TAIRA
+
+Ministro de Pesquería
+
+ALBERTO VARILLAS MONTENEGRO
+Ministro de Educación
+
+MAXIMO MANUEL VARA OCHOA
+
+Ministro de la Presidencia
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Lima, 26 de noviembre de 1992
+
+ALBERTO FUJIMORI FUJIMORI
+
+Presidente Constitucional de la República
+
+OSCAR DE LA PUENTE RAYGADA
+
+Presidente del Consejo de Ministros y Ministro de Relaciones Exteriores
+
+"VICTOR MALCA VILLANUEYA
+
+Ministro de Defensa
