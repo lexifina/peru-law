@@ -1,0 +1,17 @@
+# Preámbulo
+
+LEY N9 14996
+
+Creando el Distrito de Marcabamba, en la Provincia de Parinacochas.
+
+EL PRESIDENTE DE LA REPUBLICA.
+
+POR CUANTO:
+
+El Congreso ha dado la ley siguiente:
+
+EL CONGRESO DE LA REPUBLICA
+
+PERUANA.
+
+Ha dado la ley siguiente:
