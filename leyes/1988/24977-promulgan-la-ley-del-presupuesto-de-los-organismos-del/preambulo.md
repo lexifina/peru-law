@@ -1,0 +1,19 @@
+# Preámbulo
+
+LEY N+24977
+
+EL PRESIDENTE DE LA REPUBLICA
+POR CUANTO:
+
+EL CONGRESO HA DADO LA LEY
+
+SIGUIENTE:
+
+El Congreso de la República del Perú;
+
+Ha dado la ley siguiente:
+
+CAPTIULO 1
+
+FINALIDAD, AMBITO Y ESTRUCTURA
+PRESUPUESTARIA
