@@ -1,0 +1,15 @@
+# Preámbulo
+
+DECRETO LEY No, 18169 EL PRESIDENTE DE LA REPUBLICA
+
+POR CUANTO:
+
+El Gobierno Revolucionario ha dado el Decreto-Ley siguiente:
+
+EL GOBIERNO REVOLUCIONARIO;
+
+En uso de las facultades de que está investido; y
+
+Con el voto aprobatorio del Consejo de Ministros;
+
+Ha dado el Decreto-Ley siguiente:
