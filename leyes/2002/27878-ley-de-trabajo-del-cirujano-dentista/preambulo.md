@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 27878 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY DE TRABAJO DEL CIRUJANO DENTISTA
+
+TÍTULO I
+DE LA PROFESIÓN DEL CIRUJANO DENTISTA
