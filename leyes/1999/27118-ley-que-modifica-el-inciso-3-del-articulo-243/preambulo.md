@@ -1,0 +1,13 @@
+# Preámbulo
+
+### LEY Nº 27118
+
+RICARDO MARCENARO FRERS Presidente a.i. del Congreso de la República;
+
+POR CUANTO:
+
+EL CONGRESO DE LA REPUBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA EL INCISO 3 DEL ARTICULO 243 Y EL ARTICULO 248 DEL CODIGO CIVIL
