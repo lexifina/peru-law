@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 27285 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY DE DEMARCACIÓN TERRITORIAL
+DE LA PROVINCIA DE MANU,
+
+DEPARTAMENTO DE MADRE DE DIOS
