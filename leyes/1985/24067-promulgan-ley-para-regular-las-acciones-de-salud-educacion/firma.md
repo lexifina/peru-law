@@ -1,0 +1,15 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Lima, 11 de Enero de 1985.
+
+FERNANDO BELAUNDE TERRY
+
+ANDRES CARDO FRANCO,
+
+JUAN FRANCO PONCE
+
+JOAQUIN LEGUIA GALVEZ.
