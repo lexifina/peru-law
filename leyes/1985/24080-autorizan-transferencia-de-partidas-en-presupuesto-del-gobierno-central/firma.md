@@ -1,0 +1,13 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla,
+
+Lima, 16 de Enero de 1985.
+
+FERNANDO BELAUNDE TERRY.
+
+GUILLERMO GARRIDO LECCA ALVAREZ
+
+CALDERON.
