@@ -1,0 +1,29 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Lima, 7 de Junio de 1977,
+
+General de División EP. FRANCISCO MORALES RBERMUDEZ CERRUTTI.
+
+General de División EP GUILLERMO ARBULU GALLIANT.
+
+Teniente Genera] FAP. DANTE POGGI MORAN.
+
+Vice Almirante AP. JORGE PARODI GALDIANI.
+
+Ingeniero WALTER PIAZZA “TANGUIS.
+
+A 'TANGUIS, Ministro de Eco-
+
+ELESPURU REVOREDO, Mi-
+
+I ANGULO,
+
+LUIS CISNEROS VIZQUERRA, Mi-
+
+gnda EP LUIS ARBULU IBAÑEZ, Ministro de
+
+CAFFERATA MARAZZI,
