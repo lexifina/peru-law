@@ -1,0 +1,18 @@
+# Preámbulo
+
+LEY N'26221
+EL PRESIDENTE DE LA REPUBLICA:
+
+POR CUANTO;
+
+El Congreso Constituyente Democrático ha dado la Ley siguiente:
+
+EL CONGRESO CONSTITUYENTEDEMOCRACO; .
+
+Ha dado la Ley siguiente:
+
+LEY ORGANICA DE HIDROCARBUROS
+
+TITULO I
+
+PRINCIPIOS GENERALES
