@@ -1,0 +1,17 @@
+# Firma
+
+POR TANTO :
+
+Mando se publique y cumpla.
+
+Lima, 4 de Enero de 1985.
+
+FERNANDO BELAUNDE TERRY
+
+JULIAN JULIA FREYRE
+
+JOSE ZLATAR STAMBUK
+
+JORGE DU BOI!IS GERVASI]
+
+OSCAR BRUSH NOEL
