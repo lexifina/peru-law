@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 27332 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY MARCO DE LOS ORGANISMOS
+
+REGULADORES DE LA INVERSIÓN
+
+PRIVADA EN LOS SERVICIOS PÚBLICOS
