@@ -1,0 +1,13 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla
+
+Lima, 04 de Diciembre de 1984.
+
+FERNANDO BELAUNDE TERRY
+
+ALVARO BECERRA SOTERO
+
+JOAQUIN LEGUIA GALVEZ
