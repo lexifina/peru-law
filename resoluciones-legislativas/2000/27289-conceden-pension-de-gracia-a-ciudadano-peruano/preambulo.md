@@ -1,0 +1,7 @@
+# Preámbulo
+
+RESOLUCIÓN LEGISLATIVA
+Nº 27289 EL CONGRESO DE LA REPÚBLICA, Ha dado la Resolución Legislativa siguiente:
+
+CONCEDEN PENSIÓN DE GRACIA
+A CIUDADANO PERUANO
