@@ -1,0 +1,17 @@
+# Preámbulo
+
+LEY Nº 27238 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY ORGÁNICA DE LA POLICÍA
+
+NACIONAL DEL PERÚ
+
+TÍTULO I
+GENERALIDADES
+
+CAPÍTULO ÚNICO
