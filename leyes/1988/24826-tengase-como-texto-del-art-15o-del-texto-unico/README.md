@@ -1,0 +1,6 @@
+# Ley N° 24826, Téngase como texto del Art. 15º del Texto Unico Ordenado del Impuesto a la Renta (Decreto Legislativo Nº 200), el siguiente texto
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/24826.pdf>
+- Date: 1988-05-29 (día siguiente de su publicación en el diario oficial El Peruano (1988-05-28): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 3
