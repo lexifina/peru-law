@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 28319 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+La Comisión Permanente del
+
+ha dado la Ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY QUE SUSTITUYE EL ARTÍCULO 1º DE LA LEY Nº 28205
