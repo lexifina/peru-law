@@ -1,0 +1,23 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Lima, 24 de enero de 1978
+
+General de División EP FRANCISCO MORALES BERMUDEZ CERRUTTI
+
+General de División EP GUILLERMO ARBULU GALLIANI
+
+Vice Almirante AP JORGE PARODI GALLIANI
+
+Teniente General FAP JORGE TAMAYO DE/LA FLOR
+
+General de División EP GUILLERMO ARBULNU GALLIANI
+
+JORGE TAMAYO DE LA FLOR,
+
+ELESPURU REVOREDO,
+
+Mi-
