@@ -1,0 +1,17 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumple. Se dé cuenta al Congreso.
+
+Lima, 29 de Abril de 1987.
+
+ALAN GARCIA PEREZ
+
+NICANOR MUJICA ALVAREZ CALDERON
+
+JOSE MURGIA ZANNIER
+
+LUIS BEDOYA VELEZ
+
+AMARA RARA AAA AAA AAN
