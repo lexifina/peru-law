@@ -1,0 +1,15 @@
+# Preámbulo
+
+LEY Nº 27642
+
+CARLOS FERRERO
+Presidente del Congreso de la República POR CUANTO:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente :
+
+LEY QUE DECLARA EN
+
+EMERGENCIA AMBIENTAL LA
+
+RESERVA NACIONAL DE JUNÍN
