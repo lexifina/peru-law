@@ -1,0 +1,5 @@
+# ARTíCULO VIII
+
+1. Con el fin de facilitarles el ejercicio de las funciones que les otorga el presente Tratado, y sin perjuicio de las respectivas posiciones de las Partes Contratantes, en lo que concierne a la jurisdicción sobre todas las demás personas en la Antártida, los observadores designados de acuerdo con el párrafo 1 del Artículo VII y el personal científico intercambiado de acuerdo con el subpárrafo 1(b) del Artículo III del Tratado, así como los miembros del personal acompañante de dichas personas, estarán sometidos sólo a la jurisdicción de la Parte Contratante de la cual sean nacionales, en lo referente a las acciones u omisiones que tengan lugar mientras se encuentren en la Antártida con el fin de ejercer sus funciones.
+
+2. Sin perjuicio de las disposiciones del párrafo 1 de este Artículo, y en espera de la adopción de medidas expresadas en el subpárrafo 1(e) del Artículo IX, las Partes Contratantes, implicadas en cualquier controversia con respecto al ejercicio de la jurisdicción en la Antártida, se consultarán inmediatamente con el ánimo de alcanzar una solución mutuamente aceptable.
