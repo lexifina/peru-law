@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 27258 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY DE CREACIÓN DEL DISTRITO DE
+
+PILLCO MARCA EN LA PROVINCIA DE
+HUÁNUCO, DEPARTAMENTO DE
+HUÁNUCO
