@@ -1,0 +1,16 @@
+# Preámbulo
+
+LEY Nº 27153 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPUBLICA,
+Ha dado la Ley siguiente:
+
+LEY QUE REGULA LA EXPLOTACION
+DE LOS JUEGOS DE CASINO Y
+
+MAQUINAS TRAGAMONEDAS
+
+TITULO I
+Disposiciones Generales
