@@ -1,0 +1,16 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla
+
+Lima, 04 de Setiembre de 1984,
+
+FERNANDO BELAUNDE TERRY,
+Presidente Constitucional de la República.
+
+JOSE BENAVIDES MUNOZ,
+
+Ministro de Economía, Finanzas y Comercio.
+
+EXEEREA EA AEREA
