@@ -1,0 +1,10 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiocho días del mes de octubre de mil novecientos noventidós.
+
+ALBERTO FUJIMORI FUJIMORI
+Presidente Constitucional de la Re
+
+OSCAR DE LA PUENTE RAYG.
+
+Presidente del Consejo de Ministros y Ministro de
