@@ -1,0 +1,15 @@
+# Preámbulo
+
+LEY Nº 27657 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY DEL MINISTERIO DE SALUD
+
+TÍTULO I
+
+CAPÍTULO I
+DEL MINISTERIO DE SALUD
