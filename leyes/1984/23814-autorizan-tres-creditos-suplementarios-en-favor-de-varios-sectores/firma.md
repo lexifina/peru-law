@@ -1,0 +1,15 @@
+# Firma
+
+POR TANTO:
+
+Mando se pubiique y cumpla.
+
+Lima, 28 de Marzo de 1984.
+
+FERNANDO BELAUNDE TERRY.
+
+CARLOS PESTANA ZEVALLOS.
+
+JOSE BENAVIDES MUNOZ.
+
+FERRERA RRE
