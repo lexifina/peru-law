@@ -1,0 +1,6 @@
+# Ley N° 12479, Mandando cortar los juicios abiertos por el conato de rebelión del 10 de agosto de 1954 y los que se hayan iniciado por tentativas de subversión o rebelión
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/12479.pdf>
+- Date: 1955-12-13 (fecha de promulgación leída en el texto (1955-12-13); el catálogo del Congreso no da la fecha de publicación)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: full text (no article headings found)
