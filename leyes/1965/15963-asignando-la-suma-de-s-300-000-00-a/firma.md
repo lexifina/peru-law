@@ -1,0 +1,20 @@
+# Firma
+
+POR TANTO:
+
+No habiendo sido promulgada oportunamente por el Poder Ejecutivo, en observancia de lo dispuesto en el artículo 129? de la Constitución, mando se publique y se comunique al Ministerio de Educación Pública, para su cumplimiento.
+
+Casa del Congreso, en Lima, a los veintinueve días del mes de Diciembre de mil novecientos sesenticinco.
+
+ENRIQUE RIVERO VELEZ, Presidente del Congreso.
+
+CARLOS E. MELGAR LOPEZ, Senador Secretario del Congreso.
+
+CARLOS B. CEDANO VILLALTA,
+Diputado Secretario del Congreso.
+
+Lima, 13 de Enero de 1966.
+
+Comuníquese al Poder Ejecutivo para su promulgación.
+
+José Navarro Grau.
