@@ -1,0 +1,13 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Lima, 9 de Abril de 1984.
+
+FERNANDO BELAUNDE TERRY.
+
+JAVIER VELARDE ASPILLAGA.
+
+HRAARA RARA RRA RES
