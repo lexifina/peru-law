@@ -1,0 +1,6 @@
+# Decreto Ley N° 17329, DEJAN EN SUSPENSO INCISOS 4º Y 10º DEL ARTICULO 5º, D-L 14209
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/17329.pdf>
+- Date: 1968-12-31 (fecha de promulgación leída en el texto (1968-12-31); el catálogo del Congreso no da la fecha de publicación)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: full text (no article headings found)
