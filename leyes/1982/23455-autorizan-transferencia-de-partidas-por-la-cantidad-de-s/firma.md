@@ -1,0 +1,12 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Lima, 26 de Julio de 1982,
+
+AL SEÑOR PRESIDENTE CONSTITUCIONAL
+DE LA REPUBLICA.
+
+MANUEL ULLOA ELIAS.
