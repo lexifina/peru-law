@@ -1,0 +1,20 @@
+# Firma
+
+POR TANTO :
+
+Mando se publique y cumpla.
+
+POR TANTO :
+
+Mando se publique y cumpla.
+
+Lima, 14 de Enero de 1985.
+
+FERNANDO BELAUNDE TERRY
+
+CARLOS PESTANA ZEVALLOS
+
+ISMAEL BENAVIDES FERREYROS
+
+GUILLERMO GARRIDO LECCA ALVARE
+CALDERON
