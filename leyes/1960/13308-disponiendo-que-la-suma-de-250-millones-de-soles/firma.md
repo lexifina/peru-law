@@ -1,0 +1,11 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Dudo en la Casa de Gobierno, en Lima. a los veintinueve días del mes de enero de mil novecientos sesenta.
+
+MANUEL PRADO.
+
+PEDRO BELTRAN.
