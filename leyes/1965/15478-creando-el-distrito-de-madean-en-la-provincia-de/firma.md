@@ -1,0 +1,7 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiseis días del mes de Marzo de mil novecientos sesenta y cinco.
+
+FERNANDO BELAUNDE TERRY
+
+Miguel Rotalde de Romaña.
