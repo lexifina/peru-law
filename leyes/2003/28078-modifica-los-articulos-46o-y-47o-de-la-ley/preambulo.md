@@ -1,0 +1,12 @@
+# Preámbulo
+
+LEY Nº 28078 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA LOS ARTÍCULOS 46º Y 47º DE LA LEY Nº 27238, LEY DE LA
+
+POLICÍA NACIONAL DEL PERÚ
