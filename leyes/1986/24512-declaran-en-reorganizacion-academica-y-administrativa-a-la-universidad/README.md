@@ -1,0 +1,6 @@
+# Ley N° 24512, DECLARAN EN REORGANIZACION ACADEMICA Y ADMINISTRATIVA A LA UNIVERSIDAD "HERMILIO VALDIZAN" DE HUANUCO
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/24512.pdf>
+- Date: 1986-06-04 (día siguiente de su publicación en el diario oficial El Peruano (1986-06-03), según su propio texto: "entrará en vigencia al día siguiente de su publicación")
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 5
