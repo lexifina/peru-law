@@ -1,0 +1,9 @@
+# Firma
+
+Por tanto: mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los veinticuatro días del mes de agosto de mil novecientos cuarenta y seis,
+
+3. L. BUSTAMANTE.
+
+M. Vásquez Díaz.
