@@ -1,0 +1,22 @@
+# Preámbulo
+
+LEY N* 24020
+EL PRESIDENTE DE LA REPUBLICA
+POR CUANTO;
+
+El Congreso ha dado la Ley siguiente:
+
+El Congreso de la República del Perú;
+
+Ha dado la ley siguiente:
+
+LEY ORGANICA DE LA EMPRESA ESTATAL
+
+INDUSTRIAS MILITARES DEL PERU
+
+INDUMIL PERU S.A,
+
+CAPITULO 1
+
+DENOMINACION, REGIMEN, DOMICILIO
+Y DURACION
