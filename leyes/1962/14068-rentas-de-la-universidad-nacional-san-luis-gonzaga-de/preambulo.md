@@ -1,0 +1,15 @@
+# Preámbulo
+
+LEY No. 14068
+
+Rentas de la Universidad Nacional “San Luis Gonzaga” de Ica,
+
+EL PRESIDENTE DE LA REPUBLICA.
+
+POR CUANTO:
+
+El Congreso ha dado la ley siguiente:
+
+EL CONGRESO DE LA REPUBLICA PERUANA:
+
+Ha dado la ley siguiente:
