@@ -1,0 +1,9 @@
+# Preámbulo
+
+LEY N: 25346
+EL PRESIDENTE DE LA REPUBLICA
+POR CUANTO:
+
+PERÚ: CONGRESO DE LA REPUBLICA DEL
+
+Ha dado ls Ley siguiente;
