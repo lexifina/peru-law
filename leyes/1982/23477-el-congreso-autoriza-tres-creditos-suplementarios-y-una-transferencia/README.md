@@ -1,0 +1,6 @@
+# Ley N° 23477, EL CONGRESO AUTORIZA TRES CREDITOS SUPLEMENTARIOS Y UNA TRANSFERENCIA DE PARTIDA
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/23477.pdf>
+- Date: 1982-10-20 (día siguiente de su publicación en el diario oficial El Peruano (1982-10-19), según su propio texto: "entrará en vigencia al día siguiente de su publicación en el Diarto Oficial “El Peruano”")
+- Text layer: text by OCR (Tesseract 5.4, tessdata_best); scan of the Congress transcription (no text layer)
+- Units: 3
