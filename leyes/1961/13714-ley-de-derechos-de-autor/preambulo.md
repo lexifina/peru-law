@@ -1,0 +1,20 @@
+# Preámbulo
+
+LEY N* 13714
+Ley de Derechos de Autor
+
+EL PRESIDENTE DE LA REPUBLICA
+
+POR CUANTO:
+
+El Congreso ha dado la ley siguiente:
+
+EL CONGRESO DE LA REPUBLICA PERUANA
+
+Ha dado la ley siguiente:
+
+LEY DE DERECHOS DE AUTOR
+
+TITULO PRELIMINAR
+
+NATURALEZA, CONTENIDO, EXTENSION Y GARANTIAS DE LA LEY
