@@ -1,0 +1,13 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla,
+
+Lima, 10 de junio de 1983,
+
+FERNANDO BELAUNDE TERRY
+
+JAVIER VELARDE ASPILLAGA
+
+FERNANDO SCHWALB LOPEZ ALDANA.
