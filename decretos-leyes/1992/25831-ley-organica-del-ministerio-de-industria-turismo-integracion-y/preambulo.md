@@ -1,0 +1,20 @@
+# Preámbulo
+
+DECRETO LEY N* 25831
+EL PRESIDENTE DE LA REPUBLICA
+POR CUANTO:
+
+El Gobierno de Emergencia y Reconstrucción Na-
+
+cional;
+
+Con el voto aprobatorio del Consejo de Ministros;
+
+Ha dado el Decreto Ley siguiente:
+
+LEY ORGANICA DEL MINISTERIO DE INDUSTRIA, TURISMO, INTEGRACION Y NEGOCIACIONES COMERCIALES INTERNA-
+
+CIONALES
+
+TITULOI
+DEL CONTENIDO Y ALCANCES
