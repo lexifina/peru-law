@@ -1,0 +1,6 @@
+# Ley N° 13438, Adicionándosele, y modificando los artículos 6º, 30º y 43º de la Ley Nº 13240
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/13438.pdf>
+- Date: 1960-09-26 (fecha de promulgación leída en el texto (1960-09-26); el catálogo del Congreso no da la fecha de publicación)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 4
