@@ -1,0 +1,6 @@
+# Ley N° 15477, Creando el Distrito de La Florida, en la Provincia de San Miguel
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/15477.pdf>
+- Date: 1965-03-26 (fecha de promulgación leída en el texto (1965-03-26); el catálogo del Congreso no da la fecha de publicación)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 3
