@@ -1,0 +1,25 @@
+# Firma
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los veintiocho días del mes de diciembre de mil novecientos noventa y tres.
+
+JAIME YOSHIYAMA
+Presidente del Congreso Constituyente Democrático
+
+CARLOS TORRES Y TORRES LARA
+Primer Vicepresidente del Congreso Constituyente Democrático.
+
+AL SEÑOR PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+POR TANTO:
+
+No habiendo sido promulgada oportunamente por el señor Presidente de la República; en observancia de lo dispuesto por el Artículo 108o. de la Constitución Política, mando se comunique al Ministerio de Educación para su publicación y cumplimiento.
+
+JAIME YOSHIYAMA
+Presidente del Congreso Constituyente Democrático
+
+CARLOS TORRES Y TORRES LARA
+Primer Vicepresidente del Congreso Constituyente Democrático Lima, 07 de febrero de 1994 Cúmplase, comuníquese, regístrese, publíquese y archívese.
+
+RAUL VITTOR ALFARO
+Ministro de Educación
