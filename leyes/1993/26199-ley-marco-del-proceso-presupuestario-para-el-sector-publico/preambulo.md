@@ -1,0 +1,19 @@
+# Preámbulo
+
+LEY N” 26199
+EL PRESIDENTE DE LA REPUBLICA:
+
+POR CUANTO:
+
+El Congreso Constituyente Democrático ha dado la Ley siguiente:
+
+EL CONGRESO CONSTITUYENTE DEMOCRAÓ :
+
+Ha dado la Ley siguiente:
+
+TITULO I
+
+DISPOSICIONES GENERALES
+
+CAPITULO I
+OBJETIVOS, ALCANCES Y FINALIDADES
