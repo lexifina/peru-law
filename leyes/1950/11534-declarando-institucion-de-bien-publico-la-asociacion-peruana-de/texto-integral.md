@@ -1,0 +1,48 @@
+LEY Nr 11534
+
+Declarando Institución de Bien Públi.
+
+co la Asociación Peruana de Caminos.
+
+EL PRESIDENTE DE LA REPU-
+
+BLICA
+
+te:
+
+POR CUANTO:
+
+El Congreso ha dado la ley siguien-
+
+EL CONGRESO DE LA REPUBLICA PEKUANA
+
+Ha dado la ley siguiente:
+
+ARTICULO UNICO. — Declárase Institución de Bien Público la Asociación Peruana de Caminos.
+
+Comuníquese al Poder Ejecutivo, para su promulgación.
+
+-Casa del Congreso, en Lima, a los veinticuatro días del mes de noviembre de mil novecientos cincuenta.
+
+HECTOR BOZA, Presidente del Se:
+
+nado.
+
+C. FERNANDEZ CONCIIA, Presidente de la Cámara de Diputados.
+
+MANUEL B. LLOSA, Senador Secretario.
+
+MOISES ALVAREZ AMARILLO,
+Diputado Secretario.
+
+Al Señor Presidente Constitucional de la República.
+
+POR TANTO:
+
+Mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los seis días del mes de diciembre de mil novecientos cincuenta.
+
+MANUEL A. ODRIA.
+
+RICARDO DE LA PUENTE.
