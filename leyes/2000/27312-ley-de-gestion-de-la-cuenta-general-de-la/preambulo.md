@@ -1,0 +1,16 @@
+# Preámbulo
+
+LEY Nº 27312 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY DE GESTIÓN DE LA CUENTA
+
+GENERAL DE LA REPÚBLICA
+
+CAPÍTULO I
+
+DISPOSICIONES GENERALES
