@@ -1,0 +1,6 @@
+# Ley N° 10317, Escala de haberes del personal de tropa de la Guardia Civil y Cuerpo de Investigaciones
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/10317.pdf>
+- Date: 1945-10-19 (fecha de promulgación leída en el texto (1945-10-19); el catálogo del Congreso no da la fecha de publicación)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 3
