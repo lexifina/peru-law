@@ -1,0 +1,3 @@
+# Artículo 91 i
+
+%—Los profesores que hayan prestado servicios a la Universidad o a las Escuelas e instituciones que por la presente ley se incorporen a ella, en el país o-en el extranjero durante más de quince años, que se encuentran actualmente en el ejercicio de su cátedra, hayan realizado investigaciones o hecho publicaciones origlnales en su especialidad, pertenecen a la categoría ch) y podrán ser considerados en la categoría d) sin otro requisito que dedicarse íntegramente a la Universidad y previo voto aprobatorio de la mayoría absoluta de la Facultad respectiva, ratificado por el Conseio Universitario.
