@@ -1,0 +1,21 @@
+# Preámbulo
+
+LEY N* 13889
+
+Dando carácter de Colegio Nacional Mixto
+
+al Colegio Comunal “Santa Cruz”, de Edu-
+
+cación Secundaria, del Distrito de Huaro-
+
+chirí, Provincia del mismo nombre, Departamento de Lima.
+
+EL PRESIDENTE DE LA REPUBLICA
+
+POR CUANTO:
+
+El Congreso ha dado la ley siguiente:
+
+EL CONGRESO DE LA REPUBLICA PERUANA
+
+Ha dado la ley siguiente:
