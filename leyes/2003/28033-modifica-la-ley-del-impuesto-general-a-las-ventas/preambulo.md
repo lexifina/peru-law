@@ -1,0 +1,15 @@
+# Preámbulo
+
+LEY Nº 28033 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Comisión Permanente del Congreso de la República ha dado la Ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA LA LEY DEL
+
+IMPUESTO GENERAL A LAS VENTAS
+E IMPUESTO SELECTIVO AL CONSUMO
