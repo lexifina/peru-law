@@ -1,0 +1,6 @@
+# Resolución Legislativa N° 26475, Conceden a ciudadano pensión de gracia de carácter permanente
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/26475.pdf>
+- Date: 1995-06-15 (día siguiente de su publicación en el diario oficial El Peruano (1995-06-14): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Text layer: born-digital
+- Units: 3
