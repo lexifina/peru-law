@@ -1,0 +1,12 @@
+# Preámbulo
+
+Ley N° 26435 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso Constituyente Democrático ha dado la Ley siguiente:
+
+TITULO I
+DEL TRIBUNAL CONSTITUCIONAL
+
+CAPITULO I
+
+ORGANIZACION Y ATRIBUCIONES
