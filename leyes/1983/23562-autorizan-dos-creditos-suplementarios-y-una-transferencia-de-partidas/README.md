@@ -1,0 +1,6 @@
+# Ley N° 23562, AUTORIZAN DOS CREDITOS SUPLEMENTARIOS Y UNA TRANSFERENCIA DE PARTIDAS
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/23562.pdf>
+- Date: 1983-02-03 (día siguiente de su publicación en el diario oficial El Peruano (1983-02-02), según su propio texto: "entrará en vigencia al día siguiente de su publicación en el diario Oficial “El Peruano”")
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 3
