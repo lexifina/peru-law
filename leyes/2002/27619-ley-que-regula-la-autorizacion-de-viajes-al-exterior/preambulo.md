@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 27619 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY QUE REGULA LA AUTORIZACIÓN DE
+
+VIAJES AL EXTERIOR DE SERVIDORES
+Y FUNCIONARIOS PÚBLICOS
