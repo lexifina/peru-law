@@ -1,0 +1,8 @@
+# Preámbulo
+
+RESOLUCION LEGISLATIVA
+Nº 27259 EL CONGRESO DE LA REPÚBLICA, Ha dado la Resolución Legislativa siguiente:
+
+CONCEDEN PENSIÓN DE GRACIA A
+
+ARTISTA PERUANO
