@@ -1,0 +1,17 @@
+# Preámbulo
+
+LEY No. 24790
+
+EL PRESIDENTE DE LA REPUBLICA
+
+El Congreso ha dado la Ley siguiente:
+
+YA, CONGRESO DE LA REPUBLICA DEL PERU;
+
+He dado la Ley siguiente:
+
+LEY GENERAL DE RESQUERIA,
+
+TITULO !
+
+NORMAS BASICAS
