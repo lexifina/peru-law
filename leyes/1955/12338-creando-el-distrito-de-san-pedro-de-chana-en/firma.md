@@ -1,0 +1,7 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los diez días del mes de junio de mil novecientos cincuenticinco.
+
+MANUEL A. ODRIA,
+
+Augusto Romero Lovo.
