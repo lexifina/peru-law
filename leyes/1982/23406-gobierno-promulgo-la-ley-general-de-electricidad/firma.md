@@ -1,0 +1,13 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y «umpla.
+
+Lima, 28 de Mayo de 1982.
+
+FERNANDO BELAUND!: TERRY,
+
+MANUEL ULLOA ELIAZ.
+
+PEDRO-PABLO KUCZY 1SKI GODARD.
