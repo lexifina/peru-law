@@ -1,0 +1,7 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los un días del mes de Octubre de mil novecientos sesenticinco
+
+FERNANDO BELAUNDE TERRY
+
+Sixto Gutiérrez Chamorro.
