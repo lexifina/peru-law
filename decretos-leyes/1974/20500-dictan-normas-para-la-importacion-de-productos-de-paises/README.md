@@ -1,0 +1,6 @@
+# Decreto Ley N° 20500, Dictan normas para la importación de productos de países del Grupo Andino
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/20500.pdf>
+- Date: 1974-01-17 (día siguiente de su publicación en el diario oficial El Peruano (1974-01-16): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan of the Congress transcription (no text layer)
+- Units: 2
