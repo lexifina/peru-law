@@ -1,0 +1,30 @@
+RESOLUCION LEGISLATIVA
+Nº 27083 EL CONGRESO DE LA REPUBLICA, Ha dado la Resolución Legislativa siguiente:
+
+RESOLUCION LEGISLATIVA QUE
+
+AUTORIZA AL SEÑOR PRESIDENTE DE LA
+
+REPUBLICA PARA VIAJAR A LOS
+
+ESTADOS UNIDOS DE AMERICA
+DEL 2 AL 5 DE ABRIL DE 1999
+El Congreso de la República, de conformidad con lo prescrito en el inciso 9) del Artículo 102º y en el Artículo 113º de la Constitución Política del Perú, y en la Ley Nº 26656, ha resuelto acceder a la petición formulada por el señor Presidente Constitucional de la República y, en consecuencia, autorizarlo para que se ausente del país durante los días 2 al 5 de abril del presente año, para viajar a los Estados Unidos de América, para atender asuntos familiares.
+
+La presente Resolución Legislativa entrará en vigencia al día siguiente de su publicación en el Diario Oficial El Peruano.
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los treinta días del mes de marzo de mil novecientos noventa y nueve.
+
+RICARDO MARCENARO FRERS
+Presidente a.i. del Congreso de la República
+
+CARLOS BLANCO OROPEZA
+Segundo Vicepresidente del Congreso de la República AL SEÑOR PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA Lima, 31 de marzo de 1999 Cúmplase, comuníquese, regístrese, publíquese y archívese.
+
+ALBERTO FUJIMORI FUJIMORI
+Presidente Constitucional de la República
+
+VICTOR JOY WAY ROJAS
+Presidente del Consejo de Ministros 4366
