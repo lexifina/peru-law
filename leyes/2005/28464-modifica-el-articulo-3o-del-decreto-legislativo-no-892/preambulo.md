@@ -1,0 +1,12 @@
+# Preámbulo
+
+LEY Nº 28464 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA,
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA EL ARTÍCULO 3º DEL DECRETO LEGISLATIVO Nº 892,
+
+MODIFICADO POR LA LEY Nº 27564
