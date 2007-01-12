@@ -1,0 +1,23 @@
+# Preámbulo
+
+### LEY Nº 28970
+
+DIARIO DE LOS DEBATES - PRIMERA LEGISLATURA ORDINARIA DEL 2006
+
+CONCORDANCIAS: D.S. N° 002-2007-JUS (REGLAMENTO)
+
+R.M. N° 044-2007-JUS R.A. Nº 136-2007-CE-PJ (Crean el Registro de Deudores Alimentarios Morosos -REDAM y aprueban Directiva)
+
+EL PRESIDENTE DE LA REPÚBLICA
+
+POR CUANTO:
+
+El Congreso de la República
+
+Ha dado la ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la ley siguiente:
+
+LEY QUE CREA EL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS
