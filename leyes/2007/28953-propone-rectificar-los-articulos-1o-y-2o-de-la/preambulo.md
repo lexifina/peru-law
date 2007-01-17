@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 28953 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE PROPONE RECTIFICAR LOS ARTÍCULOS
+1º Y 2º DE LA LEY REGIONAL Nº 224, QUE CREA EL
+
+DISTRITO DE AYAUCA
