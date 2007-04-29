@@ -1,0 +1,14 @@
+# Preámbulo
+
+ley nº 29011 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE AUTORIZA AL COLEGIO DE
+
+ENFERMEROS DEL PERÚ A MODIFICAR Y
+APROBAR, AUTÓNOMAMENTE, SUS ESTATUTOS
