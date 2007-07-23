@@ -1,0 +1,18 @@
+# Preámbulo
+
+Ley Nº 29067 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+La Comisión Permanente del
+
+Lima, domingo 22 de julio de 2007 349715 ha dado la Ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE AUTORIZA CRÉDITO SUPLEMENTARIO
+EN EL PRESUPUESTO DEL SECTOR PÚBLICO
+
+PARA EL AÑO FISCAL 2007
