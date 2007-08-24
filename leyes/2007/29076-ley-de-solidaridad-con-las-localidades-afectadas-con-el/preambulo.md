@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 29076 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY DE SOLIDARIDAD CON LAS
+
+LOCALIDADES AFECTADAS CON EL SISMO
+DEL 15 DE AGOSTO DE 2007
