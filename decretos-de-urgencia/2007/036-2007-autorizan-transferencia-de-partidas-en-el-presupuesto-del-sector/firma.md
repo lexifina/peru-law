@@ -1,0 +1,163 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veinticuatro días del mes de octubre del año dos mil siete.
+
+ALAN GARCÍA PÉREZ
+Presidente Constitucional de la República
+
+JORGE DEL CASTILLO GÁLVEZ
+Presidente del Consejo de Ministros
+
+LUIS CARRANZA UGARTE
+Ministro de Economía y Finanzas
+
+RAFAEL REY REY
+Ministro de la Producción
+
+VIRGINIA BORRA TOLEDO
+Ministra de la Mujer y Desarrollo Social
+
+ISMAEL BENAVIDES FERREYROS
+Ministro de Agricultura
+
+JOSÉ ANTONIO GARCÍA BELAÚNDE
+Ministro de Relaciones Exteriores Anexo Nº 1: Transferencia de partida a favor el Fondo Nacional de Desarrollo Pesquero – FONDEPES (Fusión del Fondo Nacional de Desarrollo Pesquero – FONDEPES con el Centro de Entrenamiento Pesquero de Paita – CEP PAITA, D.S. Nº 009-2007-PRODUCE) DE LA:
+
+SECCION PRIMERA : GOBIERNO CENTRAL
+
+PLIEGO 242 : CENTRO DE ENTRENAMIENTO PESQUERO
+DE PAITA – CEP PAITA
+
+UNIDAD EJECUTORA 001 : CENTRO DE ENTRENAMIENTO PESQUERO
+DE PAITA – CEP PAITA
+(En Nuevos Soles)
+
+FUENTE DE
+
+FINANCIAMIENTO 1 : RECURSOS ORDINARIOS
+
+1 668 386, 00
+
+2 : RECURSOSDIRECTAMENTE
+RECAUDADOS
+
+2 396 941, 00 ---------------------
+
+TOTAL EGRESOS 4 065 327, 00
+============ A LA:
+
+SECCION PRIMERA : GOBIERNO CENTRAL
+
+PLIEGO 059 : FONDO NACIONAL DE DESARROLLO
+
+PESQUERO - FONDEPES
+
+UNIDAD EJECUTORA 001 : FONDO NACIONAL DE DESARROLLO
+
+PESQUERO - FONDEPES
+(En Nuevos Soles)
+
+FUENTE DE
+
+FINANCIAMIENTO 1 : RECURSOS ORDINARIOS
+
+1 668 386, 00
+
+2 : RECURSOSDIRECTAMENTE
+RECAUDADOS
+
+2 396 941, 00 --------------------
+
+TOTAL EGRESOS 4 065 327,00
+=========== Anexo Nº 2: Transferencia de partida a favor del Ministerio de Relaciones Exteriores (Fusión del Ministerio de Relaciones Exteriores con el Instituto Antártico Peruano - INANPE, DS Nº 025-2007-RE) DE LA:
+
+SECCION PRIMERA : GOBIERNO CENTRAL
+
+PLIEGO 081 : INSTITUTO ANTÁRTICO PERUANO -
+INANPE
+
+UNIDAD EJECUTORA 001 : INSTITUTO ANTÁRTICO PERUANO -
+INANPE
+(En Nuevos Soles)
+
+FUENTE DE
+
+FINANCIAMIENTO 1 : RECURSOS ORDINARIOS
+
+2 165 000, 00
+
+2 : RECURSOS DIRECTAMENTE
+RECAUDADOS
+
+5 000, 00 --------------------
+
+TOTAL EGRESOS 2 170 000,00
+=========== A LA:
+
+SECCION PRIMERA : GOBIERNO CENTRAL
+
+PLIEGO 008 : MINISTERIO DE RELACIONES
+EXTERIORES
+
+UNIDAD EJECUTORA 001 : MINISTERIO DE RELACIONES
+EXTERIORES
+(En Nuevos Soles)
+
+FUENTE DE
+
+FINANCIAMIENTO 1 : RECURSOS ORDINARIOS
+
+2 165 000, 00
+
+2 : RECURSOS DIRECTAMENTE
+RECAUDADOS
+
+5 000, 00 ----------------------
+
+TOTAL EGRESOS 2 170 000,00
+============ Anexo Nº 3: Transferencia de partida a favor del Ministerio de Agricultura (Fusión del Ministerio de Agricultura con el Ministerio de la Mujer y Desarrollo Social, DS Nº 003-2007-MIMDES) DE LA:
+
+SECCION PRIMERA : GOBIERNO CENTRAL
+
+PLIEGO 039 : MINISTERIO DE LA MUJER Y DESARROLLO
+SOCIAL
+
+UNIDAD EJECUTORA 001 : ADMINISTRACION NIVEL CENTRAL
+(En Nuevos Soles)
+
+FUENTE DE
+
+FINANCIAMIENTO 1 : RECURSOS ORDINARIOS
+
+360 933,00
+
+3 : RECURSOS POR OPERACIONES OFICIALES
+DE CREDITO
+
+3 037 132,00 ----------------------
+
+TOTAL EGRESOS 3 398 065,00
+============ Lima, jueves 25 de octubre de 2007 355967 A LA:
+
+SECCION PRIMERA : GOBIERNO CENTRAL
+
+PLIEGO 013 : MINISTERIO DE AGRICULTURA
+
+UNIDAD EJECUTORA 008 : UNIDAD DE COORDINACION DEL
+
+PROYECTO MARENASS
+(En Nuevos Soles)
+
+FUENTE DE
+
+FINANCIAMIENTO 1 : RECURSOS ORDINARIOS
+
+360 933,00
+
+3 : RECURSOS POR OPERACIONES OFICIALES
+DE CREDITO
+
+3 037 132,00 ---------------------
+
+TOTAL EGRESOS 3 398 065,00
+===========
