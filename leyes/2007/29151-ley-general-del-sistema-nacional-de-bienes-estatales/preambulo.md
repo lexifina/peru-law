@@ -1,0 +1,17 @@
+# Preámbulo
+
+ley nº 29151 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY GENERAL DEL SISTEMA NACIONAL DE
+
+BIENES ESTATALES
+
+TÍTULO I
+
+DISPOSICIONES GENERALES
