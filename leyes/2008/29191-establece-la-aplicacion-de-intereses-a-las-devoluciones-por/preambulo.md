@@ -1,0 +1,17 @@
+# Preámbulo
+
+LEY Nº 29191 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+La Comisión Permanente del Congreso de la República ha dado la ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE ESTABLECE LA APLICACIÓN DE
+
+INTERESES A LAS DEVOLUCIONES POR
+
+CRÉDITOS POR TRIBUTOS
