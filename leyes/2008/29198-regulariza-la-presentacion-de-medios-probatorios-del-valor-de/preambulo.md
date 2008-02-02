@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 29198 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+La Comisión Permanente del Congreso de la República ha dado la Ley siguiente LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE REGULARIZA LA PRESENTACIÓN
+DE MEDIOS PROBATORIOS DEL VALOR DE
+EXPORTACIONES
