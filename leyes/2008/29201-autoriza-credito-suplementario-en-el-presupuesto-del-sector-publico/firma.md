@@ -1,0 +1,66 @@
+# Firma
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los quince días del mes de febrero de dos mil ocho.
+
+LUIS GONZALES POSADA EYZAGUIRRE
+Presidente del Congreso de la República
+
+ALDO ESTRADA CHOQUE
+Primer Vicepresidente del Congreso de la República AL SEÑOR PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA POR TANTO:
+
+Mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los quince días del mes de febrero del año dos mil ocho.
+
+ALAN GARCÍA PÉREZ
+Presidente Constitucional de la República
+
+JORGE DEL CASTILLO GÁLVEZ
+Presidente del Consejo de Ministros anexo
+
+PLIEGO: 010 - MINISTERIO DE EDUCACIÓN
+
+FUENTE DE FINANCIAMIENTO: RECURSOS ORDINARIOS (En Nuevos Soles)
+
+PROGRAMA / ACTIVIDAD PERSONAL Y
+OBLIGACIONES
+SOCIALES
+
+BIENES Y
+SERVICIOS
+OTROS
+GASTOS
+DE
+CAPITAL
+TOTAL
+DIFUSIÓN
+DECONOCIMIENTOS
+
+CIENTÍFICOS Y
+
+TECNOLÓGICOS 112,832 5,030,851 5,143,683
+REPARACIÓN,
+
+MANTENIMIENTO Y
+
+EQUIPAMIENTO DE
+INFRAESTRUCTURA
+
+EDUCATIVA EN ALTO
+
+RIESGO 58,502,727 15,377,266 73,879,993
+
+CAPACITACIÓN DE
+
+DOCENTE 334,800 26,140,301 26,475,101
+
+DOTACIÓN DE MATERIAL
+
+EDUCATIVO 32,903,205 32,903,205
+
+EVALUACIÓN DE ALUMNOS
+Y DOCENTES 3,001,977 3,001,977
+
+TOTAL 334,800 120,661,042 20,408,117 141,403,959
