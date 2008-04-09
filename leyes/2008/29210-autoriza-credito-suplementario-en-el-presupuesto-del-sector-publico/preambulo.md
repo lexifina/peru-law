@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 29210 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+Lima, martes 8 de abril de 2008 370237 EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE AUTORIZA CRÉDITO SUPLEMENTARIO
+EN EL PRESUPUESTO DEL SECTOR PÚBLICO
+
+PARA EL AÑO FISCAL 2008
