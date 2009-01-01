@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 29307 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA LOS ARTÍCULOS 198º Y 245º E
+
+INCORPORA EL ARTÍCULO 198º-A AL CÓDIGO PENAL
