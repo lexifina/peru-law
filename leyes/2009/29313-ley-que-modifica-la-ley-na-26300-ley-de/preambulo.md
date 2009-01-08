@@ -1,0 +1,11 @@
+# Preámbulo
+
+LEY Nº 29313 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA LA LEY Nº 26300, LEY DE LOS DERECHOS DE PARTICIPACIÓN Y CONTROL CIUDADANOS
