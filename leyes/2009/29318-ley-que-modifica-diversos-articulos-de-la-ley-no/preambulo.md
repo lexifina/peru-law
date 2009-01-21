@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 29318 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA DIVERSOS ARTÍCULOS
+DE LA LEY Nº 28091, LEY DEL SERVICIO
+
+DIPLOMÁTICO DE LA REPÚBLICA
