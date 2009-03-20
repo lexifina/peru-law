@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 29331 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE PRECISA LOS ALCANCES DE LA
+LEY Nº 27460, LEY DE PROMOCIÓN Y
+
+DESARROLLO DE LA ACUICULTURA
