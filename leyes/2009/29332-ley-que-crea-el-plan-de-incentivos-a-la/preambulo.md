@@ -1,0 +1,12 @@
+# Preámbulo
+
+LEY Nº 29332 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE CREA EL PLAN DE INCENTIVOS
+A LA MEJORA DE LA GESTIÓN MUNICIPAL
