@@ -1,0 +1,11 @@
+# Preámbulo
+
+ley nº 29341 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA LA LEY Nº 29029, LEY DE LA MANCOMUNIDAD MUNICIPAL, Y DICTA OTRAS DISPOSICIONES
