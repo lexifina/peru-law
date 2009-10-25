@@ -1,0 +1,19 @@
+# Preámbulo
+
+LEY Nº 29424 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+La Comisión Permanente del Congreso de la República Ha dado la Ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE DECLARA EN REORGANIZACIÓN
+
+INTEGRAL LA UNIVERSIDAD NACIONAL
+
+JOSÉ FAUSTINO SÁNCHEZ
+
+CARRIÓN DE HUACHO
