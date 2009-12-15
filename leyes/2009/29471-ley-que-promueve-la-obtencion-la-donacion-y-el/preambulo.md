@@ -1,0 +1,15 @@
+# Preámbulo
+
+ley nº 29471 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE PROMUEVE LA OBTENCIÓN, LA
+
+DONACIÓN Y EL TRASPLANTE DE
+
+ÓRGANOS O TEJIDOS HUMANOS
