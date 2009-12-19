@@ -1,3 +1,5 @@
+> Norma declarada no vigente por la Ley N° 29477 (Ley que inicia el proceso de consolidación del espectro normativo peruano), publicada en el diario oficial El Peruano el 2009-12-18. Texto conservado como fue publicado.
+
 RESOLUCIÓN LEGISLATIVA
 Nº 27307 EL CONGRESO DE LA REPÚBLICA, Ha dado la Resolución Legislativa siguiente:
 
