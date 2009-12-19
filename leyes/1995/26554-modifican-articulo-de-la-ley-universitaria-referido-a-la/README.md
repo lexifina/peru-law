@@ -1,6 +1,6 @@
-# Ley N° 26554, Modifican artículo de la Ley Universitaria, referido a la elección del Decano de facultad
+# Ley N° 26554, Modifican artículo de la Ley Universitaria, referido a la elección del Decano de facultad (declarada no vigente por la Ley N° 29477)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/26554.pdf>
-- Date: 1995-12-20 (día siguiente de su publicación en el diario oficial El Peruano (1995-12-19): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/29477.pdf>
+- Date: 2009-12-19 (día siguiente de la publicación de la Ley N° 29477 en El Peruano (2009-12-18): Constitución, art. 109; catálogo ADLP: 'Norma declarada "No vigente" por la Ley Nº 29477')
 - Text layer: born-digital
 - Units: full text (no article headings found)
