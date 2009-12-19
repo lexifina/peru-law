@@ -1,5 +1,7 @@
 # Preámbulo
 
+> Norma declarada no vigente por la Ley N° 29477 (Ley que inicia el proceso de consolidación del espectro normativo peruano), publicada en el diario oficial El Peruano el 2009-12-18. Texto conservado como fue publicado.
+
 DECRETO LEGISLATIVO Nº 770 (*) Este Decreto fue publicado erradamente con el número 679 (**) Derogado por la Vigésimo Quinta Disposición Final y Complementaria de la Ley Nº 26702, publicada el 09-12-96.
 
 EL PRESIDENTE DE LA REPUBLICA
