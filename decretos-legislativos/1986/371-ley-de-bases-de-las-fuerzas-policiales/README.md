@@ -1,6 +1,6 @@
-# Decreto Legislativo N° 371, LEY DE BASES DE LAS FUERZAS POLICIALES
+# Decreto Legislativo N° 371, LEY DE BASES DE LAS FUERZAS POLICIALES (declarada no vigente por la Ley N° 29477)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00371.pdf>
-- Date: 1986-02-06 (día siguiente de su publicación en el diario oficial El Peruano (1986-02-05), según su propio texto: "entrará en vigencia al día siguiente de su publicación")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/29477.pdf>
+- Date: 2009-12-19 (día siguiente de la publicación de la Ley N° 29477 en El Peruano (2009-12-18): Constitución, art. 109; catálogo ADLP: 'Norma declarada "No vigente" por la Ley Nº 29477')
 - Text layer: born-digital
 - Units: 60
