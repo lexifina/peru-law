@@ -1,6 +1,6 @@
-# Ley N° 26317, Modifican la Ley Orgánica de Municipalidades
+# Ley N° 26317, Modifican la Ley Orgánica de Municipalidades (declarada no vigente por la Ley N° 29477)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/26317.pdf>
-- Date: 1994-05-30 (día siguiente de su publicación en el diario oficial El Peruano (1994-05-29), según su propio texto: "entra en vigencia a partir del día siguiente de su publicación")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/29477.pdf>
+- Date: 2009-12-19 (día siguiente de la publicación de la Ley N° 29477 en El Peruano (2009-12-18): Constitución, art. 109; catálogo ADLP: 'Norma declarada "No vigente" por la Ley Nº 29477')
 - Text layer: born-digital
 - Units: 6
