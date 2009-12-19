@@ -1,6 +1,6 @@
-# Decreto Legislativo N° 908, LEY DE FOMENTO Y DESARROLLO DEL SECTOR SANEAMIENTO
+# Decreto Legislativo N° 908, LEY DE FOMENTO Y DESARROLLO DEL SECTOR SANEAMIENTO (declarada no vigente por la Ley N° 29477)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00908.pdf>
-- Date: 2000-08-04 (día siguiente de su publicación en el diario oficial El Peruano (2000-08-03), según su propio texto: "entrará en vigencia con la publicación de su reglamentación dentro de los ciento ochenta (180) días calendario contados a partir del día siguiente de su publica")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/29477.pdf>
+- Date: 2009-12-19 (día siguiente de la publicación de la Ley N° 29477 en El Peruano (2009-12-18): Constitución, art. 109; catálogo ADLP: 'Norma declarada "No vigente" por la Ley Nº 29477')
 - Text layer: born-digital
 - Units: 48
