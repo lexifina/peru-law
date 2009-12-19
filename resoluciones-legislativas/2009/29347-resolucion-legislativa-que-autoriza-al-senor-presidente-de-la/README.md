@@ -1,6 +1,6 @@
-# Resolución Legislativa N° 29347, RESOLUCIÓN LEGISLATIVA QUE AUTORIZA AL SEÑOR PRESIDENTE DE LA REPÚBLICA A SALIR DEL TERRITORIO NACIONAL LOS DÍAS 17, 18 Y 19 DE ABRIL DE 2009
+# Resolución Legislativa N° 29347, RESOLUCIÓN LEGISLATIVA QUE AUTORIZA AL SEÑOR PRESIDENTE DE LA REPÚBLICA A SALIR DEL TERRITORIO NACIONAL LOS DÍAS 17, 18 Y 19 DE ABRIL DE 2009 (declarada no vigente por la Ley N° 29477)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/5xglx4wLa_mBgxsGPkHgoW/*/334935-4.pdf>
-- Date: 2009-04-10 (día siguiente de su publicación en el diario oficial El Peruano (2009-04-09), según su propio texto: "entra en vigencia el día siguiente de su publicación")
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/29477.pdf>
+- Date: 2009-12-19 (día siguiente de la publicación de la Ley N° 29477 en El Peruano (2009-12-18): Constitución, art. 109; catálogo ADLP: 'Norma declarada "No vigente" por la Ley Nº 29477')
 - Text layer: born-digital
 - Units: full text (no article headings found)
