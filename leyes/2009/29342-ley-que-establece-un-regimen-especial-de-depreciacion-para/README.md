@@ -1,6 +1,6 @@
-# Ley N° 29342, Ley que establece un régimen especial de depreciación para edificios y construcciones
+# Ley N° 29342, LEY QUE ESTABLECE UN RÉGIMEN ESPECIAL DE DEPRECIACIÓN PARA EDIFICIOS Y CONSTRUCCIONES
 
-- Source: Ministerio de Justicia y Derechos Humanos, SPIJ (copia) (copy: Internet Archive capture 20130621103142 of http://spij.minjus.gob.pe:80/CLP/contenidos.dll/CLPlegcargen/coleccion00000.htm/tomo00400.htm/a%C3%B1o292795.htm/mes298461.htm/dia298856.htm/sector298857/sumilla298858.htm?), <http://spij.minjus.gob.pe:80/CLP/contenidos.dll/CLPlegcargen/coleccion00000.htm/tomo00400.htm/a%C3%B1o292795.htm/mes298461.htm/dia298856.htm/sector298857/sumilla298858.htm?>
-- Date: 2009-04-03 (fecha de promulgación (o de firma) según su propio texto; la fecha de publicación en El Peruano no consta en esta copia)
-- Text layer: html
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/EnT1rmbA4R09M5JW9ivD71/*/333722-1.pdf>
+- Date: 2010-01-01 (fecha fijada en su propio texto: "entra en vigencia el 1 de enero de 2010")
+- Text layer: born-digital
 - Units: 7
