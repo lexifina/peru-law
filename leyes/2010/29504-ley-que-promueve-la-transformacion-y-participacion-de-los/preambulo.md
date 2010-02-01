@@ -1,0 +1,23 @@
+# Preámbulo
+
+LEY Nº 29504 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+La Comisión Permanente del Congreso de la República;
+
+Ha dado la Ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE PROMUEVE LA TRANSFORMACIÓN Y
+
+PARTICIPACIÓN DE LOS CLUBES DEPORTIVOS
+DE FÚTBOL PROFESIONAL EN SOCIEDADES
+
+ANÓNIMAS ABIERTAS
+
+TÍTULO I
+Disposiciones generales
