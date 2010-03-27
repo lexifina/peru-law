@@ -1,0 +1,14 @@
+# Preámbulo
+
+ley nº 29513 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE CREA EL PARQUE INDUSTRIAL
+DE CURTIEMBRES Y CALZADO EN EL
+
+DEPARTAMENTO DE LA LIBERTAD
