@@ -1,0 +1,15 @@
+# Preámbulo
+
+ley Nº 29542 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY DE PROTECCIÓN AL DENUNCIANTE EN EL
+
+ÁMBITO ADMINISTRATIVO Y DE COLABORACIÓN
+
+EFICAZ EN EL ÁMBITO PENAL
