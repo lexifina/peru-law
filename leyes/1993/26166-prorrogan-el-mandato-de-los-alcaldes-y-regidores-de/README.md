@@ -1,6 +1,6 @@
-# Ley N° 26166, Prorrogan el mandato de los Alcaldes y Regidores de los Municipios Provinciales y Distritales de la República
+# Ley N° 26166, Prorrogan el mandato de los Alcaldes y Regidores de los Municipios Provinciales y Distritales de la República (declarada no vigente por la Ley N° 29563)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/26166.pdf>
-- Date: 1993-01-11 (día siguiente de su publicación en el diario oficial El Peruano (1993-01-10), según su propio texto: "entra en vigencia al día siguiente de su publicación en el Diario Oficial "El Peruano"")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/29563.pdf>
+- Date: 2010-07-21 (día siguiente de la publicación de la Ley N° 29563 en El Peruano (2010-07-20): Constitución, art. 109; catálogo ADLP: 'Norma declarada "No vigente" por la Ley Nº 29563')
 - Text layer: born-digital
 - Units: full text (no article headings found)
