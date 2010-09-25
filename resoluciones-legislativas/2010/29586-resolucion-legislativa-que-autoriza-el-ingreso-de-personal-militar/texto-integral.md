@@ -1,0 +1,408 @@
+RESOLUCIÓN LEGISLATIVA
+Nº 29586 EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Resolución Legislativa siguiente:
+
+RESOLUCIÓN LEGISLATIVA
+QUE AUTORIZA EL INGRESO DE PERSONAL
+
+MILITAR A BORDO DE LA FRAGATA DE LA
+
+ARMADA DEL REINO UNIDO HMS PORTLAND,
+AL TERRITORIO DE LA REPÚBLICA
+Artículo único.- Objeto de la Resolución Legislativa El Congreso de la República, de conformidad con lo prescrito en el numeral 8) del artículo 102º de la Constitución Política del Perú y el artículo 3º de la Ley núm. 27856, Ley de Requisitos para la Autorización y Consentimiento para el Ingreso de Tropas Extranjeras en el Territorio de la República, ha resuelto acceder a la petición presentada por el Presidente Constitucional de la República, que cuenta con el voto aprobatorio del Consejo de Ministros, y en consecuencia autorizar el ingreso al territorio nacional de personal militar a bordo de la fragata de la Armada del Reino Unido HMS PORTLAND, del 25 al 28 de setiembre de 2010, con la finalidad de realizar una visita protocolar al Puerto del Callao, de acuerdo a las especificaciones de los anexos A y B que forman parte integrante de la presente norma, dado que no afecta en forma alguna la soberanía nacional ni constituye instalación de bases militares.
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los veintitrés días del mes de setiembre de dos mil diez.
+
+CÉSAR ZUMAETA FLORES
+Presidente del Congreso de la República
+
+ALEJANDRO AGUINAGA RECUENCO
+Primer Vicepresidente del Congreso de la República AL SEÑOR PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA Lima, 23 de septiembre de 2010 Cúmplase, regístrese, comuníquese, publíquese y archívese.
+
+LUIS GIAMPIETRI ROJAS
+Primer Vicepresidente de la República Encargado del Despacho de la Presidencia de la República
+
+JOSÉ ANTONIO CHANG ESCOBEDO
+Presidente del Consejo de Ministros y Ministro de Educación
+
+ANEXO A
+
+DATOS TÉCNICOS
+
+BUQUE HMS PORTLAND (F-79) Fragata de la Armada del Reino Unido Número de casco F-79 Tipo de buque Fragata Misilera Desplazamiento 4 200 Toneladas Eslora 133 metros Manga 16,1 metros Calado 7,3 metros Dotación 13 oficiales y 168 suboficiales y marineros Armamento Misiles Harpoon Misiles Sea Wolf GWS.26 VLS Torpedos Stingay ASW
+
+1 Helicóptero Merlin MH1
+
+ANEXO B
+
+TRIPULACIÓN A BORDO
+DEL BUQUE HMS PORTLAND
+Comandante del HMS Portland:
+
+Capitán Michael B Knott
+
+1. LIAM M AMBLER
+
+2. STUART ARKLEY
+
+3. NEIL ATTEWELL
+
+4. SEAN D BATLEY
+
+5. PAUL BATTERSBY
+
+6. PAUL BELL
+
+7. CATRIONA M BELL
+
+8. JASON A BIGNELL
+
+9. JOHN R BINNS
+
+10. FRASER J BLACKHURST
+
+11. NICHOLAS S BLAKE
+
+12. SIMON P BLAKEBURN
+
+13. DANIEL BLASBY
+
+14. SIMON A BODMAN
+
+15. DANIEL W BOJAS
+
+16. STEVEN C BOLTON
+
+17. SOPHIE BOUGH
+
+18. HARRY BRAY
+
+19. CLARE L BREWER
+
+20. WILLIAM J BROWN
+
+21. RACHELL BROWN
+
+22. NATHAN J BUCKLEY
+
+23. NATALIE A BURNS
+
+24. JEROME BURTON
+
+25. RICHARD J BUTLER
+
+26. LEE D CALVER
+
+27. DANIEL J CARROLL
+
+28. KARA CHADWICK
+
+29. RICHARD CHAPMAN
+
+30. NICOLE A CHRISTER
+
+31. SIMON J CLARK
+
+32. HOLLY L COOPER
+
+33. BEN E CORBETT
+
+34. AARON P COUSINS
+
+35. MICHAEL J COY
+
+36. CHRISTOPHER A CROOK
+
+37. STEPHEN D CURRIE
+
+38. INDIA DALTON
+
+39. KERRY A DAVIS
+
+40. STEPHEN M DAY
+
+41. BARRY K DEAN
+
+42. NEIL J DICKINSON
+
+43. LEE A DICKSON
+
+44. GRAHAM DODD
+
+45. KELLY L DOYLE
+
+46. KAMAN M DOYLE
+
+47. STUART M EDWARDS
+
+48. TEILO J ELLIOT-SMITH
+
+49. JAMES D ELLIS
+
+50. PETER A EVANS
+
+51. OLUWATUYI T FALEYE
+
+52. STEPHEN N FARRALL
+
+53. SEAN I FITZSIMMONS
+
+54. MATTHEW J FLANAGAN
+
+55. GRANT FOX
+
+56. SAMUEL W FOX
+
+57. REBECCA L FRY
+
+58. ROBERT J GARNER
+
+59. JAMES P GARVEY
+
+60. PETER M GILMORE
+
+61. PETER A GINGELL
+
+62. AUSTIN GRAY
+
+63. PAUL A GREASON
+
+64. PHILIP C GREEN
+
+65. DEREK P GREEN
+
+66. ADAM N GREGORY
+
+67. CHRISTOPHER C HAIL
+
+68. CHARLES J HAJIGEORGIOU
+
+69. DONNA HAMBLETON
+
+70. AARON P HANDS
+
+71. NEIL HARDING
+
+72. EMMANUEL A HARDMAN
+
+73. HAYLEY HART
+
+74. ANNELISE HASTINGS
+
+75. JACQUELINE K HAYGARTH
+
+76. MATTHEW T HELLIWELL
+
+77. MARGARET HILL
+
+78. ROBERT D HILLS
+
+79. KURT A HOPE
+
+80. GARLY L HOSKING
+
+81. THOMAS B HOWARD
+Lima, viernes 24 de setiembre de 2010 426223
+
+82. BETHANY J HOWARD
+
+83. LEE A HOWELLS
+
+84. JONATHAN D HOWIE
+
+85. JOSHUA A HUGHES
+
+86. CHRISTOPHER A HUGHES
+
+87. TIMOTHY P HUMPHREY
+
+88. STUART B HUTCHINSON
+
+89. EMMA JACKSON
+
+90. MARTIN J JEPP
+
+91. STACEY J JOHNSON
+
+92. GAYNOR JONES
+
+93. RUSSELL P KEITCH
+
+94. DAVID A KILBRIDE
+
+95. WIU CHING KING
+
+96. ANDREW P KING
+
+97. MICHAEL B KNOTT
+
+98. ELLIOTT R LALE
+
+99. DANIEL LAWSON
+
+100. RICHARD LEE
+
+101. JOHN M LOW
+
+102. LINDSAY W MACLEAN
+
+103. ARCHIE MACNEIL
+
+104. JOHN A MASTERTON
+
+105. MARK P MATTHEWS
+
+106. CONOR P MCALLISTER
+
+107. IAN D MCHUGH
+
+108. DERRICK MILLER
+
+109. JOHN W MOODY
+
+110. ROLAND G MOREY
+
+111. ROBERT J MOSES
+
+112. RYAN A MURRAY
+
+113. ASHLEY M NEGUS
+
+114. SAMANTHA L NEIL
+
+115. LUKE S NETTO
+
+116. ADAM D NEWTON
+
+117. ANDREW J OCHILTREE
+
+118. TANYA M PERRY
+
+119. BENJAMIN L PETRIE
+
+120. BENJAMIN R PRESTON
+
+121. PHILIP A PUGH
+
+122. THOMAS G PURDIE
+
+123. CHARLOTTE A RICHARDS
+
+124. SCOTT A RITCHIE
+
+125. ALLUN J ROBERTS
+
+126. SAUL R ROCK
+
+127. SCOTT RONALD
+
+128. DANIEL M ROSENBAUM
+
+129. ALAN F ROWE
+
+130. DANIEL M ROWSON
+
+131. OLIVER J RUSSELL
+
+132. LESLIE R RUST
+
+133. LEE SANDERSON
+
+134. MARSHALL C SCOTT
+
+135. CHRISTOPHER W SCOTT
+
+136. REBECCA P SHAW
+
+137. BEN SIDSAPH
+
+138. JACK A SKAYMAN
+
+139. NICHOLAS A SMITH
+
+140. WILLIAM SMITH
+
+141. DAVID J SMITH
+
+142. JASON SMYTH
+
+143. VICTORIA T SPEED
+
+144. THOMAS L STARK
+
+145. DARREN A STEDMAN
+
+146. CARL C STEVENS
+
+147. ROBERT TANNER
+
+148. PAUL J TAYLOR
+
+149. HEIDI TELFORD
+
+150. DAN H THOMAS
+
+151. LEWIS T THOMPSON
+
+152. DAVID J THOMPSON
+
+153. ANDREW W THOMPSON
+
+154. DAVID TODD
+
+155. PAUL TOWNSEND-CARDEW
+
+156. MALCOLM D TRAVERS
+
+157. IAIN J TROTTER
+
+158. ANDREW D TWYCROSS
+
+159. BENJAMIN W VENABLES
+
+160. DAVID J WALL
+
+161. LUKE W WHATTLER
+
+162. PAUL K WHITE
+
+163. CLINT J WILCOX
+
+164. SOPHIE L WILLIAMS
+
+165. MARK WILLIAMSON
+
+166. MATTHEW J WILSON
+
+167. CHIRSTOPHER J WOOD
+
+168. VICKY YORK
+
+169. NEIL C PERRETT
+
+170. IAN A SIMPSON
+
+171. ANDREW J BRAITHWAITE
+
+172. LAUREN BELL
+
+173. SHAUN BELLEW
+
+174. TONY BENNET
+
+175. MARK BENTLEY
+
+176. DANIEL BEWS
+
+177. ANDREA DEAN
+
+178. JIDITH ZEUG (Alemania)
+
+179. M NOEL (St Vincent)
+
+180. JOELI I LEQUETA (Fiji)
+
+181. CHEUNG KAU LEE (China)
