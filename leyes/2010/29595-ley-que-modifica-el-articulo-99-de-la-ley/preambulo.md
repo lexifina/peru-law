@@ -1,0 +1,15 @@
+# Preámbulo
+
+LEY Nº 29595 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Lima, viernes 8 de octubre de 2010 427211 Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA EL ARTÍCULO 99º DE LA LEY NÚM. 23733, LEY UNIVERSITARIA,
+
+INCORPORANDO EN SUS ALCANCES A
+
+CENTROS SUPERIORES DE ARTE Y MÚSICA
