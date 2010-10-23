@@ -1,0 +1,16 @@
+# Preámbulo
+
+LEY Nº 29605 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY DE ORGANIZACIÓN Y FUNCIONES
+DEL MINISTERIO DE DEFENSA
+
+TÍTULO I
+
+DISPOSICIONES GENERALES
