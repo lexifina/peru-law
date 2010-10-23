@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 29604 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA LOS ARTÍCULOS 46º-B y 46º-C DEL CÓDIGO PENAL Y EL ARTÍCULO 46º DEL
+
+CÓDIGO DE EJECUCIÓN PENAL
