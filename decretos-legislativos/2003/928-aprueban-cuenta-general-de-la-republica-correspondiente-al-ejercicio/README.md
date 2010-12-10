@@ -1,6 +1,6 @@
-# Decreto Legislativo N° 928, APRUEBAN CUENTA GENERAL DE LA REPÚBLICA CORRESPONDIENTE AL EJERCICIO 2001
+# Decreto Legislativo N° 928, APRUEBAN CUENTA GENERAL DE LA REPÚBLICA CORRESPONDIENTE AL EJERCICIO 2001 (declarada no vigente por la Ley N° 29629)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00928.pdf>
-- Date: 2003-03-04 (día siguiente de su publicación en el diario oficial El Peruano (2003-03-03): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"); su texto prevé además: "entrará en vigencia desde la fecha de su expedición y será refrendado por el Presidente del Consejo de Ministros, Ministro de Agricultura, Ministro de Salud, Mi")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/29629.pdf>
+- Date: 2010-12-10 (día siguiente de la publicación de la Ley N° 29629 en El Peruano (2010-12-09): Constitución, art. 109; catálogo ADLP: 'Norma declarada "No vigente" por la Ley Nº 29629')
 - Text layer: born-digital
 - Units: 4
