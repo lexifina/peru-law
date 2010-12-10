@@ -1,5 +1,7 @@
 # Preámbulo
 
+> Norma declarada no vigente por la Ley N° 29629 (Ley que continúa el proceso de consolidación del espectro normativo peruano: se declara la no pertenencia al ordenamiento jurídico vigente de normas con rango de ley que dispusieron medidas exclusivamente de carácter presupuestal y que aprobaron la cuenta general de la república), publicada en el diario oficial El Peruano el 2010-12-09. Texto conservado como fue publicado.
+
 DECRETO LEGISLATIVO
 Nº 907 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
 
