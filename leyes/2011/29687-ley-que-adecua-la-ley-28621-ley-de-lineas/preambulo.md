@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 29687 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE ADECUA LA LEY 28621,
+LEY DE LÍNEAS DE BASE
+DEL DOMINIO MARÍTIMO DEL PERÚ
