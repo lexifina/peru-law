@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 29738 EL PRESIDENTE DE LA REPUBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY DE REACTIVACIÓN Y PROMOCIÓN DEL
+
+PARQUE INDUSTRIAL DE CHICLAYO
