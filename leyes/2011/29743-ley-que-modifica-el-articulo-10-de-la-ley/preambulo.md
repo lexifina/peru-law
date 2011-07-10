@@ -1,0 +1,15 @@
+# Preámbulo
+
+LEY Nº 29743 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA EL ARTÍCULO 10
+DE LA LEY 28716, LEY DE CONTROL
+
+INTERNO DE LAS ENTIDADES
+DEL ESTADO
