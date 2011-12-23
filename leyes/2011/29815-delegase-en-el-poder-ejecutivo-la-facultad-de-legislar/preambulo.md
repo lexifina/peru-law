@@ -1,0 +1,13 @@
+# Preámbulo
+
+LEY Nº 29815 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+DELÉGASE EN EL PODER EJECUTIVO
+LA FACULTAD DE LEGISLAR EN MATERIAS
+DE MINERÍA ILEGAL
