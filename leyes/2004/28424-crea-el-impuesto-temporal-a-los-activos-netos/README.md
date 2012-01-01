@@ -1,6 +1,6 @@
-# Ley N° 28424, CREA EL IMPUESTO TEMPORAL A LOS ACTIVOS NETOS
+# Ley N° 28424, CREA EL IMPUESTO TEMPORAL A LOS ACTIVOS NETOS (modificada por la Ley N° 29717: art. 4-A)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/28424.pdf>
-- Date: 2004-12-22 (día siguiente de su publicación en el diario oficial El Peruano (2004-12-21): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://busquedas.elperuano.pe/api/archivo/file/19vBaoDUqKdA1BS3rWiqIR/*/658087-1.pdf>
+- Date: 2012-01-01 (día en que rige la Ley N° 29717 que la modifica: fecha fijada en su propio texto: "entra en vigencia el 1 de enero de 2012")
 - Text layer: decoded from the PDF's embedded glyph outlines
-- Units: 11
+- Units: 12
