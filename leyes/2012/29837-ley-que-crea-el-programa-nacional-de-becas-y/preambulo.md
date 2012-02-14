@@ -1,0 +1,14 @@
+# Preámbulo
+
+ley Nº 29837 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE CREA EL PROGRAMA NACIONAL
+DE BECAS Y CRÉDITO EDUCATIVO
