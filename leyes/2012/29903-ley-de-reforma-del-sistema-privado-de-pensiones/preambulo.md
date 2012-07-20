@@ -1,0 +1,16 @@
+# Preámbulo
+
+LEY Nº 29903 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+La Comisión Permanente del
+
+Ha dado la Ley siguiente:
+
+LA COMISIÓN PERMANENTE DEL
+
+CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY DE REFORMA
+DEL SISTEMA PRIVADO DE PENSIONES
