@@ -1,0 +1,13 @@
+# Preámbulo
+
+ley nº 29967 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE AMPLÍA LOS ALCANCES
+DEL ARTÍCULO 20 DE LA LEY 29951
+Y DICTA OTRAS DISPOSICIONES
