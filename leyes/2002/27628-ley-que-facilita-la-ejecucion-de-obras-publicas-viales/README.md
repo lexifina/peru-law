@@ -1,6 +1,6 @@
-# Ley N° 27628, LEY QUE FACILITA LA EJECUCIÓN DE OBRAS PÚBLICAS VIALES
+# Ley N° 27628, LEY QUE FACILITA LA EJECUCIÓN DE OBRAS PÚBLICAS VIALES (modificada por la Ley N° 29951: art. 2, 3)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/27628.pdf>
-- Date: 2002-01-10 (día siguiente de su publicación en el diario oficial El Peruano (2002-01-09): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://busquedas.elperuano.pe/api/archivo/file/6W9Wwu1FK_Q9gfN0WpK5P0/*/874014-1.pdf>
+- Date: 2013-01-01 (día en que rige la Ley N° 29951 que la modifica: fecha fijada en su propio texto: "entra en vigencia a partir del 1 de enero de 2013, salvo los párrafos 16")
 - Text layer: decoded from the PDF's embedded glyph outlines
 - Units: 4
