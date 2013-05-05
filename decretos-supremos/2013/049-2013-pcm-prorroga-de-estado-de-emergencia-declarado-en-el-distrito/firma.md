@@ -3,21 +3,13 @@
 Dado en la Casa de Gobierno, en Lima, a los tres días del mes de mayo del año dos mil trece.
 
 OLLANTA HUMALA TASSO
-
 Presidente Constitucional de la República
 
 JUAN F. JIMÉNEZ MAYOR
-
 Presidente del Consejo de Ministros
 
 PEDRO CATERIANO BELLIDO
-
 Ministro de Defensa
 
 WILFREDO PEDRAZA SIERRA
-
-Ministro del Interior
-
-EDA A. RIVAS FRANCHINI
-
-Ministra de Justicia y Derechos Humanos
+Ministro del Interior EDA A. RIVAS FRANCHINI Ministra de Justicia y Derechos Humanos
