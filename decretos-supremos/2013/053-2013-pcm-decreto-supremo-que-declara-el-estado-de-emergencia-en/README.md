@@ -1,0 +1,6 @@
+# Decreto Supremo N° 053-2013-PCM, Decreto Supremo que declara el Estado de Emergencia en el distrito de Mangas  de la provincia de Bolognesi  los distritos de Huaraz  Olleros  La Libertad y Pira  de la provincia de Huaraz  los distritos de San Marcos y Huachis  de la provincia de Huari  distrito de Mancos  de la provincia de Yungay  los distritos de Pueblo Libre y Huata  de la provincia de Huaylas  distritos de Piscobamba  Lucma y Llumpa  de la provincia de Mariscal Luzuriaga  distrito de Pallasca  de la provincia de Pallasca  distrito de Cashapampa  de la provincia de Sihuas  distrito de San Luis  de la provincia de Carlos Fermin Fitzcarrald  distrito de Tapacocha  de la provincia de Recuay  distrito de Santa  de la provincia de Santa  y el distrito de Pariahuanca  de la provincia de Carhuaz  en el departamento de Ancash
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=MjNVTlVOVU5VTlVOOVdVTllCUzg5V1lCTEhUTV9fWENUTVM4V1ZTOFlY>
+- Date: 2013-05-16 (día siguiente de su publicación en el diario oficial El Peruano (2013-05-15): Constitución, art. 109 y Ley 29158, art. 11 (la norma reglamentaria rige desde el día siguiente de su publicación))
+- Text layer: born-digital
+- Units: 3
