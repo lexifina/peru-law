@@ -1,0 +1,31 @@
+# Preámbulo
+
+DECRETO SUPREMO
+N° 158-2013-EF
+EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, mediante Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013 se aprueba entre otros, el Presupuesto Institucional del Pliego 013:
+
+Ministerio de Agricultura - MINAG;
+
+Que, en los numerales 5.1 y 5.2 del artículo 5 del Reglamento de Organización y Funciones del Ministerio de Agricultura, aprobado mediante Decreto Supremo Nº 0312008-AG, se establece que es función del Ministerio formular y supervisar, diseñar, elaborar planes en aspectos de Política Nacional Agraria, entre otros, así como dictar las normas
+
+para la gestión integral, social, eficiente y moderna de los recursos hídricos, en concordancia con el Sistema Nacional de Gestión Ambiental, así como ejercer competencias compartidas con los gobiernos regionales y locales en materia de promover la ampliación de las tierras dedicadas a la agricultura, fomentando el desarrollo de proyectos de irrigación y otros mecanismos de aprovechamiento de las tierras con aptitud agraria en coordinación con los sectores e instituciones competentes, conforme a Ley;
+
+Que, el numeral 11.1 del artículo 11 de la Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, establece que los recursos públicos que se asignen en los presupuestos institucionales de las entidades del Gobierno Nacional para la ejecución de proyectos de inversión en los gobiernos regionales o los gobiernos locales se transfieren bajo la modalidad de modificación presupuestaria en el nivel institucional, aprobada mediante Decreto Supremo refrendado por el Ministro del sector correspondiente y el Ministro de Economía y Finanzas, previa suscripción de convenio;
+
+Que, el numeral 11.2 del artículo 11 de la citada Ley, señala que, previamente a la transferencia de recursos, los proyectos de inversión pública deben contar con viabilidad en el marco del Sistema Nacional de Inversión Pública (SNIP), y las transferencias de recursos que se efectúen en el marco de la presente disposición sólo se autorizan hasta el segundo trimestre del año 2013; asimismo, dispone que cada pliego presupuestario del Gobierno Nacional es responsable de la verificación y seguimiento, lo que incluye el monitoreo financiero de los recursos, del cumplimiento de las acciones contenidas en el convenio y en el cronograma de ejecución del proyecto de inversión pública, para lo cual realiza el monitoreo correspondiente;
+
+Que, el tercer párrafo del artículo 80 del Texto Único Ordenado de la Ley N° 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo N° 304-2012-EF, establece, entre otros, que las entidades que tengan a cargo programas presupuestales pueden realizar modificaciones a nivel institucional con cargo a los recursos asignados a los programas presupuestales siempre que el pliego habilitado tenga a su cargo productos o proyectos del mismo programa;
+
+señalando que dichas transferencias se realizan mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas, previo informe favorable de la Dirección General de Presupuesto Público;
+
+Que, mediante el Informe Nº 106-2013-AG-UPRES/ OPP, la Unidad de Presupuesto Sectorial de la Oficina de Planeamiento y Presupuesto del Ministerio de Agricultura, emite opinión favorable a la transferencia de recursos del Pliego 013 Ministerio de Agricultura a favor del Gobierno Regional del Departamento de Moquegua, indicando que el Pliego cuenta con saldos presupuestales en la Fuente de Financiamiento Recursos Ordinarios hasta por el monto de SESENTA MILLONES Y 00/100 NUEVOS SOLES (S/. 60 000 000,00) para financiar la ejecución de un (01) Proyecto de Inversión Pública de infraestructura de riego, declarado viable en el marco del Sistema Nacional de Inversión Pública – SNIP, para lo cual se ha suscrito el convenio correspondiente; en mérito de lo cual, con Oficios N°s. 0539 y 0557-2013-AG-SEGMA, la Secretaria General del referido Ministerio solicita la transferencia de partidas a favor del Gobierno Regional del Departamento de Moquegua;
+
+De conformidad con el artículo 11 de la Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal
+
+2013 y el artículo 80 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo Nº 304-2012-EF;
+
+DECRETA:
