@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 30077 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY CONTRA EL CRIMEN ORGANIZADO
+
+TÍTULO I
+OBJETO, DEFINICIÓN Y ÁMBITO DE APLICACIÓN
