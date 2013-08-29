@@ -1,0 +1,6 @@
+# Decreto Supremo N° 097-2013-PCM, Decreto Supremo que declara el Estado de Emergencia en los distritos de Macusani Ajoyani Ayapata Coasa Corani Crucero Ituata Ollachea Usicayos de la provincia de Carabaya  distritos de Patambuco Quiaca Phara Limbani Cuyocuyo en la provincia de Sandia  distritos de Santa Lucia Palca Vilavila Paratia Ocuviri de la provincia de Lampa  distritos de Quilcapuncu Ananea Sina de la provincia de San Antonio de Putina  distritos de Umachiri Nunoa Antauta de la provincia de Melgar  distritos de San Jose Potoni Munani de la provincia de Azangaro  distritos San Antonio (San Antonio de Esquilache) Manazo Vilque Tiquillaca acora Pichacani (Laraqueri) en la provincia de Puno  distritos de Santa Rosa (Mazo Cruz) Conduriri Capazo de la provincia de El Collao y el distrito de Cojata de la provincia de Huancane en el departamento de Puno
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=MjNYQ1hDWENYQ1hDTEhYQ1lCUzg5V1lCTEg5V19fOVdUTVlYWUJYQ1lY>
+- Date: 2013-08-29 (día siguiente de su publicación en el diario oficial El Peruano (2013-08-28): Constitución, art. 109 y Ley 29158, art. 11 (la norma reglamentaria rige desde el día siguiente de su publicación))
+- Text layer: born-digital
+- Units: 4
