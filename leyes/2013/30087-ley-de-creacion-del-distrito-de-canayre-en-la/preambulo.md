@@ -1,0 +1,15 @@
+# Preámbulo
+
+ley nº 30087 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY DE CREACIÓN DEL DISTRITO DE
+
+CANAYRE EN LA PROVINCIA DE HUANTA,
+
+DEPARTAMENTO DE AYACUCHO
