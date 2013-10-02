@@ -1,0 +1,14 @@
+# Preámbulo
+
+LEY Nº 30088 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República ha dado la Ley siguiente:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE DECLARA EL 26 DE AGOSTO DE
+
+CADA AÑO, COMO EL DÍA NACIONAL DE
+LAS PERSONAS ADULTAS MAYORES
