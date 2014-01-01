@@ -1,0 +1,12 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los trece días del mes de setiembre del año dos mil trece.
+
+OLLANTA HUMALA TASSO
+Presidente Constitucional de la República
+
+LUIS MIGUEL CASTILLA RUBIO
+Ministro de Economía y Finanzas
+
+PATRICIA SALAS O’BRIEN
+Ministra de Educación
