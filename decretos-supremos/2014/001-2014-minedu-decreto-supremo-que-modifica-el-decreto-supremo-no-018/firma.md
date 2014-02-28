@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiséis días del mes de febrero del año dos mil catorce.
+
+OLLANTA HUMALA TASSO
+Presidente Constitucional de la República
+
+JAIME SAAVEDRA CHANDUVÍ
+Ministro de Educación
