@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los doce días del mes de mayo del año dos mil catorce.
+
+OLLANTA HUMALA TASSO
+Presidente Constitucional de la República
+
+RENÉ CORNEJO DÍAZ
+Presidente del Consejo de Ministros
