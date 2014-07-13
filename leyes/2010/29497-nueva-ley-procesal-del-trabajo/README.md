@@ -1,6 +1,6 @@
-# Ley N° 29497, NUEVA LEY PROCESAL DEL TRABAJO
+# Ley N° 29497, NUEVA LEY PROCESAL DEL TRABAJO (modificada por la Ley N° 30229: art. 13)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/7iAG-h564LLBpCmfy54UID/*/446284-1.pdf>
-- Date: 2010-01-16 (día siguiente de su publicación en el diario oficial El Peruano (2010-01-15), según su propio texto: "entra en vigencia a los seis (6) meses de publicada en el Diario Oficial El Peruano, a excepción de lo dispuesto en las Disposiciones Transitorias, que entran e")
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNMSExITEhMSDlXV1ZZQlRNOVdZQkxIOVdfX1VOWENYQ1lYWUI5VzlX>
+- Date: 2014-07-13 (día en que rige la Ley N° 30229 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2014-07-12): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
 - Text layer: born-digital
 - Units: 68
