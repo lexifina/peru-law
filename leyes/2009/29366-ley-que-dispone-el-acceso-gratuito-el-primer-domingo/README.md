@@ -1,6 +1,6 @@
-# Ley N° 29366, LEY QUE DISPONE EL ACCESO GRATUITO EL PRIMER DOMINGO DE CADA MES DE LOS ESTUDIANTES A LOS MONUMENTOS ARQUEOLÓGICOS, MUSEOS Y LUGARES HISTÓRICOS EN EL ÁMBITO NACIONAL
+# Ley N° 29366, LEY QUE DISPONE EL ACCESO GRATUITO EL PRIMER DOMINGO DE CADA MES DE LOS ESTUDIANTES A LOS MONUMENTOS ARQUEOLÓGICOS, MUSEOS Y LUGARES HISTÓRICOS EN EL ÁMBITO NACIONAL (modificada por la Ley N° 30260: art. 1)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/5CghVUDhaAy8rS0_PX_IEr/*/354147-1.pdf>
-- Date: 2009-05-30 (día siguiente de su publicación en el diario oficial El Peruano (2009-05-29), según su propio texto: "entra en vigencia a los treinta (30) días calendario, contados a partir del día siguiente de su publicación en el Diario Oficial El Peruano")
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDM5VzlXOVc5V1lCOVc5V1RNOVdZQkxIOVdfX1RNVU5VTlhDVU45VzlX>
+- Date: 2014-11-02 (día en que rige la Ley N° 30260 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2014-11-01), según su propio texto: "entra en vigencia el día siguiente de su publicación en el diario oficial El Peruano")
 - Text layer: born-digital
 - Units: 3
