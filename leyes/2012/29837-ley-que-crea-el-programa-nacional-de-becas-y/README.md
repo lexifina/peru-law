@@ -1,6 +1,6 @@
-# Ley N° 29837, LEY QUE CREA EL PROGRAMA NACIONAL DE BECAS Y CRÉDITO EDUCATIVO
+# Ley N° 29837, LEY QUE CREA EL PROGRAMA NACIONAL DE BECAS Y CRÉDITO EDUCATIVO (modificada por la Ley N° 30281: art. 1)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/FCOmWzCxKznBmTxzoJjGTk/*/752605-1.pdf>
-- Date: 2012-02-14 (día siguiente de su publicación en el diario oficial El Peruano (2012-02-13): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNUTVRNVE1UTVlCTEg5V1RNOVdZQkxIOVdfXzlXTEhZQlM4V1Y5VzlX>
+- Date: 2015-01-01 (día en que rige la Ley N° 30281 que la modifica: fecha fijada en su propio texto: "entra en vigencia a partir del 1 de enero de 2015, salvo los artículos 17 y 20, la sétima, novena, décima sétima, trigésima quinta, cuadragésima sexta, cuadragé")
 - Text layer: born-digital
 - Units: 9
