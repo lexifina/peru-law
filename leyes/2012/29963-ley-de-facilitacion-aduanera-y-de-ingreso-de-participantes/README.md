@@ -1,6 +1,6 @@
-# Ley N° 29963, LEY DE FACILITACIÓN ADUANERA Y DE INGRESO DE PARTICIPANTES PARA LA REALIZACIÓN DE EVENTOS INTERNACIONALES DECLARADOS DE INTERÉS NACIONAL
+# Ley N° 29963, LEY DE FACILITACIÓN ADUANERA Y DE INGRESO DE PARTICIPANTES PARA LA REALIZACIÓN DE EVENTOS INTERNACIONALES DECLARADOS DE INTERÉS NACIONAL (modificada por la Ley N° 30281: art. 3)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/ASak-wTfa_e8IZEZ0_-OO6/*/878479-1.pdf>
-- Date: 2012-12-15 (día siguiente de su publicación en el diario oficial El Peruano (2012-12-14), según su propio texto: "entra en vigencia el día siguiente de su publicación en el diario oficial El Peruano y rige para los eventos internacionales que se desarrollen hasta el 31 de d")
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNUTVRNVE1UTVlCTEg5V1RNOVdZQkxIOVdfXzlXTEhZQlM4V1Y5VzlX>
+- Date: 2015-01-01 (día en que rige la Ley N° 30281 que la modifica: fecha fijada en su propio texto: "entra en vigencia a partir del 1 de enero de 2015, salvo los artículos 17 y 20, la sétima, novena, décima sétima, trigésima quinta, cuadragésima sexta, cuadragé")
 - Text layer: born-digital
 - Units: 11
