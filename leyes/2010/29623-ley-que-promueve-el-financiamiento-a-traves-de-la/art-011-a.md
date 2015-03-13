@@ -1,0 +1,3 @@
+# Artículo 11 a
+
+.- Sanciones en caso de incumplimiento por parte de las imprentas autorizadas Las imprentas autorizadas por la Sunat cuyo incumplimiento a la obligación de imprimir la tercera copia correspondiente a la Factura Negociable sea detectado hasta en dos oportunidades serán sancionadas con el retiro temporal por 60 días calendario del Registro de Imprentas Autorizadas a cargo de la Sunat. En caso de que la Sunat compruebe dicho incumplimiento en una oportunidad adicional, la imprenta infractora será sancionada con el retiro temporal del referido registro por 90 días. En caso de que la Sunat verifique un nuevo incumplimiento por parte de la imprenta, esta será sancionada con el retiro definitivo del mencionado registro
