@@ -1,0 +1,38 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiocho días del mes de mayo del año dos mil quince.
+
+OLLANTA HUMALA TASSO
+Presidente de la República
+
+ALONSO SEGURA VASI
+Ministro de Economía y Finanzas ANEXO
+
+MONTOS A TRANSFERIR A FAVOR DE LOS GOBIERNOS
+
+LOCALES POR EL CUMPLIMIENTO DE LAS METAS
+
+FIJADAS AL 31 DE DICIEMBRE DEL AÑO 2014 DEL PLAN DE
+
+INCENTIVOS A LA MEJORA DE LA GESTIÓN Y
+
+MODERNIZACIÓN MUNICIPAL (PI)
+N° Ubigeo Departamento Provincia Distrito Clasificación municipal Asignación de recursos por el cumplimiento de metas PI al
+
+31 de Diciembre del año 2014 (S/.)
+
+1 010101 AMAZONAS CHACHAPOYAS CHACHAPOYAS CPB 171.289
+
+2 021510 ANCASH PALLASCA SANTA ROSA No CP, menos de 500 VVUU 6.248
+
+3 030605 APURIMAC CHINCHEROS OCOBAMBA No CP, menos de 500 VVUU 33.783
+
+4 051002 AYACUCHO VICTOR FAJARDO ALCAMENCA No CP, más de
+
+500 VVUU 4.734
+
+5 150123 LIMA LIMA PACHACAMAC CPB 2.662.029
+
+6 150801 LIMA HUAURA HUACHO CPB 348.457
+
+TOTAL 3.226.540
