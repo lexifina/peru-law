@@ -1,0 +1,68 @@
+# Preámbulo
+
+DECRETO SUPREMO
+N° 198-2015-EF
+EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, la Ley Nº 30156, Ley de Organización y Funciones del Ministerio de Vivienda, Construcción y Saneamiento, establece que dicho Ministerio tiene por finalidad normar y promover el ordenamiento, mejoramiento, protección e integración de los centros poblados, urbanos y rurales, como sistema sostenible en el territorio nacional;
+
+asimismo, señala que tiene competencia en materia de vivienda, construcción, saneamiento, urbanismo, desarrollo urbano, bienes estatales y propiedad urbana;
+
+ejerciendo competencias compartidas con los gobiernos regionales y locales en dichas materias;
+
+Que, el numeral 11.1 del artículo 11 de la Ley Nº 30281, Ley de Presupuesto del Sector Público para el Año Fiscal 2015, establece que, los recursos públicos que se asignen en los presupuestos institucionales de las entidades del Gobierno Nacional para la ejecución de proyectos de inversión en los Gobiernos Regionales o los Gobiernos Locales, se transfieren bajo la modalidad de modificación presupuestaria en el nivel institucional, aprobada mediante Decreto Supremo refrendado por el Ministro del sector correspondiente y el Ministro de Economía y Finanzas, previa suscripción de convenio;
+
+Que, el numeral 11.2 del citado artículo 11 y el artículo 4 de la Ley N° 30324, Ley que establece medidas presupuestarias para el Año Fiscal 2015, señalan que, previamente a la transferencia de recursos, los proyectos de inversión pública deben contar con viabilidad en el marco del Sistema Nacional de Inversión Pública (SNIP), así como con el registro en el Banco de Proyectos del
+
+SNIP del informe de consistencia del estudio definitivo o expediente técnico detallado, o con el registro de Variaciones en la Fase de Inversión, o con el registro de la Verificación de Viabilidad en el Banco de Proyectos del SNIP, a los que se refiere la Directiva N° 001-2011EF/68.01, Directiva General del Sistema Nacional de Inversión Pública, aprobada por Resolución Directoral N° 003-2011-EF/68.01 y modificatorias, señalando que dichas transferencias de recursos sólo se autorizan hasta el segundo trimestre del año 2015; indicándose que cada pliego presupuestario del Gobierno Nacional es responsable de la verificación y seguimiento, lo que incluye el monitoreo financiero de los recursos, del cumplimiento de las acciones contenidas en el convenio y en el cronograma de ejecución del proyecto de inversión pública, para lo cual realiza el monitoreo correspondiente;
+
+Que, el numeral 3.1 del artículo 3 del Decreto Legislativo N° 1176, Decreto Legislativo para promover, fomentar y agilizar la inversión pública, establece como nuevo plazo para las transferencias de recursos a la que se refiere el numeral 11.2 del artículo 11 de la Ley N° 30281, Ley de Presupuesto del Sector Público para el Año Fiscal 2015 modificado por el artículo 4 de la Ley N° 30324, Ley que establece medidas presupuestarias para el Año Fiscal 2015, hasta el 31 de julio de 2015;
+
+Que, el numeral 3.2 del citado artículo 3 dispone que las transferencias de recursos que se aprueben en el marco del nuevo plazo establecido en el numeral 3.1, destinada a financiar proyectos de inversión con un monto de inversión total mayor o igual a S/. 3 000 000,00 (TRES MILLONES Y 00/100 NUEVOS SOLES), que no correspondan a proyectos de inversión pública ejecutados por Empresas del Estado bajo el ámbito de FONAFE o por una entidad prestadora de servicios de saneamiento (EPS), se efectuará sólo hasta por un ochenta por ciento (80%) del valor total pactado o a ser pactado en el convenio, para ser transferido en el año fiscal 2015;
+
+asimismo, indica que la transferencia del veinte por ciento (20%) restante se financia con cargo a los recursos de la reserva de contingencia; para lo cual, el numeral 3.3 del citado artículo señala que vencido el plazo dispuesto en el numeral 3.1 del artículo 3, los recursos del presupuesto institucional de las entidades del Gobierno Nacional que no hubieren sido transferidos en el marco de lo establecido por dicho artículo, se sujetan a lo dispuesto por el artículo
+
+1 del Decreto Legislativo N° 1176;
+
+Que, en ese contexto, el numeral 1.1 del artículo
+
+1 del Decreto Legislativo N° 1176 autoriza, durante el año fiscal 2015, la aprobación de modificaciones presupuestarias en el nivel institucional, por la fuente de financiamiento Recursos Ordinarios, con cargo a los recursos del presupuesto institucional de las entidades del Gobierno Nacional, por la citada fuente de financiamiento, a favor de la Reserva de Contingencia a la que se refiere el artículo 44 del Texto Único Ordenado de la Ley N° 28411, Ley General del Sistema Nacional de Presupuesto, aprobado por Decreto Supremo N° 304-2012-EF, mediante decreto supremo refrendado por el Presidente del Consejo de Ministros y el Ministro de Economía y Finanzas;
+
+Que, el numeral 80.2 del artículo 80 del Texto Único Ordenado de la Ley N° 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo N° 304-2012-EF y modificatorias, establece, entre otros, que las entidades que tengan a cargo programas presupuestales pueden realizar modificaciones presupuestarias a nivel institucional con cargo a los recursos asignados a los programas, siempre que el pliego habilitado tenga a su cargo productos o proyectos del mismo programa, señalando que dichas transferencias se realizarán mediante decreto supremo refrendado por el Ministro de Economía y Finanzas, previo informe favorable de la Dirección General de Presupuesto Público;
+
+Que, el artículo 4 del Decreto Legislativo N° 1176, dispone, excepcionalmente, que en el caso de las transferencias a que se refiere el numeral 80.2 del artículo
+
+80 de la Ley N° 28411, Ley General del Sistema Nacional de Presupuesto, el plazo establecido por dicho numeral no se aplica, para el año fiscal 2015;
+
+Que, con Memorándums N°s. 181 y 180-2015/ VIVIENDA/VMVU, el Viceministro de Vivienda y Urbanismo del Ministerio de Vivienda, Construcción y Saneamiento, en el marco de lo dispuesto por el artículo
+
+11 de la Ley N° 30281, solicita gestionar dispositivos legales que autoricen Transferencias de Partidas a favor de diversos pliegos Gobiernos Locales, en la fuente de financiamiento Recursos Ordinarios, para financiar, entre otros, la ejecución de sesenta y ocho (68) proyectos de inversión pública de infraestructura urbana, hasta por la suma de DOSCIENTOS CUARENTA Y UN MILLONES
+
+DOSCIENTOS SESENTA Y DOS MIL DOSCIENTOS
+
+CINCUENTA Y SIETE Y 00/100 NUEVOS SOLES (S/.
+
+241 262 257,00), los cuales, según los Informes N°s.
+
+085 y 084-2015-VIVIENDA-VMVU-PMIB de la Dirección Ejecutiva del Programa Mejoramiento Integral de Barrios, se encuentran viables en el marco del Sistema Nacional de Inversión Pública y cuentan con los convenios y/o adendas correspondientes; precisando que el financiamiento será atendido con cargo a los recursos del programa presupuestal 0108: Mejoramiento Integral de Barrios, Unidad Ejecutora 001: Ministerio de Vivienda, Construcción y Saneamiento - Administración General;
+
+Que, asimismo, mediante los Informes N°s 085 y 084-2015-VIVIENDA-VMVU-PMIB señalados en el considerando precedente, se indica que el Programa Mejoramiento Integral de Barrios cuenta con los recursos presupuestales necesarios para efectuar la Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2015, en el marco de lo establecido por el numeral
+
+3.3 del artículo 3 del Decreto Legislativo N° 1176, a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, hasta por la suma de SESENTA MILLONES
+
+TRESCIENTOS QUINCE MIL QUINIENTOS SESENTA Y
+
+CUATRO Y 00/100 NUEVOS SOLES (S/. 60 315 564,00);
+
+Que, la Oficina General de Planeamiento y Presupuesto del Ministerio de Vivienda, Construcción y Saneamiento, mediante Memorandos Nºs. 2146 y 2145-2015/VIVIENDA-OGPP, emite opinión favorable en materia presupuestal sobre las transferencias de recursos antes referidas; informando que los proyectos de inversión pública a financiar cuentan con declaratoria de viabilidad en el marco del Sistema Nacional de Inversión Pública y con la disponibilidad presupuestal en la fuente de financiamiento Recursos Ordinarios del Presupuesto Institucional 2015 del pliego 037: Ministerio de Vivienda, Construcción y Saneamiento, Programa Presupuestal 0108: Mejoramiento Integral de Barrios, para financiar las transferencias de recursos comprendidas en el presente decreto supremo; en mérito de lo cual, a través de los Oficios N°s. 899 y 900-2015/VIVIENDA-SG, el Ministerio de Vivienda, Construcción y Saneamiento solicita dar trámite a las referidas transferencias de recursos;
+
+Que, en consecuencia resulta necesario autorizar una Transferencia de Partidas del pliego Ministerio de Vivienda, Construcción y Saneamiento a favor de diversos pliegos de los Gobiernos Locales, así como a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, hasta por la suma total de TRESCIENTOS UN MILLONES QUINIENTOS SETENTA Y SIETE MIL
+
+OCHOCIENTOS VEINTIUNO Y 00/100 NUEVOS SOLES
+(S/. 301 577 821,00), para el financiamiento de sesenta y ocho (68) proyectos de inversión pública de infraestructura urbana, con cargo a la fuente de financiamiento Recursos Ordinarios; en el marco de lo dispuesto en las normas indicadas en los considerandos precedentes;
+
+De conformidad con lo establecido por el artículo 11 de la Ley Nº 30281, Ley de Presupuesto del Sector Público para el Año Fiscal 2015; el artículo 4 de la Ley N° 30324, Ley que establece medidas presupuestarias para el Año Fiscal 2015, los artículos 3 y 4 del Decreto Legislativo N° 1176, Decreto Legislativo para promover, fomentar y agilizar la inversión pública y el artículo 80 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo Nº 304-2012-EF y modificatorias;
+
+DECRETA:
