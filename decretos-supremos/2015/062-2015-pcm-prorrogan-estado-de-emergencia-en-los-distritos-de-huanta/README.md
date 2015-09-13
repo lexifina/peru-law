@@ -1,0 +1,6 @@
+# Decreto Supremo N° 062-2015-PCM, Prorrogan Estado de Emergencia en los distritos de Huanta Ayahuanco Luricocha Santillana Sivia Llochegua Canayre Uchuraccay y Pucacolpa de la provincia de Huanta y provincia de La Mar del departamento de Ayacucho  en los distritos de Pampas Acraquia Colcabamba Daniel Hernandez Huachocolpa Huaribamba Quishuar Salcabamba Salcahuasi San Marcos de Rocchac Surcubamba Tintay Puncu Quichuas y Andaymarca de la provincia de Tayacaja del departamento de Huancavelica  en los distritos de Kimbiri Pichari Vilcabamba Inkawasi y Villa Virgen de la provincia de La Convencion del departamento del Cusco  en los distritos de Coviriali Llaylla Mazamari Pampa Hermosa Pangoa y Rio Tambo de la provincia de Satipo  en los distritos de Andamarca y Comas de la provincia de Concepcion  y en los distritos de Santo Domingo de Acobamba y Pariahuanca de la provincia de Huancayo del departamento de Junin
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNMSExITEhMSDlXWVhZQlVOOVdZQkxITEhfX1dWVU5YQ1ZCWENMSDlX>
+- Date: 2015-09-13 (día siguiente de su publicación en el diario oficial El Peruano (2015-09-12): Constitución, art. 109 y Ley 29158, art. 11 (la norma reglamentaria rige desde el día siguiente de su publicación))
+- Text layer: born-digital
+- Units: 6
