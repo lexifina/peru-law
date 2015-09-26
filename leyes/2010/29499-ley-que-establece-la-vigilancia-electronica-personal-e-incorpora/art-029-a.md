@@ -27,12 +27,11 @@ a) Para el caso de procesados, el juez podrá aplicar cualquiera de las otras re
 b) Para el caso de condenados, el juez podrá revertir la conversión otorgada en una de pena privativa de libertad.
 
 c) Para el caso de condenados que obtengan los beneficios penitenciarios de semilibertad o liberación condicional, el juez podrá otorgar dichos beneficios sin sujeción a la vigilancia electrónica personal, salvo que excepcionalmente, de manera motivada y razonable este sustente que el grado de peligrosidad del condenado justifique la imposición de la vigilancia electrónica personal.
+Artículo 3.- De la procedencia de la vigilancia electrónica personal La vigilancia electrónica procede:
 
-Artículo 3º.- De la procedencia de la vigilancia electrónica personal La vigilancia electrónica personal procede:
+a) Para el caso de los procesados, cuando la imputación se refiera a la presunta comisión de delitos sancionados con una pena no mayor a ocho (08) años.
 
-a) Para el caso de los procesados, cuando la imputación se refiera a la presunta comisión de delitos sancionados con una pena no mayor a seis (6) años.
-
-b) Para el caso de los condenados que tengan impuesta una sentencia condenatoria de pena privativa de la libertad efectiva no mayor a seis (6) años.
+b) Para el caso de los condenados, que tengan impuesta una sentencia condenatoria de pena privativa de libertad efectiva no mayor a ocho (08) años
 
 Artículo 4º.- Incorporación del artículo 29º-A al Código Penal, Decreto Legislativo núm. 635 Incorpórase el artículo 29º-A al Código Penal promulgado mediante Decreto Legislativo núm. 635, en los términos siguientes:
 
