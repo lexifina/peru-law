@@ -1,0 +1,38 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 306-2015-EF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, de conformidad con lo establecido en la Ley Nº 29792, Ley de creación, organización y funciones del Ministerio de Desarrollo e Inclusión Social, compete a este Ministerio formular, planear, dirigir, coordinar, ejecutar, supervisar y evaluar las políticas nacionales y sectoriales en materias de desarrollo e inclusión social;
+
+Que, de acuerdo a lo señalado en el artículo 23 de la Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, cuyos alcances han sido ampliados por la Quincuagésima Octava Disposición Complementaria Final de la Ley Nº 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014 y la Trigésima Sexta Disposición Complementaria Final de la Ley Nº 30281, Ley de Presupuesto del Sector Público para el Año Fiscal 2015, el Fondo para la Inclusión Económica en Zonas Rurales (FONIE), a cargo del Ministerio de Desarrollo e Inclusión Social (MIDIS), tiene por finalidad financiar la elaboración de estudios de preinversión, la reformulación de estudios de proyectos de inversión pública que no se encuentren en etapa de ejecución, la ejecución de proyectos de inversión pública, y/o mantenimiento a cargo de las entidades del Gobierno Nacional y/o personas jurídicas privadas, adicionalmente la elaboración de diagnósticos, líneas de base, generación de cartera de intervenciones multisectoriales prioritarias, así como la evaluación, monitoreo y seguimiento de las intervenciones financiadas con los recursos del FONIE y solo para las intervenciones que se encuentran bajo el ámbito de dicho Fondo;
+
+Que, asimismo, de conformidad con el citado artículo 23 de la Ley Nº 29951, los recursos del FONIE se incorporan o transfieren mediante decreto supremo refrendado por los Ministros de Economía y Finanzas, y de Desarrollo e Inclusión Social, a propuesta de este último, detallando los estudios de pre inversión y/o proyectos de inversión pública, los montos de financiamiento y el destinatario de los recursos, según el procedimiento que se establece en el reglamento del FONIE;
+
+Que, de acuerdo a lo señalado en el literal d) del artículo
+
+32 de la Ley Nº 30281, Ley de Presupuesto del Sector Público para el Año Fiscal 2015, se asignan recursos al pliego Ministerio de Desarrollo e Inclusión Social hasta por la suma de TRESCIENTOS TREINTA MILLONES Y 00/100 NUEVOS SOLES (S/. 330 000 000,00), en la fuente de financiamiento Recursos Determinados, destinados, exclusivamente, al financiamiento de los fines del FONIE;
+
+Que, de acuerdo con los artículos 7, 9 y 21 del Reglamento del Fondo para la Inclusión Económica en Zonas Rurales (FONIE), aprobado mediante Decreto Supremo Nº 004-2013-MIDIS, compete a la Secretaría Técnica de Gestión del citado Fondo, bajo el ámbito del Ministerio de Desarrollo e Inclusión Social, la función de evaluar y aprobar las solicitudes presentadas por los sectores para el financiamiento de la pre inversión, inversión y/o mantenimiento de las intervenciones, a cuyo efecto elaborará la lista priorizada de las solicitudes aprobadas;
+
+Que, mediante Informe Nº 226-2015-MIDIS/VMPES/ FONIE/ST, la Secretaría Técnica de Gestión del Fondo para la Inclusión Económica en Zonas Rurales (FONIE) aprobó, en el marco de sus competencias, una lista consolidada de cuarenta y dos (42) proyectos de inversión pública de agua y saneamiento a ser financiados con recursos del FONIE, ubicados en siete (07) departamentos del país:
+
+Apurímac, Ayacucho, Cajamarca, Cusco, Huancavelica, La Libertad y Puno, hasta por la suma total de NOVENTA Y UN MILLONES TRESCIENTOS SETENTA Y UN MIL
+
+SEISCIENTOS TREINTA Y CINCO Y 00/100 NUEVOS
+
+SOLES (S/. 91 371 635,00);
+
+Que, mediante Informe Nº 617-2015-MIDIS/SG/ OGPP, la Oficina General de Planeamiento y Presupuesto del MIDIS propone y emite opinión favorable sobre la Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2015, hasta por la suma indicada en el considerando precedente, con cargo a los recursos del Fondo para la Inclusión Económica en Zonas Rurales – FONIE, asignados al pliego 040: Ministerio de Desarrollo e Inclusión Social, a favor del pliego 037:
+
+Ministerio de Vivienda, Construcción y Saneamiento, para el financiamiento de cuarenta y dos (42) proyectos de inversión pública de agua y saneamiento, en mérito de lo cual, a través del Oficio Nº 1151-2015-MIDIS/SG, el Ministerio de Desarrollo e Inclusión Social solicita dar trámite a la citada transferencia de recursos;
+
+Que, en consecuencia, resulta necesario autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2015, a favor del pliego 037:
+
+Ministerio de Vivienda, Construcción y Saneamiento, para el financiamiento de cuarenta y dos (42) proyectos de inversión pública de agua y saneamiento ubicados en siete (07) departamentos del país: Apurímac, Ayacucho, Cajamarca, Cusco, Huancavelica, La Libertad y Puno, con cargo a los recursos del Fondo para la Inclusión Económica en Zonas Rurales (FONIE), asignados en el presupuesto institucional del pliego 040: Ministerio de Desarrollo e Inclusión Social en el presente Año Fiscal;
+
+De conformidad con lo dispuesto en el artículo 23 de la Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, la Quincuagésima Octava Disposición Complementaria Final de la Ley Nº 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014, el artículo 32 y la Trigésima Sexta Disposición Complementaria Final de la Ley Nº 30281, Ley de Presupuesto del Sector Público para el Año Fiscal 2015 y el Reglamento del Fondo para la Inclusión Económica en Zonas Rurales (FONIE), aprobado mediante Decreto Supremo Nº 004-2013-MIDIS;
+
+DECRETA:
