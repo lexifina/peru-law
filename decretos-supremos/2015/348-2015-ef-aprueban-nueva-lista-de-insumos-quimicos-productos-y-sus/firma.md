@@ -1,0 +1,133 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los nueve días del mes de diciembre del año dos mil quince.
+
+OLLANTA HUMALA TASSO
+Presidente de la República Alonso Segura Vasi Ministro de Economía y Finanzas
+
+JOSÉ LUIS PÉREZ GUADALUPE
+Ministro del Interior Piero Ghezzi Solís Ministro de la Producción
+
+ANEXO N° 1
+Nº Insumo químico o producto Formula Química Otras denominaciones
+
+1 Acetato de Etilo C4 H8 O2 Ester Acético; Ester Etílico del Ácido Acético; Ester Etiloacético; Etanoato de Etilo; Acetidin; Vinagre de nafta.
+
+2 Acetato de n-Propilo C5 H10O2 Etanoato de Propilo; n-Propil Éster del Ácido Acético; Acetato de Propilo.
+
+3 Acetona C3 H6 O Acetonum; Dimetilcetona; Dimetilquetona; Propanona; Espíritu Piroacético;
+
+2-Propanona; Beta ketopropanona;
+
+Éter Piroacético, Ácido Piroacético.
+
+4 Ácido Antranílico C7 H7 NO2 Ácido Orto Aminobenzoico; 1-Amino 2-Carboxibenceno; Ácido 2-Aminobenzoico; Orto-Carboxianilina.
+
+5 Ácido Clorhídrico y/o Múriatico HCl Ácido Clorhídrico; Ácido Hidroclórico;
+
+Cloruro de Hidrógeno en solución acuosa; Ácido Muriático.
+
+6 Ácido Fórmico CH2 O2 Ácido Metanoico, Ácido Hidroxicarboxílico.
+
+7 Ácido Nítrico HNO3 Nitrato de Hidrógeno; Ácido Azótico;
+
+Hidróxido Nitrito; Ácido Fumante; Aqua Fortis.
+
+8 Ácido Sulfúrico H2 SO4 Ácido Sulfúrico; Oleúm; Ácido Sulfúrico Fumante; Sulfato de Hidrogeno; Aceite de Vitriolo; Ácido Sulfúrico diluido; Ácido Sulfúrico en solución; Ácido Tetraoxosulfúrico (VI); Tetraoxosulfato (VI) de Hidrógeno;
+
+Licor de Vitriolo; Espíritu de Vitriolo.
+
+9 Amoníaco NH3 Amoniaco Anhidro; Gas Amoniacal;
+
+Amoniaco en solución; Solución Amoniacal; Hidróxido de Amonio.
+
+10 Anhídrido Acético C4 H6 O3 Oxido Acético; Anhídrido del Ácido Acético; Óxido de Acetilo; Anhídrido Etanoíco.
+
+11 Benceno C6 H6 Benzol; Benzole; Nata de Carbón;
+
+Pirabenzol; Naltu Mineral; 1,3,5-Ciclohexatrieno.
+
+12 Carbonato de Sodio Na2 CO3 Carbonato bisódico; Sal de Sosa cristalizada; Subcarbonato de Sodio;
+
+Carbonato Sódico neutro; Ceniza de Sosa Liviana; Sosa Calcinada;
+
+Cenizas de Perla; Carbonato Sódico Anhidro; Sosa del Solvay; Barrilla;
+
+Natrón Cristales de Soda.
+
+Nº Insumo químico o producto Formula Química Otras denominaciones
+
+13 Carbonato de Potasio K2 CO3 Sal Tártara; Carbonato Bipotásico; Cenizas de Perla.
+
+14 Cloruro de Amonio NH4 Cl Sal de Amoniaco; Sal Amónica; Clorhidrato Amónico.
+
+15 Éter Etílico C4 H10 O Oxido de Etilo; Óxido Dietílico; Éter anestésico; Éter Dietílico; Éter Sulfúrico.
+
+16 Hexano C6 H14 Hexano Normal; N-Hexano; Hidrido de Caproilo; Hidrido Hexílico; Iso-Hexano y mezcla de isómeros.
+
+18 Hidróxido de Calcio Ca(OH)2 Hidrato de Calcio; Cal hidratada;
+
+Lechada de Cal Apagada; Cal Muerta.
+
+19 Hipoclorito de Sodio NaClO Lejía Hipoclorito Sódico; Agua de Labarraque,
+
+20 Isosafrol (CH2 OO)C6 H3 (CH=CHCH3 ) 1,2 Metilenodioxi 4-Propenilbenceno;
+
+5-1 Propenil 1,3 Benzodioxol; 1,4-Diacetylbenzene; 1-(4-Acetyl-phenyl)-ethanone.
+
+21 Kerosene ======== Petróleo Lampante; Aceite Mineral;
+
+Kerosina; Keroseno.
+
+22 Metil Etil Cetona C4 H8 O Metil Etil Ketona; Butanona; 2-Butanona; MEK.
+
+23 Metil Isobutil Cetona C6 H12O Metilo isobutil ketona; isopropilacetona;
+
+hexona; 4-metil-2-pentanona; MIBK.
+
+24 Oxido de Calcio CaO Cal Viva; Cal Fundente.
+
+25 Permanganato de Potasio KMnO4 Camaleón Mineral; Camaleón Violeta;
+
+Permanganato de Potasa; Sal de Potasio del Ácido Permangánico.
+
+26 Piperonal C8 H6 O3 Heliotropina; 3,4-Metilenodioxi-Benzaldeido; Aldehidoperonílico; Carboxaldehyde; Heliotropin.
+
+27 Safrol CH2 OO(C6 H3 ) CH2 CH=CH2 1,2-Metilenodioxi 4-Alilbenceno; 4-Alil – 1.2 Metilenodioxy – Benzol; 5-2 Propenil – 1,3 Benzodioxol.
+
+28 Sulfato de Sodio Na2 SO4 En la forma anhidra: Sulfato sódico Anhidro; Sulfato Sódico Desecado; Torta de Sal; Thenardita (mineral). En la forma hidratada: Sulfato sódico Decahidratada; Sal de Glauber; Mirabitalita (mineral); Vitriolo de Sosa.
+
+29 Tolueno C7 H8 Toluol; Metil Benzol; Hidruro de Cresilo;
+
+Fenilmetano; Metilbenceno; Metacida.
+
+30 Xileno C8 H10 Dimetilbenceno; Xilol; Orto-xileno; Meta-xileno; Para-xileno y Xilenos mixtos.
+
+Nota:
+
+Los insumos químicos y productos fiscalizados se nombran o denominan indistintamente conforme se tiene señalado, sin que el nombre o denominación sea limitante o excluyente de otros nombres o denominaciones comerciales, técnicas o comunes que sean utilizables para los mismos.
+
+ANEXO N° 2
+N° Insumo químico o producto Nombre Comercial Descripción Familia química
+
+1 Diesel y sus mezclas con Biodiesel Diesel BX, Diesel BX S50 Mezcla de hidrocarburos y Biodiesel Mezcla de Hidrocarburos y FAME (Ester Metílico de Ácido Graso)
+
+2 Gasolinas y Gasoholes Todas las gasolinas y gasoholes Mezcla de hidrocarburos y Alcohol Carburantes Mezcla de Hidrocarburo y Alcohol Carburantes
+
+3 Hidrocarburo Alifático Liviano HAL Mezcla de hidrocarburos derivados del Petróleo (C5 -C8 ) Condensados del Gas o Gasolina Natural
+
+4 Hidrocarburo Acíclico Saturado HAS Mezcla de hidrocarburos derivados del Petróleo (C5 -C12) Condensados del Gas o Gasolina Natural Corte de nafta virgen compuesto de hidrocarburos acíclicos saturados.
+
+5 Kerosene de aviación Turbo Jet A1 Turbo A1 Mezcla de hidrocarburos derivados de Petróleo Hidrocarburos
+
+6 Kerosene de aviación Turbo JP5 Turbo JP5 Mezcla de hidrocarburos derivados de Petróleo Hidrocarburos
+
+7 Solvente N° 1 Solvente 1;
+
+Bencina Mezcla de hidrocarburos derivados del petróleo (C5-C8) Hidrocarburos
+
+8 Solvente N° 3 Solvente 3;
+
+Varsol Mezcla de hidrocarburos derivados del petróleo (C8-C12) Hidrocarburos Nota:
+
+Los insumos químicos y productos fiscalizados se nombran o denominan indistintamente conforme se tiene señalado, sin que el nombre o denominación sea limitante o excluyente de otros nombres o denominaciones comerciales, técnicas o comunes que sean utilizables para los mismos.
