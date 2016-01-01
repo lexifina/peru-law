@@ -1,0 +1,8 @@
+# Preámbulo
+
+LEY Nº 30341 EL PRESIDENTE DE LA REPÚBLICA POR CUANTO:
+
+El Congreso de la República Ha dado la Ley siguiente:
+
+LEY QUE FOMENTA LA LIQUIDEZ E INTEGRACIÓN
+DEL MERCADO DE VALORES
