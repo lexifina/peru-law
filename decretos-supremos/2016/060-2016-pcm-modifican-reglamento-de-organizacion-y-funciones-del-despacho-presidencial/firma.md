@@ -1,0 +1,97 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los trece días del mes de agosto del año dos mil dieciséis.
+
+PEDRO PABLO KUCZYNSKI GODARD
+Presidente de la República
+
+FERNANDO ZAVALA LOMBARDI
+Presidente del Consejo de Ministros
+
+/ El Peruano
+
+ESTRUCTURA ORGÁNICA DEL DESPACHO PRESIDENCIAL
+
+SECRETARÍA GENERAL
+COMISIÓN
+CONSULTIVA
+
+GABINETE TÉCNICO
+SUBSECRETARÍA
+GENERAL
+
+ÓRGANO DE CONTROL
+INSTITUCIONAL
+
+OFICINA DE
+PROTOCOLO
+
+OFICINA DE ASESORÍA
+JURÍDICA
+
+OFICINA DE
+
+PLANEAMIENTO Y
+PRESUPUESTO
+
+SECRETARÍA DEL
+
+CONSEJO DE
+MINISTROS
+
+SECRETARÍA DE
+PRENSA
+
+DIRECCIÓN GENERAL
+DE ACTIVIDADES
+
+DIRECCIÓN GENERAL
+DE BIENESTAR Y
+
+ACCIÓN SOCIAL
+
+CASA MILITAR DIRECCIÓN GENERAL DE ADMINISTRACIÓN
+Dirección de Contabilidad y Finanzas Dirección de Logística Dirección de Recursos Humanos Dirección de Operaciones Dirección de Tecnologías de la Información y Sistemas Dirección de Tecnologías de Telecomunicaciones Dirección de Seguridad
+
+ESTRUCTURA ORGÁNICA DEL DESPACHO PRESIDENCIAL
+
+SECRETARÍA GENERAL
+COMISIÓN
+CONSULTIVA
+
+GABINETE TÉCNICO
+SUBSECRETARÍA
+GENERAL
+
+ÓRGANO DE CONTROL
+INSTITUCIONAL
+
+OFICINA DE
+PROTOCOLO
+
+OFICINA DE ASESORÍA
+JURÍDICA
+
+OFICINA DE
+
+PLANEAMIENTO Y
+PRESUPUESTO
+
+SECRETARÍA DEL
+
+CONSEJO DE
+MINISTROS
+
+SECRETARÍA DE
+PRENSA
+
+DIRECCIÓN GENERAL
+DE ACTIVIDADES
+
+DIRECCIÓN GENERAL
+DE BIENESTAR Y
+
+ACCIÓN SOCIAL
+
+CASA MILITAR DIRECCIÓN GENERAL DE ADMINISTRACIÓN
+Dirección de Contabilidad y Finanzas Dirección de Logística Dirección de Recursos Humanos Dirección de Operaciones Dirección de Tecnologías de la Información y Sistemas Dirección de Tecnologías de Telecomunicaciones Dirección de Seguridad
