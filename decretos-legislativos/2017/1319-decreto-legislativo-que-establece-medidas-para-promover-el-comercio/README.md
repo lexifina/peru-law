@@ -1,6 +1,6 @@
-# Decreto Legislativo N° 1319, Decreto Legislativo que establece medidas para promover el comercio de productos forestales y de fauna silvestre de origen legal
+# Decreto Legislativo N° 1319, DECRETO LEGISLATIVO QUE ESTABLECE MEDIDAS PARA PROMOVER EL COMERCIO DE PRODUCTOS FORESTALES Y DE FAUNA SILVESTRE DE ORIGEN LEGAL
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNVTlVOVU5VTllCOVdZQldWOVdZQkxIOVdfX0xIVE1VTllCV1ZUTTlX>
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01319.pdf>
 - Date: 2017-01-06 (día siguiente de su publicación en el diario oficial El Peruano (2017-01-05): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
 - Text layer: born-digital
 - Units: 11
