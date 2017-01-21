@@ -1,0 +1,12 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los catorce días del mes de enero del año dos mil diecisiete.
+
+PEDRO PABLO KUCZYNSKI GODARD
+Presidente de la República
+
+ALFREDO THORNE VETTER
+Ministro de Economía y Finanzas
+
+MARÍA SOLEDAD PÉREZ TELLO
+Ministra de Justicia y Derechos Humanos
