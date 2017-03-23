@@ -1,0 +1,36 @@
+# Preámbulo
+
+Decreto Supremo Nº 059-2017-EF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, los artículos 12 y 17 de la Ley Nº 28044, Ley General de Educación, establecen que para asegurar la universalización de la educación básica en todo el país como sustento del desarrollo humano, la educación es obligatoria para los estudiantes de los niveles de inicial, primaria y secundaria, el Estado provee los servicios públicos necesarios para lograr este objetivo y garantiza que el tiempo educativo se equipare a los estándares internacionales; y, para compensar las desigualdades derivadas de factores económicos, geográficos, sociales o de cualquier otra índole que afectan la igualdad de oportunidades en el ejercicio del derecho a la educación, el Estado toma medidas que favorecen a segmentos sociales que están en situación de abandono o de riesgo para atenderlos preferentemente;
+
+Que, mediante los Decretos Supremos N°s 005-2017PCM, 007-2017-PCM, 008-2017-PCM, 011-2017-PCM, 012-2017-PCM, 013-2017-PCM, y 014-2017-PCM, se declararon en estado de emergencia diversos distritos y provincias de un total de once (11) departamentos, para la ejecución de acciones y medidas de excepción inmediatas y necesarias de respuesta y rehabilitación en las zonas afectadas;
+
+Que, con Decreto de Urgencia N° 002-2017 se aprobaron medidas para la atención inmediata de actividades de emergencia ante la ocurrencia de lluvias y peligros asociados, en zonas declaradas en estado de emergencia; debiéndose entender por actividades de emergencia a intervenciones cortas y temporales orientadas a brindar apoyo, protección y asistencia a la población afectada por la ocurrencia de lluvias y peligros asociados; lo que no incluye capacitación, asistencia técnica, seguimiento, adquisición de vehículos, maquinarias y equipos, remuneraciones o retribuciones salvo, en este último caso cuando se trate de servicios de terceros vinculadas directamente con la atención de la población frente a desastres;
+
+Que, el numeral 2.2 del artículo 2 del citado Decreto de Urgencia, autoriza a las entidades del Gobierno Nacional, a realizar modificaciones presupuestarias en el nivel institucional, entre dichas entidades, y de estas a favor de universidades públicas, Gobiernos Regionales y Gobiernos Locales, para el financiamiento de las actividades de emergencia ante la ocurrencia de lluvias y peligros asociados que se hayan producido hasta el 30 de abril de 2017;
+
+las cuales se aprueban mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas y el titular del Sector correspondiente, a propuesta de este último, y en el caso de transferencias a favor de Gobiernos Regionales, el Decreto Supremo es refrendado por el Ministro de Economía y Finanzas y el Presidente del Consejo de Ministros; estableciéndose, asimismo, que dichas transferencias de recursos sólo se autorizan hasta el 5 de mayo de 2017, debiéndose emitir el Decreto Supremo correspondiente dentro del referido plazo;
+
+Que, asimismo el numeral 8.1 del artículo 8 del Decreto de Urgencia N° 004-2017, de Ampliación del Decreto de Urgencia Nº 002-2017, dispone que el plazo de ocurrencia de lluvias y peligros asociados que se hayan producido en zonas declaradas en estado de emergencia, a que se refiere el Decreto de Urgencia Nº 002-2017, será hasta que el órgano competente determine la culminación de la referida ocurrencia, en el presente año fiscal;
+
+ampliándose, además, el plazo para las transferencias de recursos a que se refiere, entre otros, el numeral 2.2 del artículo 2 del Decreto de Urgencia Nº 002-2017, en función a lo antes establecido;
+
+Que, el numeral 80.2 del artículo 80 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo Nº 304-2012-EF, modificado por la Primera Disposición Complementaria Modificatoria de la Ley Nº 30372, establece que las entidades que cuenten con programas presupuestales pueden realizar modificaciones presupuestarias en el nivel institucional con cargo a los recursos asignados a dichos programas, siempre que el pliego habilitado cuente con productos o proyectos del mismo programa, señalando que dichas modificaciones presupuestarias se aprueban mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas y el Ministro del Sector correspondiente, a propuesta de este último, previo informe favorable de la Dirección General de Presupuesto Público;
+
+Que, mediante Memorándum N° 214-2017-MINEDU/ SG-ODENAGED e Informe N° 006-2017-MINEDU/ SG-ODENAGED, la Oficina de Defensa Nacional y de Gestión del Riesgo de Desastres del Ministerio de Educación, comunica que a la fecha, el 49% de los locales escolares ubicados en diversos distritos de los once (11) departamentos que han sido declarados en Estado de Emergencia, han sido priorizados para su atención debido a que han sido afectados por la ocurrencia de lluvias y peligros asociados; asimismo, indica que el citado porcentaje equivale a un total de 10,983 locales escolares que están expuestos a ser afectados por los mencionados eventos al contar con niveles de vulnerabilidad de categoría Muy Alto y Alto; por tal motivo, propone realizar una transferencia de partidas a favor de los Gobiernos Regionales que corresponda, para financiar la ejecución de actividades de emergencia ante la ocurrencia de lluvias y peligros asociados, en las instituciones educativas ubicadas en las zonas declaradas en estado de emergencia;
+
+Que, la Unidad de Planificación y Presupuesto de la Oficina de Planificación Estratégica y Presupuesto de la Secretaría de Planificación Estratégica del Ministerio de Educación, a través del Informe Nº 200-2017-MINEDU/ SPE-OPEP-UPP, señala que en el Presupuesto Institucional del pliego 010: Ministerio de Educación, Unidad Ejecutora 026: Programa Educación Básica para Todos, en la Fuente de Financiamiento 1: Recursos Ordinarios, se cuenta con recursos disponibles para ser transferidos a favor de diversos pliegos Gobiernos Regionales, para financiar la realización de las acciones señaladas en el considerando precedente; en virtud de lo cual mediante Oficio N° 00411-2017-MINEDU/SG, el Ministerio de Educación solicita dar trámite a la referida transferencia de recursos;
+
+Que, resulta necesario autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2017, a favor de diversos pliegos Gobiernos Regionales hasta por la suma de S/ 57 479 051,00 (CINCUENTA Y SIETE MILLONES CUATROCIENTOS
+
+SETENTA Y NUEVE MIL CINCUENTA Y UNO Y 00/100
+SOLES), para financiar la ejecución de actividades de emergencia ante la ocurrencia de lluvias y peligros asociados, en las instituciones educativas ubicadas en las zonas declaradas en estado de emergencia, en el marco de lo dispuesto por el Decreto de Urgencia N° 002-2017;
+
+De conformidad con lo establecido en el Decreto de Urgencia N° 002-2017, el artículo 8 del Decreto de Urgencia N° 004-2017, el numeral 80.2 del artículo
+
+80 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo Nº 304-2012-EF y sus modificatorias y la Ley Nº 29158, Ley Orgánica del Poder Ejecutivo;
+
+DECRETA:
