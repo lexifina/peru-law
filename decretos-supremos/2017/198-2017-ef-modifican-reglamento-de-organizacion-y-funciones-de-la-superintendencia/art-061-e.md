@@ -1,0 +1,3 @@
+# Artículo 61 e
+
+.- Gerencia de Formación y Capacitación La Gerencia de Formación y Capacitación es una unidad orgánica, de tercer nivel organizacional, dependiente del Instituto Aduanero y Tributario, encargada del diseño y ejecución de cursos para el ingreso de personal profesional a la institución, gestionar las acciones de capacitación en materia tributaria y aduanera para el personal de la SUNAT, así como las requeridas por instituciones públicas y las generadas por convenios interinstitucionales. Asimismo, se encarga de realizar las acciones para acreditar la capacitación de los agentes de aduana y auxiliares de despacho.
