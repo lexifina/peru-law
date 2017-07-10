@@ -1,0 +1,3 @@
+# Artículo 33 c
+
+.- Oficina de Defensoría del Contribuyente y Usuario Aduanero La Oficina de Defensoría del Contribuyente y Usuario Aduanero es una unidad orgánica, de tercer nivel organizacional, dependiente de la Secretaría Institucional encargada de procesar las quejas-reclamos y/o sugerencias de los contribuyentes, usuarios aduaneros y ciudadanos, con el fin de alertar a la Administración de los factores que determinan una insatisfacción o iniciativa, relacionados con el actuar de ésta, para garantizar el respeto de los derechos que les asisten. Asimismo, le compete contribuir en el proceso de mejora de la calidad de servicios a cargo de los distintos órganos de la Administración.
