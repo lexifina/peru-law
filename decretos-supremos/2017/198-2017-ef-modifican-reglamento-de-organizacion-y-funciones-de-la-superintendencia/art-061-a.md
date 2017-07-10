@@ -1,0 +1,3 @@
+# Artículo 61 a
+
+.- Instituto Aduanero y Tributario El Instituto Aduanero y Tributario es un órgano de segundo nivel organizacional, dependiente de la Superintendencia Nacional, encargado de realizar los cursos para el ingreso del personal profesional a la institución, capacitar al personal de la SUNAT, realizar la capacitación solicitada por las entidades públicas y las generadas por convenios interinstitucionales, así como de acreditar la capacitación de los agentes de aduanas y auxiliares de despacho. También se encarga de promover la cultura y de efectuar investigación académica y aplicada, en materia tributaria y aduanera.

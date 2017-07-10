@@ -1,0 +1,3 @@
+# Artículo 59 a
+
+.- Gerencia de Estudios Económicos La Gerencia de Estudios Económicos es una unidad orgánica, de tercer nivel organizacional, dependiente de la Oficina Nacional de Planeamiento y Estudios Económicos, encargada de conducir los estudios e investigaciones de los aspectos económicos, tributarios, aduaneros y de comercio transfronterizo, relevantes para los fines de la institución, así como de conducir los procesos de análisis de impacto de las disposiciones en materia tributaria y aduanera vigentes o por emitirse, que le sean requeridos, así como del seguimiento y análisis de la recaudación, y de la recopilación y sistematización de la información estadística.
