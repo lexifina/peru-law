@@ -1,0 +1,68 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 215-2017-EF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, los artículos 12 y 17 de la Ley Nº 28044, Ley General de Educación establece que para asegurar la universalización de la educación básica en todo el país como sustento del desarrollo humano, la educación es obligatoria para los estudiantes de los niveles de inicial, primaria y secundaria; el Estado provee los servicios públicos necesarios para lograr este objetivo y garantiza que el tiempo educativo se equipare a los estándares internacionales; y para compensar las desigualdades derivadas de factores económicos, geográficos, sociales o de cualquier otra índole que afectan la igualdad de oportunidades en el ejercicio del derecho a la educación, el Estado toma medidas que favorecen a segmentos sociales que están en situación de abandono o de riesgo para atenderlos preferentemente;
+
+Que, el numeral 27.1 del artículo 27 de la Ley N° 30518, Ley de Presupuesto del Sector Público para el Año Fiscal 2017, autoriza al Ministerio de Educación a efectuar modificaciones presupuestarias en el nivel institucional a favor de los Gobiernos Regionales hasta por el monto de
+
+SETECIENTOS VEINTICUATRO MILLONES Y 00/100
+
+SOLES (S/ 724 000 000,00) mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas y la Ministra de Educación, a propuesta de esta última, para financiar entre otros, las siguientes intervenciones y acciones pedagógicas a cargo de los Gobiernos Regionales: a) La implementación de la Jornada Escolar Completa en las Instituciones Educativas Públicas de nivel Secundaria de Educación Básica Regular y enseñanza del idioma inglés en instituciones educativas públicas, b) El Plan Nacional de Fortalecimiento de la Educación Física y el Deporte Escolar en las Instituciones Educativas Públicas de Primaria y Secundaria de Educación Básica Regular, c) La implementación de las acciones de soporte y acompañamiento pedagógico en los niveles de educación inicial, primaria y secundaria en instituciones educativas públicas, d) El funcionamiento de los Centros Rurales de Formación en Alternancia (CRFA), e) El fortalecimiento de la gestión administrativa e institucional en las Unidades de Gestión Educativa Local (UGEL), g) El pago de propinas de los Promotores Educativos Comunitarios y el pago de pasajes, viáticos y/o movilidad local de Profesores Coordinadores en el marco de los programas no escolarizados de educación inicial de gestión directa del ciclo I y II, h) El fortalecimiento de los servicios pedagógicos en los centros y programas de Educación Básica Especial, escuelas inclusivas así como en las Direcciones Regionales de Educación o las que hagan sus veces, i) El fortalecimiento de las acciones comunes del PP 0090: Logros de Aprendizaje de Estudiantes de la Educación Básica Regular; y de las acciones del PP 0091: Incremento en el acceso de la población de 3 a 16 años a los servicios educativos públicos de la Educación Básica Regular, y del PP 0106:
+
+Inclusión de niños, niñas y jóvenes con discapacidad en la Educación Básica; a través de la contratación de personal bajo el régimen laboral del Decreto Legislativo N° 1057 y la adquisición de bienes y servicios y j) la atención de condiciones básicas de las instituciones educativas regulares, institutos superiores de educación pedagógica y Colegios de Alto Rendimiento;
+
+Que, el numeral 27.2 del artículo 27 de la citada Ley dispone que las modificaciones presupuestarias autorizadas para el financiamiento de las intervenciones y acciones pedagógicas se efectúan progresivamente hasta el 31 de julio del año fiscal 2017; asimismo, se establece que las transferencias se efectúan en base a los resultados de la ejecución de los recursos asignados en el presupuesto institucional de los Gobiernos Regionales y de la ejecución de la última transferencia efectuada para las mencionadas intervenciones;
+
+asimismo, el numeral 27.3 dispone que el Ministerio de Educación emite, según corresponda, las condiciones o disposiciones complementarias que se deben cumplir para la transferencia y ejecución de los recursos a que hace referencia el referido artículo, en el marco de la normatividad de la materia;
+
+Que, mediante Resolución de Secretaría General Nº 016-2017-MINEDU, modificada por Resolución de Secretaría General Nº 094-2017-MINEDU, se aprueba la Norma Técnica denominada “Normas para la contratación administrativa de servicios del personal para las intervenciones pedagógicas en el marco de los Programas Presupuestales 0090, 0091 y 0106, para el año 2017”;
+
+Que, mediante Resolución Ministerial Nº 061-2017-MINEDU modificada por la Resolución Ministerial N° 152-2017-MINEDU, se aprueban los padrones nominales de Instituciones Educativas focalizadas para intervenciones pedagógicas, las metas de contratación (PEAS) del personal bajo el Régimen Laboral Especial del Decreto Legislativo N° 1057 para las intervenciones y acciones pedagógicas, y se dispone que los recursos del presupuesto institucional del Ministerio de Educación que se transfieran a favor de los pliegos Gobiernos Regionales en el marco de lo establecido en el artículo 27 de la Ley N° 30518, solo podrán ser usados para financiar las intervenciones y acciones pedagógicas durante el año 2017, conforme a lo establecido en los padrones nominales de Instituciones Educativas focalizadas y a las metas de contratación (PEAS) aprobadas;
+
+Que, con Resolución de Secretaría General Nº 037-2017-MINEDU se aprueba la Norma Técnica que establece los procedimientos, los criterios y las responsabilidades en el marco de las Transferencias de Recursos Destinados al Financiamiento de Intervenciones y Acciones Pedagógicas en Gobiernos Regionales durante el año 2017, la cual tiene como objetivos: i) Optimizar la gestión presupuestal de los recursos a ser transferidos a los Gobiernos Regionales, en específico a las Unidades Ejecutoras del Sector Educación; ii) Promover la transferencia oportuna de recursos a favor de los Gobiernos Regionales; iii) Minimizar los montos de los saldos presupuestales que se generen al finalizar el año fiscal 2017; iv) Propiciar el uso transparente y eficiente de los recursos asignados a las intervenciones y acciones pedagógicas impulsadas por el Ministerio de Educación;
+
+y, v) Regular la contratación de personal bajo el Régimen Laboral Especial del Decreto Legislativo Nº 1057, así como la adquisición de bienes y servicios necesarios para la implementación de las intervenciones y acciones pedagógicas a las que se hace referencia en el numeral 3 de la Norma Técnica;
+
+Que, el numeral 6.2.1 de la Norma Técnica señalada en el considerando precedente, establece que para calcular los montos de las transferencias por tramos, la Unidad de Planificación y Presupuesto de la Oficina de Planificación Estratégica y Presupuesto de la Secretaría de Planificación Estratégica elaborará un Informe, el mismo que deberá tomar en cuenta la información de la ejecución presupuestal de los pliegos Gobiernos Regionales contenida en los registros de los sistemas de información oficiales del Ministerio de Educación (SIAGIE, Censo Escolar, NEXUS o el que haga sus veces, entre otros), del Ministerio de Economía y Finanzas (Sistema Integrado de Administración Financiera – SIAF, Aplicativo Informático para el Registro Centralizado de Planillas y de Datos de los Recursos Humanos del Sector Público – AIRHSP; así como del Sistema Integrado de Gestión Administrativa – SIGA);
+
+Que, asimismo, el numeral 6.2.2 dispone que el monto de estas transferencias será determinado en función a los resultados de la ejecución de los recursos asignados en el Presupuesto Institucional de los Gobiernos Regionales, en específico a las Unidades Ejecutoras del Sector Educación y de la ejecución de los recursos de la última transferencia efectuada; considerando los recursos necesarios para financiar las actividades programadas para las intervenciones pedagógicas en el correspondiente tramo; para tales efectos, se tendrá en cuenta los Criterios de programación de las intervenciones pedagógicas (Anexo 1), la Metodología de cálculo de las transferencias y Criterios de evaluación por tipo de componente (Anexo 2); así como la Mensualización de actividades por intervención pedagógica (Anexo 3) que forman parte de la Norma Técnica;
+
+Que, por otro lado, de acuerdo con lo señalado en el Anexo 4: Financiamiento de las condiciones básicas de instituciones de la Norma Técnica, para efectos de su financiamiento, en el caso de los Colegios de Alto Rendimiento, se considera como condiciones básicas el alquiler de los locales donde funcionan provisionalmente los Colegios de Alto Rendimiento en las regiones de Piura, Puno y Ayacucho;
+
+Que, el numeral 80.2 del artículo 80 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo Nº 304-2012-EF y modificatorias, establece que las entidades que cuenten con programas presupuestales pueden realizar modificaciones presupuestarias en el nivel institucional con cargo a los recursos asignados a dichos programas, siempre que el pliego habilitado cuente con productos o proyectos del mismo programa, señalando que dichas modificaciones presupuestarias se aprueban mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas y el Ministro del sector correspondiente, a propuesta de este último, previo informe favorable de la Dirección General de Presupuesto Público;
+
+Que, la Dirección General de Servicios Educativos Especializados, mediante el Informe Nº 012-2017-MINEDU/ VMGP/DIGESE/CIGN/ASESORIALEGAL, solicita gestionar la transferencia de recursos a favor de los Gobiernos Regionales de los Departamentos de Puno, Piura y Ayacucho para financiar, durante el presente año fiscal, el pago del alquiler de los locales donde funcionan provisionalmente los Colegios de Alto Rendimiento que operan en dichas regiones, en el marco de lo establecido en el artículo 27 de la Ley de Presupuesto del Sector Público para el Año Fiscal 2017; asimismo, propone el monto a ser transferido a dichos Gobiernos Regionales;
+
+Que, la Unidad de Planificación y Presupuesto de la Oficina de Planificación Estratégica y Presupuesto de la Secretaría de Planificación Estratégica del Ministerio de Educación, mediante Informe N° 348 y 464-2017-MINEDU/SPE-OPEP-UPP, señala que en el presupuesto institucional del pliego 010: Ministerio de Educación, Unidad Ejecutora 026: Programa Educación Básica para Todos, en la Fuente de Financiamiento 1:
+
+Recursos Ordinarios, se cuenta con recursos disponibles hasta por el monto de SESENTA Y OCHO MILLONES
+
+CIENTO DIEZ MIL CIENTO VEINTE Y 00/100 SOLES (S/
+
+68 110 120,00) para ser transferidos a favor de los pliegos Gobiernos Regionales para financiar el costo diferencial de la contratación de personal bajo el Régimen Laboral Especial del Decreto Legislativo Nº 1057, la adquisición de bienes y servicios para la implementación de las intervenciones y acciones pedagógicas señaladas en los considerandos precedentes y para financiar la atención de las condiciones básicas de los Colegios de Alto Rendimiento de las regiones de Piura, Puno y Ayacucho;
+
+asimismo, señala que ha verificado el cumplimiento de las condiciones y disposiciones establecidas por el Ministerio de Educación conforme a lo dispuesto en el numeral
+
+27.3 del artículo 27 de la Ley N° 30518; en virtud de lo cual mediante Oficio N° 00993-2017-MINEDU/SG, el Ministerio de Educación solicita dar trámite a la referida transferencia de recursos;
+
+Que, de acuerdo a la información proporcionada por la Dirección General de Gestión de Recursos Públicos y el Ministerio de Educación, el monto a transferir a los pliegos Gobiernos Regionales asciende a la suma de CINCUENTA Y CINCO MILLONES CIENTO CINCUENTA Y NUEVE MIL TRECIENTOS TREINTA Y SEIS Y 00/100 SOLES (S/ 55 159 336,00) para financiar el costo diferencial de la contratación de personal bajo el Régimen Laboral Especial del Decreto Legislativo Nº 1057, para la implementación de las intervenciones y acciones pedagógicas señaladas en los considerandos precedentes;
+
+Que, de acuerdo a la información proporcionada por el Ministerio de Educación, el monto a transferir a los pliegos Gobiernos Regionales asciende a la suma de
+
+DOCE MILLONES NOVECIENTOS CINCUENTA MIL
+
+SETECIENTOS OCHENTA Y CUATRO Y 00/100 SOLES
+(S/ 12 950 784,00), para financiar los gastos de bienes y servicios para la implementación de las intervenciones, acciones pedagógicas señaladas en los considerandos precedentes y la atención de las condiciones básicas de los Colegios de Alto Rendimiento de las regiones de Piura, Puno y Ayacucho;
+
+Que, resulta necesario autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2017, a favor de pliegos Gobiernos Regionales hasta por la suma de SESENTA Y OCHO MILLONES
+
+CIENTO DIEZ MIL CIENTO VEINTE Y 00/100 SOLES
+(S/ 68 110 120,00) para financiar el costo diferencial de la contratación de personal bajo el Régimen Laboral Especial del Decreto Legislativo Nº 1057, la adquisición de bienes y servicios para la implementación de las intervenciones y acciones pedagógicas señaladas en los considerandos precedentes y para financiar la atención de las condiciones básicas de los Colegios de Alto Rendimiento de las regiones de Piura, Puno y Ayacucho;
+
+De conformidad con el artículo 27 de la Ley N° 30518, Ley de Presupuesto del Sector Público para el Año Fiscal 2017, y el numeral 80.2 del artículo 80 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo Nº 304-2012-EF y sus modificatorias;
+
+DECRETA:
