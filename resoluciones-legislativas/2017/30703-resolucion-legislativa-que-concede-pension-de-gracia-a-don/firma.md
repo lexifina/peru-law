@@ -1,0 +1,19 @@
+# Firma
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los quince días del mes de diciembre de dos mil diecisiete.
+
+LUIS GALARRETA VELARDE
+Presidente del Congreso de la República
+
+MARIO MANTILLA MEDINA
+Primer Vicepresidente del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA Lima, 20 de diciembre de 2017.
+
+Cúmplase, regístrese, comuníquese, publíquese y archívese.
+
+PEDRO PABLO KUCZYNSKI GODARD
+Presidente Constitucional de la República
+
+MERCEDES ARÁOZ FERNÁNDEZ
+Presidenta del Consejo de Ministros
