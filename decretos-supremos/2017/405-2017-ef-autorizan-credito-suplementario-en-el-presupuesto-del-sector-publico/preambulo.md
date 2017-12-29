@@ -1,0 +1,38 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 405-2017-EF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el artículo 3 de la Ley Nº 30556, Ley que aprueba disposiciones de carácter extraordinario para las intervenciones del Gobierno Nacional frente a desastres y que dispone la creación de la Autoridad para la Reconstrucción con Cambios, dispone la creación de la Autoridad para la Reconstrucción con Cambios, como una entidad adscrita a la Presidencia del Consejo de Ministros, de carácter excepcional y temporal, encargada de liderar e implementar el Plan Integral para la rehabilitación, reposición, reconstrucción y construcción de la infraestructura de uso público de calidad incluyendo salud, educación, programas de vivienda de interés social y reactivación económica de los sectores productivos, con enfoque de gestión del riesgo de desastres;
+
+Que, el numeral 5.1 del artículo 5 de la Ley Nº 30556, dispone que la totalidad de los recursos económicos que se requieran para la contratación de bienes, servicios, consultorías y obras que se ejecuten en el marco de dicha Ley son financiados con cargo al Fondo para intervenciones ante la ocurrencia de desastres naturales (FONDES), creado mediante el artículo 4 de la Ley Nº 30458, Ley que regula diversas medidas para financiar la ejecución de Proyectos de Inversión Pública en apoyo de Gobiernos Regionales y Locales, los Juegos Panamericanos y Parapanamericanos y la ocurrencia de desastres naturales;
+
+Que, el numeral 5.4 del artículo 5 de la Ley Nº 30556, establece que los recursos del Fondo para intervenciones ante la ocurrencia de desastres naturales (FONDES) destinados a financiar las intervenciones previstas en el Plan Integral, se incorporan en los pliegos respectivos en la fuente de financiamiento Recursos Ordinarios, Recursos por Operaciones Oficiales de Crédito, y Donaciones y Transferencias, según corresponda; asimismo, se dispone que dicha incorporación de recursos, en el caso de entidades del Gobierno Nacional, se aprueba mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas y el Ministro del Sector correspondiente, y en el caso de pliegos del Gobierno Regional y Gobierno Local el Decreto Supremo es refrendado por el Ministro de Economía y Finanzas y el Presidente del Consejo de Ministros; siendo en ambos casos el proyecto de Decreto Supremo propuesto por la Autoridad para la Reconstrucción con Cambios;
+
+Que, de otro lado, de conformidad con el numeral 3.3 del artículo 3 de la Ley Nº 30556, la gestión financiera, económica y administrativa de la Autoridad para la Reconstrucción con cambios es responsabilidad de su Director Ejecutivo; y de acuerdo con el numeral 4.4 del artículo 4 de la mencionada Ley, las disposiciones que adopte la citada Autoridad en el marco de sus funciones son de obligatorio cumplimiento, bajo responsabilidad de todos los servidores públicos de las diferentes instancias y niveles de Gobierno involucrados;
+
+Que, la Primera Disposición Complementaria Transitoria de la Ley Nº 30556 autoriza la ejecución de los proyectos de necesidad inmediata correspondiente a los tres niveles de Gobierno, antes de la aprobación del Plan Integral por parte de la Presidencia del Consejo de Ministros, a los cuales se le aplica el financiamiento establecido en el artículo 5 de la referida ley;
+
+Que, mediante Resolución de Dirección Ejecutiva Nº 0002-2017-PCM-RCC, del Director Ejecutivo de la Autoridad para la Reconstrucción con Cambios, se ha establecido los alcances de los proyectos de necesidad inmediata a que se refiere la Primera Disposición Complementaria Transitoria de la Ley Nº 30556;
+
+Que, a través del Decreto Supremo Nº 091-2017PCM se aprueba el Plan de la Reconstrucción al que se refiere la Ley Nº 30556; y, mediante Decreto Supremo Nº 296-2017-EF se aprueban disposiciones reglamentarias sobre las fuentes de financiamiento del Fondo para intervenciones ante la ocurrencia de desastres naturales (FONDES);
+
+Que, mediante Oficio Nº 395-2017-PCM/RCC, el Director Ejecutivo de la Autoridad para la Reconstrucción con Cambios solicita disponer la incorporación de recursos con cargo al Fondo para intervenciones ante la ocurrencia de desastres naturales (FONDES), hasta por la suma de
+
+OCHENTA MIL OCHOCIENTOS SESENTA Y NUEVE Y
+00/100 SOLES (S/ 80 869,00) para el financiamiento de las intervenciones comprendidas y aprobadas en el Acta del Undécimo Directorio de la Autoridad para la Reconstrucción con Cambios de fecha 26 de julio de 2017, corregida con el Acta del Vigésimo Segundo Directorio de la Autoridad para la Reconstrucción con cambios de fecha 19 de octubre de
+
+2017 respectivamente, adjuntas al referido Oficio, a favor del pliego 164: Autoridad Nacional del Agua – ANA;
+
+Que, la aprobación de la incorporación de recursos se efectuó con anterioridad a la aprobación del Plan de la Reconstrucción, por lo que las solicitudes realizadas en virtud de dichos acuerdos se amparan en lo previsto en la Primera Disposición Complementaria Transitoria de la Ley Nº 30556;
+
+Que, es necesario atender la situación descrita en los considerandos precedentes, debiéndose para tal efecto, autorizar la incorporación de recursos vía Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2017, hasta por la suma de OCHENTA MIL
+
+OCHOCIENTOS SESENTA Y NUEVE Y 00/100 SOLES
+(S/ 80 869,00), a favor del pliego 164: Autoridad Nacional del Agua – ANA;
+
+De conformidad con lo establecido en el artículo 5 y la Primera Disposición Complementaria Transitoria de la Ley Nº 30556, Ley que aprueba disposiciones de carácter extraordinario para las intervenciones del Gobierno Nacional frente a desastres y que dispone la creación de la Autoridad para la Reconstrucción con Cambios y el Decreto Supremo Nº 296-2017-EF;
+
+DECRETA:
