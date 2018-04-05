@@ -1,0 +1,19 @@
+# Firma
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los tres días del mes de abril de dos mil dieciocho.
+
+LUIS GALARRETA VELARDE
+Presidente del Congreso de la República
+
+MARIO MANTILLA MEDINA
+Primer Vicepresidente del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA Lima, 4 de abril de 2018 Cúmplase, regístrese, comuníquese, publíquese y archívese.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+CÉSAR VILLANUEVA ARÉVALO
+Presidente del Consejo de Ministros ANEXO Labores de Seguridad VIII Cumbre de las Américas de la delegación de los Estados Unidos de América Objetivo Contribuir en las labores de Seguridad de la VIII Cumbre de las Américas de la delegación de los Estados Unidos de América Lugar Lima, Ica y Callao Fecha de inicio 4 de abril de 2018 Tiempo de permanencia
+
+18 días Instituciones involucradas PNP y FFAA Perú País participante Estados Unidos de América Tipo de unidad participante Ejército y Fuerza Aérea de los Estados Unidos de América Cantidad de personal Ejército de los Estados Unidos de América: 114 Fuerza Aérea de los Estados Unidos de América: 454 Cantidad, tipo de armas, helicópteros, aviones y equipamiento Información del Ejército de los Estados Unidos de América 1) 114 fusiles M4 2) 64 pistolas Glock 22 3) 64 pistolas Glock 19 4) 30 pistolas M9 5) 4 ametralladoras M240 6) 8 escopetas Remington 7) 8 fusiles francotirador SR 25 8) 20 fusiles SCAR 7.62 mm 9) 2 helicópteros Blackhawk MH60 10) 9 mini ametralladoras Dillon M134 11) Sistema administrador de datos (2 por cada Motor General Electric T700) por helicóptero Información de la Fuerza Aérea de los Estados Unidos de América 1) 4 aviones E-3 de Alerta Temprana y Control Aerotransportado (AWACS) 2) 4 tanqueros tipo KC-135 o KC-10 3) 1 avión C-17 para evacuación aérea 4) 2 camiones escalera 5) 7 camiones de recarga de combustible 6) 2 extinguidores de incendio para avión 7) 10 carritos de iluminación 8) 1 barra de arrastre para 747 9) 2 carritos de encendido para avión 10) 2 generadores para avión 11) 1 tanque para líquido de 400 galones de capacidad
