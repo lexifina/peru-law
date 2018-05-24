@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiún días del mes de mayo del año dos mil dieciocho.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República DAvID ALFREDO TUESTA CáRDENAS Ministro de Economía y Finanzas
+
+DANIEL ALFARO PAREDES
+Ministro de Educación
