@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, a los catorce días del mes de junio del año dos mil dieciocho.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+PATRICIA BALBUENA PALACIOS
+Ministra de Cultura
