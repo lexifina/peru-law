@@ -1,0 +1,3 @@
+# Artículo 17 j
+
+. Obligatoriedad de las entidades de proporcionar y permitir acceso a información para la gestión de bienes inmuebles estatales Las entidades deben proporcionar, en forma gratuita y en un plazo no mayor de siete (7) días hábiles, la información y/o documentación que posean, requerida por la SBN o los Gobiernos Regionales con funciones transferidas. Asimismo, deben proporcionar o permitir el acceso, en forma gratuita, de la información geoespacial que posean en el estado en que se encuentren, para la gestión de los bienes inmuebles estatales y otras que correspondan o resulten aplicables.
