@@ -1,0 +1,13 @@
+# Artículo 23 b
+
+. Órganos de supervisión y apoyo de la ejecución de la medida de protección En los casos en que las víctimas sean niños, niñas, adolescentes, mujeres gestantes, personas adultas mayores o personas con discapacidad, el juzgado de familia dispone que el Equipo Multidisciplinario del Poder Judicial realice visitas periódicas e inopinadas para supervisar el cumplimiento de la medida de protección.
+
+En los lugares donde no exista Equipo Multidisciplinario del Poder Judicial, el juzgado de familia puede disponer que la supervisión sea realizada por los centros de salud mental comunitarios, hospitales, Defensoría Municipales de Niños, Niñas y Adolescentes - DEMUNA, Centros Emergencia Mujer, Programa Integral Nacional para el Bienestar Familiar – INABIF, Estrategia Rural o gobiernos locales, de acuerdo a sus competencias.” “Artículo 23-C. Informe de cumplimiento de la medida de protección La Policía Nacional del Perú u otras entidades encargadas de ejecutar la medida de protección remiten al juzgado de familia un informe sobre la ejecución de la medida, dentro de los quince (15) días contados desde la fecha en que fue notificada, con las recomendaciones que consideren pertinentes.
+
+En casos de riesgo severo, dicho informe debe ser remitido dentro de los cinco (5) días contados desde la fecha en que fue notificada la medida de protección.
+
+Adicionalmente, cada seis (6) meses, en los casos de riesgo leve o moderado, y cada tres (3) meses, en los casos de riego severo, contados desde que fue notificada la medida de protección, las entidades encargadas de ejecutar la medida de protección remiten al juzgado de familia un informe sobre el cumplimiento de dicha medida y sobre la situación de riesgo de la víctima, con las recomendaciones que consideren pertinentes.
+
+El juzgado de familia que no reciba los citados informes en los plazos señalados, comunica esta situación al titular de la entidad respectiva, a fin de que se determinen las responsabilidades que correspondan.
+
+Las entidades públicas y privadas que tomen conocimiento del incumplimiento de las medidas de protección, deben comunicar esta situación al juzgado de familia dentro de las veinticuatro (24) horas, bajo responsabilidad.” “Cuarta. Referencia a juzgados, salas y fiscalías de familia Cuando la presente ley hace referencia a los juzgados, salas y fiscalías de familia, debe entenderse que comprende a los juzgados, salas y fiscalías que hagan sus veces.” “Quinta. Publicación sobre cumplimiento de plazos El Poder Judicial publica anualmente en su portal institucional información sobre el cumplimiento de los plazos para el dictado de las medidas de protección, por parte de los juzgados de familia.
