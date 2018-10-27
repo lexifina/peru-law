@@ -1,0 +1,40 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 010-2018-MINEDU EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, la Ley Nº 27558, Ley de Fomento de la Educación de las Niñas y Adolescentes Rurales establece en su artículo 1 que el Estado promueve condiciones de equidad entre niños, niñas y adolescentes en áreas rurales para lo cual debe formular políticas educativas que respondan a las necesidades de ese sector y, específicamente, de las niñas y adolescentes rurales, en el marco de una formación integral y de calidad para todos. Asimismo, el artículo 35 de la referida Ley dispone que en el marco del Presupuesto Público Anual del Sector Educación, se asignan recursos para ejecución de programas, dotación de bienes y servicios orientados a las niñas y adolescentes que estudian en programas y escuelas rurales;
+
+Que, el artículo 3 de la Ley Nº 28044, Ley General de Educación, en adelante la Ley, establece que la educación es un derecho fundamental de la persona y de la sociedad; asimismo, el Estado garantiza el ejercicio del derecho a una educación integral y de calidad para todos y la universalización de la educación básica. Finalmente, la sociedad tiene la responsabilidad de contribuir a la educación y el derecho a participar en su desarrollo;
+
+Que, el artículo 17 de la Ley establece que para compensar las desigualdades derivadas de factores económicos, geográficos, sociales o de cualquier otra índole que afectan la igualdad de oportunidades en el ejercicio del derecho a la educación, el Estado toma medidas que favorecen a segmentos sociales que están en situación de abandono o de riesgo para atenderlos preferentemente; por su parte el artículo 22 de la Ley señala que a la sociedad le corresponde, entre otros, colaborar en la prestación del servicio educativo y en el desarrollo de programas y proyectos que contribuyan al logro de los fines de la educación peruana;
+
+Que, la Política Nº 2.2 Universalizar el acceso a una educación secundaria de calidad, del Resultado 2 Trece años de Buena Educación sin Exclusiones del Proyecto Educativo Nacional al 2021: La Educación que queremos para el Perú, aprobado por Resolución Suprema Nº 0012007-ED, busca ampliar el acceso de los adolescentes a la educación secundaria y retenerlos hasta que terminen, ofreciéndoles una educación seria y de calidad, sobre todo a la población juvenil de las zonas rurales y de mayor pobreza;
+
+Que, mediante Resolución de Secretaría General Nº 040-2016-MINEDU, se aprobaron los Lineamientos que regulan las Formas de Atención Diversificada en el nivel de educación secundaria de la educación básica regular en el ámbito rural, entre las cuales se encuentra la Educación Secundaria en Alternancia, que es una forma de atención diversificada semipresencial, que posibilita por un lado, un mayor acceso de la población en edad escolar, ya que los estudiantes se desplazan al Centro Rural de Formación en Alternancia (CRFA) solo una vez al mes; y por otro lado, promueve una real y permanente interacción entre el medio y la escuela, mediante la participación activa de los diversos agentes sociales y económicos que influyen en el proceso formativo del estudiante;
+
+Que, mediante Resolución Ministerial Nº 518-2018-MINEDU, se crea el Modelo de Servicio Educativo Secundaria en Alternancia, que tiene como finalidad establecer orientaciones para el desarrollo de un servicio educativo pertinente a las necesidades formativas de las y los estudiantes del nivel de educación secundaria de zonas rurales, que contribuya al acceso, permanencia y culminación oportuna de la educación básica regular, en el marco de una gestión descentralizada y alineada con los enfoques de interculturalidad, respeto a la diversidad e igualdad de oportunidades;
+
+Que, el numeral 60.2 del artículo 60 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado por Decreto Supremo Nº 304-2012-EF, dispone que por decreto supremo y con el voto aprobatorio del Consejo de Ministros se podrán otorgar subvenciones adicionales, exclusivamente para fines sociales, a las contenidas en el citado anexo, debiendo para tal efecto contar con el informe técnico de la Oficina de Presupuesto o la que haga sus veces y el financiamiento correspondiente en el Presupuesto Institucional respectivo;
+
+Que, mediante Cartas del 05 de enero y del 05 y 25 de setiembre de 2018, la Asociación Civil PRORURAL sustenta y solicita al Ministerio de Educación el otorgamiento de una Subvención para el año fiscal 2018, con el propósito de financiar el fortalecimiento de capacidades de los actores del Modelo de Servicio Educativo Secundaria en Alternancia y el equipamiento básico para los servicios complementarios en los Centros Rurales de Formación en Alternancia (CRFA) que presentan condiciones precarias, con el objeto de contar con CRFA con las condiciones básicas para brindar el servicio educativo Secundaria en Alternancia; para estos efectos adjuntan su Plan Operativo Anual 2018 y Anexos, así como, el presupuesto correspondiente;
+
+Que, la Dirección de Servicios Educativos en el Ámbito Rural de la Dirección General de Educación Básica Alternativa, Intercultural Bilingüe y de Servicios Educativos en el Ámbito Rural, a través de los Informes Nºs 073-2018-MINEDU/VMGP-DIGEIBIRA-DISER y 100-2018-MINEDU/VMGP-DIGEIBIRA-DISER señala que la Asociación Civil PRORURAL, tiene como prioridad dentro de sus objetivos fortalecer las competencias pedagógicas y de gestión de los actores del servicio educativo Secundaria en Alternancia; así como, las actividades planteadas en su Plan Operativo; por lo que la solicitud de subvención resulta técnicamente viable.
+
+Finalmente señala que la subvención 2018 financiará el desarrollo de las estrategias de fortalecimiento de capacidades de actores socioeducativos de 72 CRFA, que intervienen en el servicio educativo de Secundaria en Alternancia en los CRFA, beneficiando directamente a
+
+5370 estudiantes, 72 directores, 174 docentes monitores y 296 miembros de las Asociaciones CRFA; del mismo modo, permitirá la dotación de kits de equipamiento básico para 51 CRFA priorizados que atienden aproximadamente a 3367 estudiantes;
+
+Que, mediante Informe Nº 151-2018-MINEDU/ SG-OGA-OCCP, la Oficina de Contabilidad y Control Previo de la Oficina General de Administración, al amparo del análisis realizado por la Dirección de Servicios Educativos en el Ámbito Rural y de la solicitud de subvención presentada por la Asociación Civil PRORURAL, señala que las acciones propuestas en el Plan Operativo Anual 2018 responden a un fin social, pues el fin último es contribuir a la calidad de los aprendizajes de los estudiantes que son beneficiarios del servicio educativo Secundaria en Alternancia que se viene implementando en las instituciones educativas denominadas CRFA; asimismo, señala que con la dotación de kits de equipamiento básico para 51 CRFA priorizadas es de prioritario interés para mejorar las condiciones básicas para brindar el servicio educativo de Secundaria en Alternancia;
+
+Que, la Unidad de Planificación y Presupuesto de la Oficina de Planificación Estratégica y Presupuesto de la Secretaría de Planificación Estratégica del Ministerio de Educación, a través del Informe Nº 761-2018-MINEDU/ SPE-OPEP-UPP y del Oficio Nº 849-2018-MINEDU/SPE-OPEP-UPP, señala que es técnicamente factible otorgar la Subvención económica a favor de la Asociación Civil
+
+PRORURAL solicitada por la Dirección de Servicios Educativos en el Ámbito Rural, hasta por la suma de S/ 3 115 230,00 (TRES MILLONES CIENTO QUINCE MIL DOSCIENTOS TREINTA Y 00/100 SOLES), para el periodo de octubre a diciembre de 2018, en el marco de lo establecido en el numeral 60.2 del artículo 60 del Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto;
+
+De conformidad con lo establecido en el Texto Único Ordenado de la Ley Nº 28411, Ley General del Sistema Nacional de Presupuesto, aprobado mediante Decreto Supremo Nº 304-2012-EF y sus modificatorias; y la Ley Nº 30693, Ley de Presupuesto del Sector Público para el Año Fiscal 2018, y;
+
+Con el voto aprobatorio del Consejo de Ministros;
+
+DECRETA:
