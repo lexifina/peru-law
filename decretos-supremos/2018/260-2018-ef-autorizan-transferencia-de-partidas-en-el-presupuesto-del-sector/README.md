@@ -1,0 +1,6 @@
+# Decreto Supremo N° 260-2018-EF, Autorizan Transferencia de Partidas en el Presupuesto del Sector Publico para el Ano Fiscal 2018 a favor de la Agencia de Promocion de la Inversion Privada - PROINVERSIoN
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNWQlZCVkJWQjlXOVc5V1hDOVdZQkxITEhfX1M4V1Y5V1M4OVdXVjlX>
+- Date: 2018-11-17 (día siguiente de su publicación en el diario oficial El Peruano (2018-11-16): Constitución, art. 109 y Ley 29158, art. 11 (la norma reglamentaria rige desde el día siguiente de su publicación))
+- Text layer: born-digital
+- Units: 4
