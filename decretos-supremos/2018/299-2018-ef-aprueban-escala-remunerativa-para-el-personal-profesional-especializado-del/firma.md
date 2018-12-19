@@ -1,0 +1,30 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los diecisiete días del mes de diciembre del año dos mil dieciocho.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+CARLOS OLIVA NEYRA
+Ministro de Economía y Finanzas ANeXo escALA RemUNeRATIVA ApLIcABLe AL
+
+PERSONAL PROFESIONAL ESPECIALIZADO
+DEL SERVICIO NACIONAL DE METEOROLOGÍA E
+
+HIDROLOGÍA DEL PERÚ – SENAMHI QUE CUMPLE
+
+FUNCIONES EN LOS CAMPOS DE METEOROLOGÍA,
+HIdRoLoGÍA, oceANoGRAfÍA, GeoGRAfÍA, AmBIeNTAL, AGRÍcoLA e INsTRUmeNTAL Y dATos HIdRomeTeoRoLÓGIcos
+
+CARGO REMUNERACIÓN MENSUAL
+(S/)
+D-6 15 600,00
+D-5 14 040,00
+D-4 12 813,00
+D-3 11 237,00
+D-2 9 266,00
+P-6 8 961,00
+P-5 8 489,00
+P-4 7 007,00
+P-3 5 014,00
+P-2 3 150,00
