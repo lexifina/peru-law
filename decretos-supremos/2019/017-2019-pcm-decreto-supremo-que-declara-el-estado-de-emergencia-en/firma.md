@@ -1,0 +1,91 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los siete días del mes de febrero del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+CÉSAR VILLANUEVA ARÉVALO
+Presidente del Consejo de Ministros
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+DANIEL ALFARO PAREDES
+Ministro de Educación
+
+GUSTAVO EDUARDO MOSTAJO OCOLA
+Ministro de Agricultura y Riego
+
+JAVIER ROMÁN PIQUÉ DEL POZO
+Ministro de Vivienda, Construcción y Saneamiento
+
+EDMER TRUJILLO MORI
+Ministro de Transportes y Comunicaciones
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+JOSÉ HUERTA TORRES
+Ministro de Defensa ANA MARÍA ALEJANDRA MENDIETA TREFOGLI Ministra de la Mujer y Poblaciones Vulnerables
+
+LILIANA DEL CARMEN LA ROSA HUERTAS
+Ministra de Desarrollo e Inclusión Social
+
+SYLVIA E. CÁCERES PIZARRO
+Ministra de Trabajo y Promoción del Empleo
+
+RAÚL PÉREZ-REYES ESPEJO
+Ministro de la Producción
+
+FRANCISCO ISMODES MEZZANO
+Ministro de Energía y Minas ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA POR DESASTRE
+A CONSECUENCIA DE DESLIZAMIENTOS Y HUAICOS, DEBIDO A
+
+INTENSAS PRECIPITACIONES PLUVIALES
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+TACNA
+TACNA
+
+1 CALANA
+
+2 POCOLLAY
+
+3 CORONEL GREGORIO
+
+ALBARRACÍN LANCHIPA
+
+4 PACHIA
+
+5 CIUDAD NUEVA
+
+6 INCLAN
+
+7 SAMA
+
+8 PALCA
+TARATA
+
+9 SITAJARA
+
+10 SUSAPAYA
+
+11 HÉROES ALBARRACÍN
+
+12 TICACO
+
+13 ESTIQUE PAMPA
+
+14 ESTIQUE
+CANDARAVE
+
+15 HUANUARA
+
+16 QUILAHUANI
+
+JORGE BASADRE 17 ILABAYA
+
+04 PROVINCIAS 17 DISTRITOS
