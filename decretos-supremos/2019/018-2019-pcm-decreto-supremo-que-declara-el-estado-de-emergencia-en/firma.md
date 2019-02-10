@@ -1,0 +1,57 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los ocho días del mes de febrero del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República CéSAR VILLANUEVA ARéVALO Presidente del Consejo de Ministros
+
+DANIEL ALFARO PAREDES
+Ministro de Educación
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+EDMER TRUJILLO MORI
+Ministro de Transportes y Comunicaciones
+
+JAVIER ROMÁN PIQUé DEL POZO Ministro de Vivienda, Construcción y Saneamiento
+
+GUSTAVO EDUARDO MOSTAJO OCOLA
+Ministro de Agricultura y Riego JOSé HUERTA TORRES Ministro de Defensa ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA POR
+
+PELIGRO INMINENTE ANTE INTENSAS PRECIPITACIONES
+PLUVIALES
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+PASCO
+OXAPAMPA
+
+1 OXAPAMPA
+
+2 POZUZO
+
+3 VILLA RICA
+
+DANIEL ALCIDES
+CARRIÓN
+
+4 CHACAYAN
+
+5 VILCABAMBA
+
+6 SANTA ANA DE TUSI
+
+7 TAPUC
+PASCO
+
+8 PAUCARTAMBO
+
+9 HUARIACA
+
+10 HUACHON
+
+11 TICLACAYAN
+
+01 DEPARTAMENTO 03 PROVINCIAS 11 DISTRITOS
