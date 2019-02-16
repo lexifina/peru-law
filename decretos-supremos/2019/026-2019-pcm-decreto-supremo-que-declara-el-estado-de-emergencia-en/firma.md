@@ -1,0 +1,70 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los catorce días del mes de febrero del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República CéSAR VILLANuEVA ARéVALO Presidente del Consejo de Ministros GuSTAVO EDuARDO MOSTAJO OCOLA Ministro de Agricultura y Riego JOSé HuERTA TORRES Ministro de Defensa
+
+LILIANA DEL CARMEN LA ROSA HuERTAS Ministra de Desarrollo e Inclusión Social
+
+DANIEL ALfARO PAREDES Ministro de Educación fRANCISCO ISMODES MEZZANO Ministro de Energía y Minas
+
+CARLOS MORáN SOTO Ministro del Interior ANA MARIA ALEJANDRA MENDIETA TREfOGLI Ministra de la Mujer y Poblaciones Vulnerables
+
+RAÚL PéREZ-REYES ESPEJO Ministro de la Producción
+
+ELIZABETH ZuLEMA TOMáS GONZáLES Ministra de Salud
+
+SYLVIA E. CáCERES PIZARRO Ministra de Trabajo y Promoción del Empleo
+
+EDMER TRuJILLO MORI Ministro de Transportes y Comunicaciones
+
+JAVIER ROMáN PIQué DEL POZO Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA
+POR DESASTRE A CONSECUENCIA DE DESLIZAMIENTOS Y
+HUAICOS, DEBIDO A INTENSAS PRECIPITACIONES PLUVIALES
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+HUÁNUCO
+
+HUÁNUCO 1 AMARILIS
+DOS DE MAYO
+
+2 RIPÁN
+
+3 LA UNIÓN
+
+AMBO 4 TOMAY KICHWA
+PASCO
+OXAPAMPA
+
+5 CHONTABAMBA
+
+6 HUANCABAMBA
+
+7 PALCAZÚ
+
+8 PUERTO BERMÚDEZ
+
+DANIEL ALCIDES
+CARRIÓN
+
+9 PAUCAR
+
+10 SAN PEDRO DE PILLAO
+
+11 YANAHUANCA
+
+12 GOYLLARISQUIZGA
+PASCO
+
+13 CHAUPIMARCA
+
+14 YANACANCHA
+
+15 SIMÓN BOLÍVAR
+
+16 PALLANCHACRA
+
+02 DEPARTAMENTOS 06 PROVINCIAS 16 DISTRITOS
