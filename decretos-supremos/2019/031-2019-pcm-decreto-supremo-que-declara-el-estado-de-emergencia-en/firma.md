@@ -1,0 +1,109 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veinte días del mes de febrero del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+CÉSAR VILLANUEVA ARÉVALO
+Presidente del Consejo de Ministros
+
+GUSTAVO EDUARDO MOSTAJO OCOLA
+Ministro de Agricultura y Riego
+
+JOSÉ HUERTA TORRES
+Ministro de Defensa y Encargado del Despacho del Ministerio del Interior
+
+DANIEL ALFARO PAREDES
+Ministro de Educación
+
+FRANCISCO ISMODES MEZZANO
+Ministro de Energía y Minas ANA MARÍA MENDIETA TREFOGLI Ministra de la Mujer y Poblaciones Vulnerables
+
+RAÚL PÉREZ-REYES ESPEJO
+Ministro de la Producción
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+SYLVIA E. CÁCERES PIZARRO
+Ministra de Trabajo y Promoción del Empleo
+
+EDMER TRUJILLO MORI
+Ministro de Transportes y Comunicaciones
+
+JAVIER PIQUÉ DEL POZO
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA POR PELIGRO
+
+INMINENTE ANTE EL PERIODO DE LLUVIAS 2018-2019
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+ICA
+CHINCHA
+
+1 CHINCHA ALTA
+SAN PEDRO DE
+HUACARPANA
+
+3 CHAVIN
+
+4 SAN JUAN DE YANAC
+
+5 PUEBLO NUEVO
+
+6 EL CARMEN
+
+7 ALTO LARAN
+
+8 CHINCHA BAJA
+
+9 TAMBO DE MORA
+PISCO
+
+10 HUANCANO
+
+11 HUMAY
+
+12 INDEPENDENCIA
+ICA
+
+13 ICA
+
+14 YAUCA DEL ROSARIO
+
+15 LA TINGUIÑA
+
+16 PARCONA
+
+17 SAN JOSE DE LOS
+MOLINOS
+
+18 LOS AQUIJES
+
+19 SANTIAGO
+
+20 OCUCAJE
+PALPA
+
+21 RIO GRANDE
+
+22 SANTA CRUZ
+
+23 TIBILLO
+
+24 PALPA
+
+25 LLIPATA
+NASCA
+
+26 NASCA
+
+27 EL INGENIO
+
+28 CHANGUILLO
+
+29 VISTA ALEGRE
+
+05 PROVINCIAS 29 DISTRITOS
