@@ -1,0 +1,122 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiún días del mes de marzo del año dos mil diecinueve.
+
+MERCEDES ROSALBA ARÁOZ FERNÁNDEZ
+Segunda Vicepresidenta de la República Encargada del Despacho de la Presidencia de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+FABIOLA MARTHA MUÑOZ DODERO
+Ministra de Agricultura y Riego
+
+JOSE HUERTA TORRES
+Ministro de Defensa
+
+PAOLA BUSTAMANTE SUÁREZ
+Ministra de Desarrollo e Inclusión Social
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+FRANCISCO ÍSMODES MEZZANO
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+ROCÍO INGRED BARRIOS ALVARADO
+Ministra de la Producción
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+SYLVIA E. CÁCERES PIZARRO
+Ministra de Trabajo y Promoción del Empleo
+
+EDMER TRUJILLO MORI
+Ministro de Transportes y Comunicaciones
+
+CARLOS BRUCE MONTES DE OCA
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA POR
+
+IMPACTO DE DAÑOS ANTE LLUVIAS INTENSAS
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+AMAZONAS
+BAGUA
+
+1 ARAMANGO
+
+2 IMAZA
+
+3 LA PECA
+BONGARA
+
+4 COROSHA
+
+5 FLORIDA
+CHACHAPOYAS
+
+6 ASUNCION
+
+7 CHETO
+
+8 LEVANTO
+SAN ISIDRO DE
+MAINO
+
+10 SAN FRANCISCO
+DE DAGUAS
+
+11 SOLOCO
+CONDORCANQUI
+
+12 NIEVA
+
+13 EL CENEPA
+
+14 RIO SANTIAGO
+LUYA
+
+15 CAMPORREDONDO
+
+16 LUYA
+
+17 PISUQUIA
+
+18 PROVIDENCIA
+
+19 OCALLI
+
+RODRIGUEZ DE
+MENDOZA
+
+20 CHIRIMOTO
+
+21 HUAMBO
+
+22 LIMABAMBA
+
+23 MILPUC
+
+24 TOTORA
+
+25 SANTA ROSA
+UTCUBAMBA
+
+26 CAJARURO
+
+27 CUMBA
+
+28 EL MILAGRO
+
+29 LONYA GRANDE
+
+DEPARTAMENTO 07 PROVINCIAS 29 DISTRITOS
