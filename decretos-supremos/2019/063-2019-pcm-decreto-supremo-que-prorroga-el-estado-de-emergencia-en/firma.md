@@ -1,0 +1,97 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los ocho días del mes de abril del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+FABIOLA MARTHA MUÑOZ DODERO
+Ministra de Agricultura y Riego
+
+JOSÉ HUERTA TORRES
+Ministro de Defensa
+
+PAOLA BUSTAMANTE SUÁREZ
+Ministra de Desarrollo e Inclusión Social
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+FRANCISCO ISMODES MEZZANO
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+ROCÍO INGRED BARRIOS ALVARADO
+Ministra de la Producción
+
+SYLVIA E. CÁCERES PIZARRO
+Ministra de Trabajo y Promoción del Empleo y Encargada del despacho del Ministerio de Salud
+
+EDMER TRUJILLO MORI
+Ministro de Transportes y Comunicaciones
+
+CARLOS BRUCE MONTES DE OCA
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+PRÓRROGA DEL ESTADO DE EMERGENCIA EN
+
+VARIOS DISTRITOS DE LAS PROVINCIAS DE TACNA,
+TARATA, CANDARAVE Y JORGE BASADRE, DEL
+
+DEPARTMAENTO DE TACNA, POR DESASTRE A
+
+CONSECUENCIA DE DESLIZAMIENTOS Y HUAICOS,
+
+DEBIDO A INTENSAS PRECIPITACIONES PLUVIALES
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+TACNA
+TACNA
+
+1 CALANA
+
+2 POCOLLAY
+
+CORONEL GREGORIO
+
+ALBARRACÍN LANCHIPA
+
+4 PACHIA
+
+5 CIUDAD NUEVA
+
+6 INCLAN
+
+7 SAMA
+
+8 PALCA
+TARATA
+
+9 SITAJARA
+
+10 SUSAPAYA
+
+11 HÉROES ALBARRACÍN
+
+12 TICACO
+
+13 ESTIQUE PAMPA
+
+14 ESTIQUE
+
+CANDARAVE 15 HUANUARA
+
+16 QUILAHUANI
+JORGE
+
+BASADRE 17 ILABAYA
+
+04 PROVINCIAS 17 DISTRITOS
