@@ -1,0 +1,6 @@
+# Decreto Supremo N° 013-2019-MTC, Decreto Supremo que modifica la Sección Primera del Reglamento de Organización y Funciones de la Autoridad de Transporte Urbano para Lima y Callao
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNXVldWV1ZXVllCVU5ZQllYOVdZQkxIUzhfX1hDVkJYQ1ZCVkJXVjlX>
+- Date: 2019-05-08 (día siguiente de su publicación en el diario oficial El Peruano (2019-05-07): Constitución, art. 109 y Ley 29158, art. 11 (la norma reglamentaria rige desde el día siguiente de su publicación))
+- Text layer: born-digital
+- Units: 3
