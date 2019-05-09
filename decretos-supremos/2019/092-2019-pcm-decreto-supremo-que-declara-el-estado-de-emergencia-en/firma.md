@@ -1,0 +1,36 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los siete días del mes de mayo del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+FABIOLA MARTHA MUÑOZ DODERO
+Ministra de Agricultura y Riego
+
+LUCÍA DELFINA RUÍZ OSTOIC
+Ministra del Ambiente
+
+JOSÉ HUERTA TORRES
+Ministro de Defensa
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+FRANCISCO ISMODES MEZZANO
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+MIGUEL LUIS ESTRADA MENDOZA
+Ministro de Vivienda, Construcción y Saneamiento
