@@ -1,0 +1,81 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintisiete días del mes de mayo del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+FABIOLA MARTHA MUÑOZ DODERO
+Ministra de Agricultura y Riego
+
+JOSÉ HUERTA TORRES
+Ministro de Defensa
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+FRANCISCO ÍSMODES MEZZANO
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+MARIA ESPERANZA JARA RISCO
+Ministra de Transportes y Comunicaciones
+
+MIGUEL LUIS ESTRADA MENDOZA
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA POR
+
+DESASTRE ANTE LA OCURRENCIA DE MOVIMIENTO SÍSMICO
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+LORETO
+
+REQUENA 1 REQUENA
+
+UCAYALI 2 PAMPA
+HERMOSA
+
+LORETO 3 NAUTA
+
+CAJAMARCA CAJABAMBA
+
+4 CAJABAMBA
+
+5 SITACOCHA
+SAN MARTIN
+SAN MARTIN
+
+6 SAUCE
+
+7 LA BANDA DE
+SHILCAYO
+
+8 SHAPAJA
+
+9 CHAZUTA
+LAMAS
+
+10 BARRANQUITA
+
+11 CAYNARACHI
+
+12 PINTO RECODO
+BELLAVISTA
+
+13 BELLAVISTA
+
+14 SAN PABLO
+
+03 DEPARTAMENTOS 07 PROVINCIAS 14 DISTRITOS
