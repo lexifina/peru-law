@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los treinta días del mes de mayo del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+NÉSTOR POPOLIZIO BARDALES
+Ministro de Relaciones Exteriores
