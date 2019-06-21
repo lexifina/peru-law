@@ -1,0 +1,286 @@
+# Firma
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los diecinueve días del mes de junio de dos mil diecinueve.
+
+DANIEL SALAVERRY VILLA
+Presidente del Congreso de la República
+
+LEYLA CHIHUÁN RAMOS
+Primera Vicepresidenta del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA POR TANTO:
+
+Mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los diecinueve días del mes de junio del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+b) Órgano de Control;
+
+c) Órganos de Línea;
+
+d) Órganos de Asesoría y Apoyo; y
+
+e) Órganos Desconcentrados.
+
+5.2 La Presidencia Ejecutiva depende del Consejo Directivo. El presidente ejecutivo ejerce la titularidad del pliego y es designado por el titular del sector. Ejerce las funciones descritas en el artículo 10 de la Ley 30075, así como aquellas que se indiquen en los respectivos documentos de gestión.
+
+5.3 El desarrollo de la estructura, organización y funciones es establecido en el reglamento de organización y funciones”.
+
+TERCERA. Modifi cación del numeral 13.1 del artículo 13 de la Ley 30624 Modifícase el literal b) en el numeral 13.1 del artículo 13 de la Ley 30624, Ley que dispone medidas presupuestarias para el impulso del gasto público en el año fi scal 2017, conforme a lo siguiente:
+
+“b) Recursos por Operaciones Ofi ciales de Crédito, incluyendo los fi nanciamientos contingentes e instrumentos para obtener recursos de carácter reembolsable, en casos de desastres naturales a los que se refi ere el artículo 13 del Decreto Legislativo 1437, Decreto Legislativo del Sistema Nacional de Endeudamiento Público”.
+
+Inclúyase el literal h) en el numeral 13.1 del artículo 13 de la Ley 30624, con el siguiente texto:
+
+“h) Ingresos extraordinarios provenientes de los fi nanciamientos contingentes e instrumentos para obtener recursos de carácter no reembolsable, en casos de desastres naturales a los que se refi ere el artículo 13 del Decreto Legislativo 1437, Decreto Legislativo del Sistema Nacional de Endeudamiento Público.
+
+Dichos ingresos se registran en la fuente Recursos Ordinarios y son asignados, previa priorización, por la Comisión Multisectorial”.
+
+DISPOSICIÓN COMPLEMENTARIA
+DEROGATORIA
+
+ÚNICA. Derogación Deróganse las siguientes disposiciones:
+
+1. El numeral 9.11 del artículo 9 de la Ley 30879, Ley de Presupuesto del Sector Público para el Año Fiscal 2019.
+
+2. La disposición complementaria fi nal septuagésima quinta de la Ley 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014.
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los diecinueve días del mes de junio de dos mil diecinueve.
+
+DANIEL SALAVERRY VILLA
+Presidente del Congreso de la República
+
+LEYLA CHIHUÁN RAMOS
+Primera Vicepresidenta del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA POR TANTO:
+
+Mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los diecinueve días del mes de junio del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+ANEXO 1
+
+TRANSFERENCIA DE PARTIDAS A FAVOR DE DIVERSOS GOBIERNOS LOCALES
+(EN SOLES)
+DE LA: FUENTE DE FINANCIAMIENTO
+Nº UBIGEO PLIEGO CÓDIGO
+
+ÚNICO PROYECTOS DE INVERSION 1. RECURSOS
+ORDINARIOS
+
+3. RECURSOS POR
+OPERACIONES
+
+OFICIALES DE
+CRÉDITO
+TOTAL
+
+036. MINISTERIO DE TRANSPORTES
+Y COMUNICACIONES 1,895,459 1,800,000 3,695,459
+
+1 2187709
+
+MEJORAMIENTO DE LA INFRAESTRUCTURA VIAL EN EL SECTOR ESTE
+DEL CENTRO POBLADO PUCCHUN, DISTRITO DE MARISCAL CACERES,
+
+PROVINCIA DE CAMANA - AREQUIPA
+
+- 1,800,000 1,800,000
+
+2 2285008
+
+MEJORAMIENTO DE LA CAPACIDAD OPERATIVA DE LA UNIDAD DE
+
+MAQUINARIA Y EQUIPOS DE LA MUNICIPALIDAD DISTRITAL DE CHAO,
+
+DISTRITO DE CHAO - VIRU - LA LIBERTAD
+1,895,459 - 1,895,459
+
+037. MINISTERIO DE VIVIENDA,
+
+CONSTRUCCION Y SANEAMIENTO 2,216,845 2,927,132 5,143,977
+
+3 2291962
+
+INSTALACION DE MURO DE CONTENCION EN LA CALLE LOS OLIVOS,
+
+ADYACENTE AL AREA RECREACIONAL PUBLICA DE LA 4TA ZONA DEL
+
+ASENTAMIENTO HUMANO LA RINCONADA DEL BOSQUE YANACOTO
+LURIGANCHO, DISTRITO DE LURIGANCHO - LIMA - LIMA
+163,531 - 163,531
+
+4 2312038
+
+MEJORAMIENTO DE LA INFRAESTRUCTURA MUNICIPAL PARA LOS
+
+SERVICIOS ADMINISTRATIVOS DE LA MUNICIPALIDAD DE NUEVO IMPERIAL,
+
+DISTRITO DE NUEVO IMPERIAL - CAÑETE - LIMA
+390,383 - 390,383
+
+5 2340057
+
+CREACION DE SERVICIOS DE PROTECCIÓN FRENTE A DESLIZAMIENTOS
+EN LA CALLE LOS CEDROS DE LA ASOCIACIÓN DE VIVIENDA EL HUERTO
+DE NIEVERÍA 2DA Y 3RA ETAPA LURIGANCHO, DISTRITO DE LURIGANCHO
+
+- LIMA - LIMA
+975,541 - 975,541
+
+6 2340398
+
+CREACION DE SERVICIOS DE PROTECCIÓN FRENTE A DESLIZAMIENTOS
+EN LA ASOCIACIÓN DE POBLADORES DEL ASENTAMIENTO HUMANO
+
+VIOLETA CORREA DE BELAUNDE DE CAJAMARQUILLA LURIGANCHO,
+
+DISTRITO DE LURIGANCHO - LIMA - LIMA
+
+- 2,927,132 2,927,132
+
+7 2340822
+
+CREACION DE SERVICIOS DE PROTECCION FRENTE A DESLIZAMIENTOS
+EN EL ASENTAMIENTO HUMANO CASA HUERTA LA CAMPIÑA SECTOR B
+LURIGANCHO, DISTRITO DE LURIGANCHO - LIMA - LIMA
+687,390 - 687,390
+
+TOTAL 4,112,304 4,727,132 8,839,436
+A LA: FUENTE DE FINANCIAMIENTO
+Nº UBIGEO PLIEGO CÓDIGO
+
+ÚNICO PROYECTOS DE INVERSION 1. RECURSOS
+ORDINARIOS
+
+3. RECURSOS POR
+OPERACIONES
+
+OFICIALES DE
+CRÉDITO
+TOTAL
+
+1 040204 MUNICIPALIDAD
+
+DISTRITAL DE
+
+MARISCAL CACERES
+2187709
+
+MEJORAMIENTO DE LA INFRAESTRUCTURA VIAL EN EL SECTOR ESTE
+DEL CENTRO POBLADO PUCCHUN, DISTRITO DE MARISCAL CACERES,
+
+PROVINCIA DE CAMANA - AREQUIPA
+
+- 1,800,000 1,800,000
+
+2 131202 MUNICIPALIDAD
+
+DISTRITAL DE CHAO 2285008
+
+MEJORAMIENTO DE LA CAPACIDAD OPERATIVA DE LA UNIDAD DE
+
+MAQUINARIA Y EQUIPOS DE LA MUNICIPALIDAD DISTRITAL DE CHAO,
+
+DISTRITO DE CHAO - VIRU - LA LIBERTAD
+1,895,459 - 1,895,459
+
+3 150118 MUNICIPALIDAD
+
+DISTRITAL DE
+LURIGANCHO
+(CHOSICA)
+2291962
+
+INSTALACION DE MURO DE CONTENCION EN LA CALLE LOS OLIVOS,
+
+ADYACENTE AL AREA RECREACIONAL PUBLICA DE LA 4TA ZONA DEL
+
+ASENTAMIENTO HUMANO LA RINCONADA DEL BOSQUE YANACOTO
+LURIGANCHO, DISTRITO DE LURIGANCHO - LIMA - LIMA
+163,531 - 163,531
+
+4 150510 MUNICIPALIDAD
+
+DISTRITAL DE NUEVO
+IMPERIAL
+2312038
+
+MEJORAMIENTO DE LA INFRAESTRUCTURA MUNICIPAL PARA LOS
+
+SERVICIOS ADMINISTRATIVOS DE LA MUNICIPALIDAD DE NUEVO IMPERIAL,
+
+DISTRITO DE NUEVO IMPERIAL - CAÑETE - LIMA
+390,383 - 390,383
+
+5 150118 MUNICIPALIDAD
+
+DISTRITAL DE
+LURIGANCHO
+(CHOSICA)
+2340057
+
+CREACION DE SERVICIOS DE PROTECCIÓN FRENTE A DESLIZAMIENTOS
+EN LA CALLE LOS CEDROS DE LA ASOCIACIÓN DE VIVIENDA EL HUERTO
+DE NIEVERÍA 2DA Y 3RA ETAPA LURIGANCHO, DISTRITO DE LURIGANCHO
+
+- LIMA - LIMA
+975,541 - 975,541
+
+6 150118 MUNICIPALIDAD
+
+DISTRITAL DE
+LURIGANCHO
+(CHOSICA)
+2340398
+
+CREACION DE SERVICIOS DE PROTECCIÓN FRENTE A DESLIZAMIENTOS
+EN LA ASOCIACIÓN DE POBLADORES DEL ASENTAMIENTO HUMANO
+
+VIOLETA CORREA DE BELAUNDE DE CAJAMARQUILLA LURIGANCHO,
+
+DISTRITO DE LURIGANCHO - LIMA - LIMA
+
+- 2,927,132 2,927,132
+
+7 150118 MUNICIPALIDAD
+
+DISTRITAL DE
+LURIGANCHO
+(CHOSICA)
+2340822
+
+CREACION DE SERVICIOS DE PROTECCION FRENTE A DESLIZAMIENTOS
+EN EL ASENTAMIENTO HUMANO CASA HUERTA LA CAMPIÑA SECTOR B
+LURIGANCHO, DISTRITO DE LURIGANCHO - LIMA - LIMA
+687,390 - 687,390
+
+TOTAL 4,112,304 4,727,132 8,839,436
+
+ANEXO 2
+INGRESOS
+
+FUENTE DE FINANCIAMIENTO: RECURSOS POR OPERACIONES OFICIALES DE CREDITO
+
+CLASIFICADOR DE
+
+INGRESOS CONCEPTO IMPORTE
+S/
+
+1.8.2 2.1 1 BONOS DEL TESORO PÚBLICO 4,727,132
+
+TOTAL 4,727,132
+1780974-5
