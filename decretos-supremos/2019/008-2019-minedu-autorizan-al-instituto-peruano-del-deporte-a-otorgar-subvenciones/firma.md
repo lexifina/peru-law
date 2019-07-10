@@ -1,0 +1,16 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los ocho días del mes de julio del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación ANEXO
+
+SUBVENCIONES ADICIONALES A LAS ESTABLECIDAS EN
+EL ANEXO “A” DE LA LEY Nº 30879 - AÑO FISCAL 2019 (SOLES) Pliego 342: Instituto Peruano del Deporte No. PERSONA JURIDICA MONTO
+
+1 FDN LEVANTAMIENTO DE PESAS 8 560 000,00
+
+TOTAL REQUERIMIENTO DE SUBVENCIONES ADICIONALES 8 560 000,00
