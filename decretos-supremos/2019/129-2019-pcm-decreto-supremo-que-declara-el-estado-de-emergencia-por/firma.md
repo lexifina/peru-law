@@ -1,0 +1,72 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiún días del mes de julio del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+FABIOLA MARTHA MUÑOZ DODERO
+Ministra de Agricultura y Riego
+
+LUCÍA DELFINA RUÍZ OSTOIC
+Ministra del Ambiente
+
+JORGE MOSCOSO FLORES
+Ministro de Defensa
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+FRANCISCO ÍSMODES MEZZANO
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+MARIA ESPERANZA JARA RISCO
+Ministra de Transportes y Comunicaciones
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+MIGUEL LUIS ESTRADA MENDOZA
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA
+POR IMPACTO DE DAÑOS DEBIDO AL PROCESO ERUPTIVO
+DEL VOLCÁN UBINAS
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO PUNO CHUCUITO
+
+1 HUACULLANI
+
+2 KELLUYO
+
+3 PISACOMA
+EL COLLAO
+
+4 CONDURIRI
+
+5 SANTA ROSA
+
+6 CAPAZO
+PUNO
+
+7 ACORA
+
+8 PICHACANI
+
+9 SAN ANTONIO
+
+10 TIQUILLACA
+
+11 MAÑAZO
+SAN ROMAN 12 CABANA
+
+01 DEPARTAMENTO 04 PROVINCIAS 12 DISTRITOS
