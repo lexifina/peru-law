@@ -1,0 +1,76 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veinticinco días del mes de julio del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+FABIOLA MARTHA MUÑOZ DODERO
+Ministra de Agricultura y Riego
+
+JORGE MOSCOSO FLORES
+Ministro de Defensa
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+FRANCISCO ISMODES MEZZANO
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+MARÍA ESPERANZA JARA RISCO
+Ministra de Transportes y Comunicaciones
+
+MIGUEL LUIS ESTRADA MENDOZA
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DONDE SE PRORROGA
+EL ESTADO DE EMERGENCIA POR DESASTRE
+
+ANTE LA OCURRENCIA DE MOVIMIENTO SÍSMICO
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+
+REQUENA 1 REQUENA
+
+UCAYALI 2 PAMPA HERMOSA
+
+LORETO 3 NAUTA
+
+CAJAMARCA CAJABAMBA 4 CAJABAMBA
+
+5 SAUCE
+
+6 LA BANDA DE SHILCAYO
+
+7 SHAPAJA
+
+8 CHAZUTA
+
+9 BARRANQUITA
+
+10 CAYNARACHI
+
+11 PINTO RECODO
+
+12 BELLAVISTA
+
+13 SAN PABLO
+
+03 DEPARTAMENTOS 07 PROVINCIAS 13 DISTRITOS
+LORETO
+SAN MARTÍN
+SAN MARTÍN
+LAMAS
+BELLAVISTA
