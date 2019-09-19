@@ -1,0 +1,75 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los dieciocho días del mes de setiembre del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+SALVADOR DEL SOLAR LABARTHE
+Presidente del Consejo de Ministros
+
+FABIOLA MARTHA MUÑOZ DODERO
+Ministra de Agricultura y Riego
+
+LUCÍA DELFINA RUÍZ OSTOIC
+Ministra del Ambiente
+
+JORGE MOSCOSO FLORES
+Ministro de Defensa
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+FRANCISCO ÍSMODES MEZZANO
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+ELIZABETH ZULEMA TOMÁS GONZÁLES
+Ministra de Salud
+
+MARÍA ESPERANZA JARA RISCO
+Ministra de Transportes y Comunicaciones
+
+MIGUEL LUIS ESTRADA MENDOZA
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+PRÓRROGA DEL ESTADO DE EMERGENCIA POR IMPACTO DE
+
+DAÑOS DEBIDO AL PROCESO ERUPTIVO DEL VOLCÁN UBINAS, EN
+
+VARIOS DISTRITOS DEL DEPARTAMENTO DE MOQUEGUA
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+MOQUEGUA
+
+GENERAL SÁNCHEZ
+CERRO
+
+1 UBINAS
+
+2 CHOJATA
+
+3 ICHUÑA
+
+4 COALAQUE
+
+5 LLOQUE
+
+6 YUNGA
+
+7 MATALAQUE
+
+MARISCAL NIETO
+
+8 CUCHUMBAYA
+
+9 CARUMAS
+
+10 SAN CRISTÓBAL
+
+02 PROVINCIAS 10 DISTRITOS
