@@ -1,0 +1,23 @@
+# Preámbulo
+
+DECRETO supREmO Nº 033-2019-mTC EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el Texto Único Ordenado del Reglamento General de la Ley de Telecomunicaciones, aprobado por Decreto Supremo N° 020-2007-MTC, en adelante el TUO del Reglamento, prevé diversos procedimientos administrativos para acceder a títulos habilitantes para la prestación de servicios de telecomunicaciones, asimismo, establece procedimientos administrativos para desarrollar actividades conexas a la prestación de estos servicios;
+
+Que, el numeral 40.1 del artículo 40 del Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo General, aprobado por Decreto Supremo N° 004-2019-JUS, establece entre otros, que los procedimientos administrativos y requisitos deben establecerse en una disposición sustantiva aprobada mediante decreto supremo o norma de mayor jerarquía;
+
+Que, es necesario modificar el TUO del Reglamento, a efectos de precisar y establecer requisitos, plazos y otros, vinculados a los procedimientos administrativos de ampliación de autorización de servicios privados de telecomunicaciones, modificación de características técnicas de concesión, inscripción en el Registro de Casas Comercializadoras de Equipos y Aparatos de Telecomunicaciones, inscripción en el Registro de Comercializadores e inscripción en el Registro para Servicio de Valor Añadido, en el marco de lo dispuesto en los artículos 138, 139, 142, 170, 190 y 244 del TUO del Reglamento, siendo necesario además, la inclusión de artículos para el desarrollo adecuado de los citados procedimientos administrativos;
+
+Que, asimismo, es necesario modificar la Norma que regula la provisión de capacidad satelital a través de satélites de comunicaciones a los titulares de concesiones y autorizaciones de servicios de telecomunicaciones que operan en el Perú, aprobada por Decreto Supremo N° 022-2005-MTC, a efectos de regular el procedimiento de modificación de inscripción en el Registro de Proveedores de Capacidad Satelital;
+
+Que, en ese sentido, corresponde modificar el TUO del Reglamento y la Norma que regula la provisión de capacidad satelital a través de satélites de comunicaciones a los titulares de concesiones y autorizaciones de servicios de telecomunicaciones que operan en el Perú, a fin de precisar y establecer los procedimientos que se señalan en los considerandos precedentes; con lo cual se generará certidumbre y predictibilidad para los usuarios respecto a la atención de sus trámites y solicitudes;
+
+Que, por otro lado, el artículo 2 de la Directiva de Confidencialidad de la Información del Subsector Comunicaciones, aprobada por Decreto Supremo Nº 009-2008-MTC, establece que dicha norma será aplicable a la información suministrada por operadores de comunicaciones, de modo que no incluye en su ámbito de aplicación a los Proveedores de Infraestructura Pasiva ni a los Proveedores de Capacidad Satelital, pese a que estos tienen la obligación de remitir información al Ministerio de Transportes y Comunicaciones, la cual puede ser considerada confidencial según lo dispuesto en el Texto Único Ordenado de la Ley Nº 27806, Ley de Transparencia y Acceso a la Información Pública, aprobado por Decreto Supremo Nº 043-2003-PCM; en tal sentido, corresponde modificar el artículo 3 de la mencionada Directiva, a fin de incluir en su ámbito de aplicación a los Proveedores de Infraestructura Pasiva y a los Proveedores de Capacidad Satelital;
+
+Que, es necesario derogar la Resolución Ministerial N° 110-2000-MTC/15.03, que establece disposiciones sobre la creación, requisitos y procedimiento de inscripción en el Registro de Comercializadores, y la Resolución Ministerial N° 198-2001-MTC/15.03 que crea el Registro de Casas Comercializadoras de equipos y aparatos de telecomunicaciones; procedimientos que quedarán contenidos en el TUO del Reglamento;
+
+De conformidad con lo establecido en el inciso 8) del artículo 118 de la Constitución Política del Perú; el Decreto Supremo Nº 013-93-TCC, que aprueba el Texto Único Ordenado de la Ley de Telecomunicaciones; el Decreto Supremo Nº 020-2007-MTC, que aprueba el Texto Único Ordenado del Reglamento General de la Ley de Telecomunicaciones; la Ley Nº 29370, Ley de Organización y Funciones del Ministerio de Transportes y Comunicaciones; el Decreto Supremo N° 021-2018MTC y la Resolución Ministerial N° 015-2019-MTC/01, que aprueban respectivamente las Secciones Primera y Segunda del Reglamento de Organización y Funciones del Ministerio de Transportes y Comunicaciones; y el Texto Único Ordenado de la Ley N° 27444, Ley del Procedimiento Administrativo General, aprobado por Decreto Supremo N° 004-2019-JUS;
+
+SE DECRETA:
