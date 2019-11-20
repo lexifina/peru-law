@@ -1,0 +1,21 @@
+decreto supremo N° 008-2019-mINAGrI EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, a través del numeral 3.1 del artículo 3 de la Ley Nº 30893, Ley que modifica diversos artículos de la Ley N° 29064, a efectos de fortalecer el Banco Agropecuario
+
+- AGROBANCO y establece facilidades para el pago de las deudas de sus prestatarios, se crea el Fondo para la Inclusión Financiera del Pequeño Productor Agropecuario
+
+- FIFPPA, a cargo del Ministerio de Agricultura y Riego
+
+- MINAGRI, como un patrimonio administrado mediante convenio de comisión de confianza suscrito con la Corporación Financiera de Desarrollo – COFIDE, con el objetivo de incentivar el adecuado comportamiento crediticio y promover la inclusión financiera del pequeño productor agropecuario deudor del Banco Agropecuario - AGROBANCO;
+
+Que, de acuerdo a lo señalado en el numeral 3.2 del artículo 3 de dicha Ley, el FIFPPA se constituye con recursos iniciales provenientes de la transferencia directa, por parte del MEF, a través de la Dirección General de Endeudamiento y Tesoro Público, hasta por la suma de S/ 100 000 000,00 (cien millones y 00/100 soles) provenientes de los Recursos Ordinarios conformantes del “Fondo para intervenciones ante la ocurrencia de desastres naturales”, creado mediante el artículo 4 de la Ley N° 30458, Ley que regula diversas medidas para financiar la ejecución de Proyectos de Inversión Pública en apoyo de Gobiernos Regionales y Locales, los Juegos Panamericanos y Parapanamericanos y la ocurrencia de desastres naturales; con recursos provenientes de donaciones de personas jurídicas privadas y recursos provenientes de convenios de cooperación técnica y/o financiera internacional no reembolsable, y con los recursos que transfiera el MINAGRI con cargo a su pliego institucional;
+
+Que, el FIFPPA otorga un incentivo monetario a favor del pequeño productor agropecuario, deudor de AGROBANCO que se encuentra dirigido a cubrir la diferencia entre la tasa de interés que garantiza la sostenibilidad financiera del Banco Agropecuario –
+
+AGROBANCO y la tasa de interés preferencial que los pequeños productores agropecuarios afrontarían; dicho incentivo se financia con cargo a los recursos del FIFPPA;
+
+ANeXo N° 02 plan Nacional de Agricultura Familiar presupuesto proyectado 2019 - 2021 Objetivo Especifico Lineamiento Sector Responsable PPTO 2019-2021 OE 1: Incrementar el nivel de producción y 1: Acceso a factores de producción Agricultura 1,311,212,415 productividad de los agricultores y agricultoras familiares. Gobiernos Regionales (GORES) 111,700,275 Mujer y Poblaciones Vulnerables 8,300
+
+2. Acompañamiento integral para la innovación con base en los recursos locales Agricultura 537,704,519 Ambiente 1,463,570 Cultura 65,000 Producción 7,551,312 3: Fortalecimiento de la asociatividad Agricultura 1,322,000 Producción 106,800 4: Integración de la Agricultura Familiar a los mercados Agricultura 125,000,444 Ambiente 157,916 Comercio Exterior y Turismo 1,290,000 Desarrollo e Inclusión Social 15,915,684 Producción 4,837,952 Salud 164,100 OE2: Incremento en los niveles de inclusión social y seguridad alimentaria de los agricultores y agricultoras familiares 6: Inclusión social y seguridad alimentaria Ambiente 772,506 Desarrollo e Inclusión Social 654,132,106 Salud 140,000 Trabajo y Promoción del Empleo 97,500 7: Mayor inversión para la dotación de bienes públicos con enfoque territorial Desarrollo e Inclusión Social 1,875,000 Educación 269,360 Salud Transportes y Comunicaciones 5,426,460,936 Vivienda, Construcción y Saneamiento 2,038,269,797 8: Fortalecimiento institucional Agricultura 99,108,000 Ambiente 355,379 Cultura 90,000 Vivienda, Construcción y Saneamiento 5,099,470 9: Gestión del conocimiento e innovación Agricultura 351,000 Desarrollo e Inclusión Social 30,000 OE3: Incremento en la eficiencia del manejo sostenible de los recursos naturales, así como en la articulación institucional en torno 5: Manejo sostenible de los recursos naturales frente al cambio climático Agricultura 358,189,101 a la mitigación, prevención y adaptación al Ambiente 4,008,590 cambio climático, favorables al nivel de vida de los agricultores y agricultoras familiares Producción 21,300 TOTAL, geneRAL 10,707,770,331
