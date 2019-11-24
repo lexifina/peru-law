@@ -1,0 +1,74 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiún días del mes de noviembre del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+VICENTE ANTONIO ZEBALLOS SALINAS
+Presidente del Consejo de Ministros
+
+JORGE LUIS MONTENEGRO CHAVESTA
+Ministro de Agricultura y Riego
+
+WALTER MARTOS RUIZ
+Ministro de Defensa
+
+FLOR AIDEÉ PABLO MEDINA
+Ministra de Educación
+
+JUAN CARLOS LIU YONSEN
+Ministro de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+MARÍA ELIZABETH HINOSTROZA PEREYRA
+Ministra de Salud
+
+EDMER TRUJILLO MORI
+Ministro de Transportes y Comunicaciones
+
+RODOLFO YAñEZ WENDORFF Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DONDE SE PRORROGA EL ESTADO DE EMERGENCIA POR
+
+DESASTRE ANTE LA OCURRENCIA DE MOVIMIENTO SÍSMICO
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+LORETO
+
+REQUENA 1 REQUENA
+
+UCAYALI 2 PAMPA HERMOSA
+
+LORETO 3 NAUTA
+
+CAJAMARCA CAJABAMBA 4 CAJABAMBA
+SAN MARTÍN
+SAN MARTÍN
+
+5 SAUCE
+LA BANDA DE
+SHILCAYO
+
+7 SHAPAJA
+
+8 CHAZUTA
+LAMAS
+
+9 BARRANQUITA
+
+10 CAYNARACHI
+
+11 PINTO RECODO
+BELLAVISTA
+
+12 BELLAVISTA
+
+13 SAN PABLO
+
+03 DEPARTAMENTOS 07 PROVINCIAS 13 DISTRITOS
