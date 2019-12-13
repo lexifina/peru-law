@@ -1,0 +1,67 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los once días del mes de diciembre del año dos mil diecinueve.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+VICENTE ANTONIO ZEBALLOS SALINAS
+Presidente del Consejo de Ministros
+
+JORGE LUIS MONTENEGRO CHAVESTA
+Ministro de Agricultura y Riego
+
+WALTER MARTOS RUIZ
+Ministro de Defensa
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+MARÍA ELIZABETH HINOSTROZA PEREYRA
+Ministra de Salud
+
+EDMER TRUJILLO MORI
+Ministro de Transportes y Comunicaciones
+
+RODOLFO YAÑEZ WENDORFF
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA POR PELIGRO
+
+INMINENTE ANTE EL PERIODO DE LLUVIAS 2019-2020
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+
+LIMA LIMA
+
+1 CARABAYLLO
+
+2 COMAS
+
+3 LOS OLIVOS
+
+4 PUENTE PIEDRA
+
+5 SAN MARTÍN DE PORRES
+
+6 ATE
+
+7 CHACLACAYO
+
+8 EL AGUSTINO
+
+9 LIMA
+
+10 LURIGANCHO
+
+11 RÍMAC
+
+12 SAN JUAN DE LURIGANCHO
+
+13 CIENEGUILLA
+
+14 LURÍN
+
+15 PACHACAMAC
+
+TOTAL 01 PROVINCIA 15 DISTRITOS
