@@ -1,0 +1,7 @@
+# Artículo 23 c
+
+.- Tarifas de los servicios de telecomunicaciones prestados a través de las redes 23-C.1 El contrato de la Red Dorsal Nacional de Fibra Óptica puede contemplar criterios tarifarios específicos aplicables al servicio portador que se brinda a través de la red. Para la definición de los criterios tarifarios se consideran las condiciones del mercado.
+
+23-C.2 La tarifa de los servicios públicos de telecomunicaciones prestados, a través de las redes regionales y/o redes de acceso, se sujeta al marco normativo y regulatorio establecido por el OSIPTEL, para dicho efecto, el organismo regulador considera las condiciones del mercado. Las tarifas por servicios prestados a entidades de la administración pública a que se refieren los numerales 1 al 7 del artículo I de la Ley N° 27444, así como a las universidades públicas e institutos de investigación que forman parte de la RNIE, en el marco de lo señalado en el artículo 43 del presente reglamento, se sujetan al régimen tarifario regulado y, aquellas aplicables a servicios prestados a otro tipo de usuarios/as se sujetan al régimen supervisado, salvo que por las condiciones de mercado, el OSIPTEL determine lo contrario.
+
+23-C.3 El OSIPTEL puede optar por diferentes criterios tarifarios para la Red Dorsal Nacional de Fibra Óptica, las redes regionales y redes de acceso, entre los cuales, de manera enunciativa, se puede considerar a la flexibilidad tarifaria, a través de descuentos por volumen, tiempo de contratación del servicio, entre otros.
