@@ -1,0 +1,86 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 002-2020-MTC EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, la Constitución Política del Perú tiene como fin principal la dignidad de la persona, enfocando su desarrollo normativo en ella, y se condice con el modelo de Economía Social de Mercado adoptado, contemplando disposiciones destinadas a garantizar el libre mercado orientado a asegurar el desarrollo de las personas bajo condiciones de igualdad. Para ello resulta necesaria la intervención del Estado, el que está obligado a encauzar su accionar a la atención de las necesidades de la población, para su desenvolvimiento en igualdad de oportunidades dentro de la sociedad;
+
+Que, en la Sentencia del Pleno Jurisdiccional emitida en el Expediente N° 0048-2004-PI/TC, el Tribunal Constitucional ha manifestado que el término “social” tiene tres dimensiones, una de ellas es atribuirlo como cláusula que permite optimizar al máximo el principio de solidaridad, para corregir fallas del mercado, lo que conllevaría a un conjunto de mecanismos que permitan al Estado cumplir con las políticas sociales que procuren el bienestar de la población;
+
+Que, si bien la economía social de mercado está orientada a que los actores del mercado se desenvuelvan libremente, garantizándoles una serie de derechos, el Estado no puede renunciar a su condición de garante del interés general, para lo cual la Constitución Política del Perú legitima su participación en el mercado de distintas maneras, a través de la regulación, impuestos, protección, incentivos, subsidios, entre otros;
+
+Que, según los Principios Generales del Régimen Económico de nuestra Constitución Política, el Estado participa en la economía social de mercado respetando la libre iniciativa privada, promoviendo y velando por la libre competencia, actuando en sectores prioritarios para el desarrollo del país, entre los que se encuentran la prestación de servicios públicos, la provisión de infraestructura, así como mediante la realización de actividad empresarial de manera subsidiaria;
+
+Que, en ese sentido, el mercado debe desarrollarse de manera vinculada al cumplimiento de objetivos sociales que busquen el desarrollo y bienestar de las personas; no obstante, existen sectores o zonas que no resultan atractivas para los inversionistas privados, toda vez que no cuentan con condiciones que garanticen el retorno de sus inversiones y, aun cuando se produjese dicha participación, el acceso a los bienes o servicios no sería efectivo por la población, debido a los altos precios que éstos implicarían;
+
+Que, el sector privado participa en la prestación de servicios públicos y la provisión de infraestructura; sin embargo, ante la ausencia de la actuación de este actor, es imperiosa la intervención del Estado, la cual no puede ser entendida como una facultad, sino como un deber que le permita atender las necesidades de las personas, principalmente de aquellas que presentan desigualdades y, que requieren –entre otros– de esos servicios para su desarrollo integral;
+
+Que, el Tribunal Constitucional señala que en la prestación de los servicios públicos, que es una actividad de titularidad del Estado, la faceta social del Estado se sustenta en la estrecha vinculación que existen entre necesidades básicas, derechos sociales fundamentales y el principio de dignidad; por lo que dicha actividad estatal está dirigida a satisfacer necesidades básicas de la población, mediante su prestación generalizada, tanto cuando el Estado lo realiza de manera directa como cuando autoriza la prestación al sector privado;
+
+Que, sobre la base de lo expuesto y ante la necesidad de lograr la conectividad de Banda Ancha en todo el territorio nacional, en el año 2012, se emitió la Ley N° 29904, Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica (en adelante, Ley de Promoción de la Banda Ancha), que tiene por objeto impulsar el desarrollo, utilización y masificación de la Banda Ancha en todo el país, tanto en la oferta como en la demanda por este servicio, promoviendo el despliegue de infraestructura, servicios, contenidos, aplicaciones y habilidades digitales como medio que favorece y facilita la inclusión social, el desarrollo socioeconómico, la competitividad, la seguridad del país y la transformación organizacional hacia una sociedad de la información y el conocimiento;
+
+Que, la Banda Ancha que utiliza como medio de transporte la fibra óptica es la conectividad de transmisión de datos, principalmente a Internet, en forma permanente y de alta velocidad, que permite a los/las usuarios/as la obtención y emisión interactiva de información multimedia, así como el acceso y utilización de diversos servicios y aplicaciones de voz, datos y contenidos audiovisuales;
+
+Que, a fin de hacer posible la conectividad de Banda Ancha y su masificación en todo el territorio nacional en condiciones de competencia, el literal i) del artículo 3 de la Ley de Promoción de la Banda Ancha, declara de necesidad pública e interés nacional a la construcción de una Red Dorsal Nacional de Fibra Óptica (RDNFO) que integre a todas las capitales de las provincias del país y el despliegue de redes de alta capacidad que integren a todos los distritos; asimismo, el numeral 7.4 del artículo
+
+7 de la citada Ley, faculta al Fondo de Inversión en Telecomunicaciones–FITEL (hoy Programa Nacional de Telecomunicaciones–Pronatel) a elaborar y financiar proyectos para el despliegue de redes de alta capacidad que integren y brinden conectividad de banda ancha a nivel distrital;
+
+Que, los objetivos principales del Régimen de Banda Ancha son el desarrollo, utilización y masificación de la Banda Ancha en todo el territorio nacional, que permita sobre todo la conectividad a Internet en zonas rurales y lugares de preferente interés social, siendo necesario para ello –basados en lo dispuesto por el artículo 58 de la Constitución Política del Perú– que el Estado adoptase las acciones destinadas a la provisión de infraestructura y servicios públicos en esas áreas. Esto contribuiría al cierre de la brecha digital y al desarrollo de habilidades digitales en la población beneficiada, con el consecuente impacto positivo en los ámbitos económico (crecimiento económico y empleo) y social (mejoras en la prestación de servicios de educación, salud y participación de la población);
+
+Que, en dicho marco, el Reglamento de la Ley de Promoción de la Banda Ancha, aprobado por Decreto Supremo N° 014-2013-MTC, (en adelante, Reglamento de la Ley de Promoción de la Banda Ancha) define en su artículo 3 a las redes regionales como las redes de transporte de alta capacidad a que se refiere el numeral
+
+7.4 del artículo 7 de la Ley de Promoción de la Banda Ancha, e indica que esas redes forman parte integrante de la RDNFO. A partir de ello, las redes regionales están sujetas a las condiciones que definen la Ley de Promoción de la Banda Ancha y su Reglamento para la RDNFO, entre ellas, que sean concesionadas a un operador neutro, el que solo puede brindar el servicio portador a otros operadores de telecomunicaciones y no puede tener usuarios/as finales;
+
+Que, la construcción de las redes regionales ha sido adjudicada, a través de 21 proyectos regionales, financiados por el Fondo de Inversión en Telecomunicaciones – FITEL y ahora administrados por el Pronatel, bajo un esquema que involucra la construcción de las redes regionales y la implementación y operación de las redes de acceso; en todos los proyectos adjudicados, las redes regionales construidas serán entregadas al Estado y no serán operadas por los adjudicatarios de los proyectos, sino deberán ser concesionadas a un operador neutro seleccionado luego del proceso de promoción privada correspondiente;
+
+Que, en comparación con el escenario existente en los años 2012 y 2013, en los que se emitieron la Ley de Promoción de la Banda Ancha y su Reglamento, el mercado de telecomunicaciones ha presentado cambios tanto en lo referido al despliegue de infraestructura como a la oferta de servicios; asimismo, aún se mantiene el rezago de los servicios de Internet sobre todo en zonas que son poco atractivas para el inversionista privado;
+
+el esquema de operación de la única red de transporte de titularidad del Estado (RDNFO) en funcionamiento presenta deficiencias que podrían verse replicadas en las redes regionales; dichas redes cuentan con infraestructura y una alta capacidad técnica que requieren ser aprovechadas, más aun teniendo en consideración la inversión realizada y comprometida en los 21 proyectos regionales y la necesidad de prestación de servicios de Banda Ancha a nivel nacional;
+
+Que, en efecto, el desarrollo de los servicios de Internet a nivel nacional presenta atrasos, tal es así que al 2018, existían 8 conexiones de Internet fijo por cada
+
+100 habitantes y 76 conexiones de internet móvil por cada
+
+100 personas; sin embargo, ese rezago es aún mayor al realizar un análisis por regiones, al existir menos de dos conexiones al servicio de Internet fijo por cada 100 habitantes en algunas regiones; a ello se suman las bajas velocidades de las conexiones que se ofrecen y la existencia de entidades públicas que no cuentan con acceso a ese servicio;
+
+Que, la RDNFO se enfrenta a competencia efectiva de redes privadas en ciertas zonas y con un marco tarifario rígido que no le permite ofrecer servicios en las condiciones que exige el mercado actual; además, esta red tiene alto porcentaje de capacidad sin utilizar, lo cual no es eficiente pese al cofinanciamiento que recibe por parte del Estado. De este modo, cualquier modificación en el contrato de concesión como resultado de un cambio normativo, debe provenir de un acuerdo entre partes (concedente y concesionario), en aras de la seguridad contractual y la seguridad jurídica, presupuestos básicos contenidos en el Régimen Económico de la Constitución Política del Perú;
+
+Que, los proyectos regionales fueron diseñados para permitir que 1530 capitales distritales de 21 regiones del país estén conectadas, lo que a su vez implica aproximadamente 12 000 instituciones públicas conectadas a Internet y 3.9 millones de habitantes beneficiados, a lo que se suma la posibilidad de despliegue de herramientas y aplicaciones tecnológicas, como programas en telesalud, teleducación, entre otros;
+
+por lo que resulta imprescindible asegurar la operación de las redes regionales a las que se conectan las redes de acceso y evitar que las deficiencias que presenta la operación de la RDNFO se repliquen en dichas redes.
+
+De lo contrario, se pondría en riesgo la conectividad de la población y, consecuentemente que no se vea favorecida de los beneficios económicos y sociales que implica la adopción de la Banda Ancha;
+
+Que, en atención a los cambios del mercado, la problemática descrita y la necesidad de lograr el objetivo fijado por la Ley de Promoción de la Banda Ancha, que es el desarrollo y masificación de la Banda Ancha a nivel nacional, es indispensable que el Estado –en su calidad de garante del interés general– adopte acciones para atender las necesidades de conectividad de Banda Ancha de la población, como un medio que favorece y facilita su inclusión social, así como su desarrollo socioeconómico;
+
+Que, el MTC considera necesaria la modificación del Reglamento de la Ley de Promoción de la Banda Ancha, a fin de procurar un mayor dinamismo en el aprovechamiento de la RDNFO y promover la inversión privada para adjudicar la operación de las redes de transporte regional. Al producirse la prestación de esos servicios de Banda Ancha, así como el aprovechamiento de la infraestructura financiada por el Estado –bajo su rol subsidiario– se estaría efectivizando la realización de los derechos fundamentales de la población beneficiaria, al servirse un interés general y contribuir a que tengan una calidad de vida más digna;
+
+Que, en ese sentido, con este Decreto Supremo se modifican las disposiciones del Reglamento de la Ley de Promoción de la Banda Ancha relacionadas a la RDNFO, precisando aspectos sobre la interconexión con los
+
+enlaces internacionales y los servicios que se pueden brindar mediante esa red, a fin de aprovechar de mejor manera sus capacidades y contribuir a la prestación de más y mejores servicios en favor de la población, a través de operadores de telecomunicaciones que estén interesados en la contratación de los servicios portadores que ofrece la referida red;
+
+Que, con el fin de dinamizar el acceso de la población a servicios de Banda Ancha, es primordial establecer que las denominadas “redes regionales” no forman parte de la RDNFO, lo que conlleva a la adecuación del Reglamento de la Ley de Promoción de la Banda Ancha, en lo referido a la titularidad de las redes, la forma de promoción de la inversión privada de las mismas y las condiciones para su operación. A partir de ello, se determina que las “redes regionales” podrán ser operadas por cualquier concesionario de servicios públicos de telecomunicaciones, incluso podría ser el operador que maneja la red de acceso correspondiente a dicha región, el cual estará habilitado a proveer otros servicios públicos de telecomunicaciones, además del servicio portador;
+
+todo ello como producto del proceso de promoción y concurso que se realice para dichos efectos, en un marco de libre competencia e igualdad de acceso;
+
+Que, en ese sentido, se incorpora un capítulo referido a las redes regionales y redes de acceso para establecer disposiciones que aseguren y faciliten la adjudicación de la construcción, operación, mantenimiento y/o explotación de las redes regionales y redes de acceso, entre las cuales se precisan condiciones específicas que deberán ser consideradas dentro de los futuros proyectos de inversión de las redes regionales y redes de acceso;
+
+Que, además, se incorpora un capítulo referido al régimen tarifario aplicable a los servicios prestados a través de la RDNFO, las redes regionales y las redes de acceso, correspondiendo que en el primer caso los criterios tarifarios sean definidos en el contrato de concesión y, para las redes regionales y redes de acceso que el OSIPTEL determine las tarifas respectivas;
+
+siendo necesario en ambas situaciones considerar las condiciones del mercado, así como los criterios que se detallan en este Decreto Supremo, los que buscan velar por la competencia. Además, se establece que el cofinanciamiento otorgado por el Estado podría no ser aplicable en zonas en las que hay competencia, para cuyo efecto, OSIPTEL deberá establecer la existencia de competencia, para lo cual se definen determinadas condiciones;
+
+Que, adicionalmente, sobre la base de las condiciones del mercado que podrían presentar la RDNFO, las redes regionales y las redes de acceso y con el propósito de velar por la competencia en el mercado, el Decreto Supremo establece que el OSIPTEL podrá determinar los mecanismos regulatorios necesarios que contravengan conductas anticompetitivas, como es el caso de la contabilidad separada, la separación estructural efectiva y la determinación de proveedores importantes;
+
+Que, asimismo, es necesario definir claramente la facultad que tiene el MTC para formular y financiar proyectos destinados a la conectividad de Banda Ancha distintos a las redes regionales, ello siempre bajo el rol subsidiario que le corresponde al Estado, siendo aplicable a estos proyectos las condiciones favorables para el desarrollo y despliegue de infraestructura previstas en la Ley de Promoción de la Banda Ancha y su Reglamento, precisando adicionalmente que dichas condiciones serán aplicables a las redes regionales;
+
+Que, los contratos suscritos correspondientes a la RDNFO, las redes regionales y/o redes de acceso vigentes a la fecha, requerirán, en lo que corresponda, de la suscripción de una o varias adendas que modifiquen los términos contractuales, previo acuerdo de las partes del contrato y la culminación del proceso de modificación contractual respectivo. En cualquier supuesto, se mantendrán incólumes las obligaciones referidas a la Red Nacional del Estado–REDNACE, a la conectividad con la capacidad suficiente para atender los requerimientos de banda ancha de las entidades estatales y todas las demás obligaciones establecidas por la Ley de Promoción de la Banda Ancha;
+
+Que, en virtud de lo expuesto, es necesario modificar el Reglamento de la Ley de Promoción de la Banda Ancha, de manera tal que permita aprovechar eficientemente la capacidad de las redes regionales, lograr la masificación de la Banda Ancha, contar con una mejor y mayor oferta de servicios en favor de la población y minimizar los subsidios que realiza el Estado para el financiamiento de la operación de dichas redes, todo lo cual tiene como propósito primordial mejorar las condiciones de vida de la población;
+
+De conformidad con lo establecido en el inciso 8) del artículo 118 de la Constitución Política del Perú; el Decreto Supremo N° 013-93-TCC, que aprueba el Texto Único Ordenado de la Ley de Telecomunicaciones;
+
+el Decreto Supremo N° 020-2007-MTC, que aprueba Texto Único Ordenado del Reglamento General de la Ley de Telecomunicaciones; y, la Ley N° 29904, Ley de Promoción de la Banda Ancha y Construcción de la Red Dorsal Nacional de Fibra Óptica;
+
+SE DECRETA:
