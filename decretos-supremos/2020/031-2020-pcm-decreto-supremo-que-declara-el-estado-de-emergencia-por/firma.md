@@ -1,0 +1,70 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiséis días del mes de febrero del año dos mil veinte.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+VICENTE ANTONIO ZEBALLOS SALINAS
+Presidente del Consejo de Ministros
+
+JORGE LUIS MONTENEGRO CHAVESTA
+Ministro de Agricultura y Riego
+
+WALTER MARTOS RUIZ
+Ministro de Defensa
+
+CARLOS MARTÍN BENAVIDES ABANTO
+Ministro de Educación
+
+SUSANA VILCA ACHATA
+Ministra de Energía y Minas
+
+CARLOS MORÁN SOTO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+MARIA ELIZABETH HINOSTROZA PEREYRA
+Ministra de Salud
+
+SYLVIA E. CÁCERES PIZARRO
+Ministra de Trabajo y Promoción del Empleo
+
+CARLOS LOZADA CONTRERAS
+Ministro de Transportes y Comunicaciones
+
+RODOLFO YAÑEZ WENDORFF
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS EN LOS QUE SE DECLARA EL ESTADO DE
+
+EMERGENCIA POR DESASTRE DEBIDO A INTENSAS
+
+PRECIPITACIONES PLUVIALES
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+
+AYACUCHO PAUCAR DEL SARA
+SARA
+
+1 COLTA
+
+2 PAUSA
+CUSCO
+
+CALCA 3 PISAC
+LA CONVENCIÓN 4 SANTA TERESA
+PUNO
+
+AZÁNGARO 5 ASILLO
+MELGAR
+
+6 MACARI
+
+7 NUÑOA
+
+CHUCUITO 8 HUACULLANI
+
+03 DEPARTAMENTOS 06 PROVINCIAS 08 DISTRITOS
