@@ -1,0 +1,39 @@
+# Preámbulo
+
+DECRETO supREmO Nº 038-2020-pCm EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, mediante el Decreto Supremo Nº 003-2020-PCM, publicado en el Diario Oficial El Peruano, el 11 de enero de 2020, se declaró el Estado de Emergencia por desastre ante inundaciones debido a intensas precipitaciones pluviales en el distrito de Palcazu, provincia de Oxapampa, del departamento de Pasco y en el distrito de San Gabán, provincia de Carabaya, del departamento de Puno, por el plazo de sesenta (60) días calendario, para la ejecución de medidas y acciones de excepción, inmediatas y necesarias, de respuesta y rehabilitación que correspondan;
+
+Que, conforme a lo establecido en el artículo
+
+69 del Reglamento de la Ley Nº 29664 que crea el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD), aprobado por el Decreto Supremo Nº 0482011-PCM, y en el artículo 6 de la “Norma Complementaria sobre la Declaratoria de Estado de Emergencia por Desastre o Peligro Inminente, en el marco de la Ley Nº 29664, del Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD)”, aprobada por el Decreto Supremo Nº 074-2014-PCM; el Gobierno Regional presenta al Instituto Nacional de Defensa Civil (INDECI), la solicitud de prórroga del Estado de Emergencia adjuntando los informes técnicos que fundamenten su solicitud, así como las medidas de carácter presupuestal necesarias, para la emisión de una opinión respecto de su procedencia o improcedencia. En caso de procedencia, el citado Reglamento dispone que el Estado de Emergencia no debe exceder de sesenta (60) días calendario;
+
+Que, mediante el Oficio N° 0167-2020-G.RP/GOB.
+
+PASCO de fecha 21 de febrero de 2020, el Gobernador Regional del Gobierno Regional de Pasco, solicita al Instituto Nacional de Defensa Civil (INDECI), la prórroga del Estado de Emergencia por desastre ante inundaciones debido a intensas precipitaciones pluviales, en el distrito de Palcazu, provincia de Oxapampa, del departamento de Pasco;
+
+Que, asimismo, mediante el Oficio N° 099-2020GR.PUNO/GR, de fecha 26 de febrero de 2020, el Gobernador Regional (e) del Gobierno Regional de Puno, solicita al Instituto Nacional de Defensa Civil (INDECI), la prórroga del Estado de Emergencia por desastre ante inundaciones debido a intensas precipitaciones pluviales, en el distrito de San Gabán, provincia de Carabaya, del departamento de Puno;
+
+Que, de acuerdo a lo establecido en los artículos 8 y
+
+17 de la “Norma Complementaria sobre la Declaratoria de Estado de Emergencia por Desastre o Peligro Inminente, en el marco de la Ley Nº 29664, del Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD)”; el Instituto Nacional de Defensa Civil (INDECI), emite la opinión técnica respecto a la procedencia de la solicitud de prórroga del Estado de Emergencia y remite el expediente a la Presidencia del Consejo de Ministros;
+
+Que, mediante el Oficio Nº 986-2020-INDECI/5.0, de fecha 02 de marzo de 2020, el Jefe del Instituto Nacional de Defensa Civil (INDECI), remite y hace suyo el Informe Técnico N° 00028-2020-INDECI/11.0 de fecha 29 de febrero de 2020, emitido por el Director de Respuesta de la indicada entidad, quien opina por la procedencia de las solicitudes de prórroga del Estado de Emergencia, teniendo en consideración el sustento contenido en: (i) el Oficio N° 0167-2020-G.RP/GOB.PASCO de fecha 21 de febrero de
+
+2020 con el Informe Técnico Nº 003-2020-G.R.P/GOB-ORGRDSC; (ii) el Informe Técnico N° 003-2020-GR.PUNO/ GR/ORGRDyS, de fecha 25 de febrero de 2020; (iii) el Informe Técnico N° 00192-2020-INDECI/14.0/LMCC de fecha 28 de febrero de 2020; (iv) el Informe de Emergencia N° 033-16/1/2020/COEN-INDECI/01:35 Horas (Informe N° 5); y (v) el Informe de Emergencia N° 083-7/02/2020/COEN-INDECI/15:25 Horas (Informe N° 8), ambos emitidos por el Centro de Operaciones de Emergencia Nacional (COEN) administrado por el Instituto Nacional de Defensa Civil (INDECI);
+
+Que, asimismo, en el Informe Técnico N° 00028-2020-INDECI/11.0 la Dirección de Respuesta del Instituto Nacional de Defensa Civil (INDECI), señala que en base a la situación crítica que se presenta y al registro de daños causados, a consecuencia de inundaciones debido a las intensas precipitaciones pluviales en el distrito de Palcazu, provincia de Oxapampa, del departamento de Pasco y en el distrito de San Gabán, provincia de Carabaya, del departamento de Puno, se han identificado acciones de rehabilitación pendientes de culminar, principalmente en lo que corresponde a trabajos de limpieza de cauce, y protección de quebradas, entre otros;
+
+Que, adicionalmente, el citado Informe Técnico señala que la capacidad técnica, operativa y financiera de los Gobiernos Regionales de Pasco y Puno, continúa sobrepasada, en lo que corresponde a las acciones pendientes de ejecutar; por lo que, se hace necesario continuar con la intervención técnica y operativa del Gobierno Nacional por parte de las entidades involucradas respecto de las acciones pendientes de ejecutar. Por dicha razón, la Dirección de Respuesta del Instituto Nacional de Defensa Civil (INDECI) opina por la procedencia de las solicitudes de prórroga del Estado de Emergencia declarado mediante el Decreto Supremo N° 003-2020PCM, en el distrito de Palcazu, provincia de Oxapampa, del departamento de Pasco y en el distrito de San Gabán, provincia de Carabaya, departamento de Puno, teniendo en consideración la naturaleza de las acciones pendientes de ejecutar, lo que permitirá continuar con la ejecución de medidas y acciones de excepción, inmediatas y necesarias, de rehabilitación que correspondan;
+
+Que, asimismo, el citado Informe Técnico indica que para las acciones a desarrollarse durante la prórroga del Estado de Emergencia solicitada, los Gobiernos Regionales de Pasco y Puno, y los Gobiernos Locales involucrados, con la coordinación técnica y seguimiento del Instituto Nacional de Defensa Civil (INDECI) y la participación del Ministerio de Salud, del Ministerio de Vivienda, Construcción y Saneamiento, del Ministerio del Interior y del Ministerio de Defensa, y demás instituciones públicas y privadas involucradas en cuanto les corresponda, continuarán con la ejecución de acciones necesarias destinadas a la rehabilitación de las zonas afectadas. Dichas acciones deberán tener nexo directo de causalidad entre las intervenciones y el evento, y podrán ser modificadas de acuerdo a las necesidades y elementos de seguridad que se vayan presentando durante su ejecución, sustentados en los estudios técnicos de las entidades competentes. Para dicho efecto, se cuenta con la opinión favorable del Viceministerio de Gobernanza Territorial de la Presidencia del Consejo de Ministros;
+
+Que, en consecuencia, encontrándose por vencer el plazo de vigencia del Estado de Emergencia declarado mediante el Decreto Supremo Nº 003-2020-PCM, y subsistiendo la necesidad de continuar con la ejecución de acciones, inmediatas y necesarias, destinadas a la rehabilitación de las zonas afectadas, resulta necesario prorrogar el Estado de Emergencia declarado, por desastre a consecuencia de inundaciones debido a intensas precipitaciones pluviales, por el plazo de sesenta (60) días calendario;
+
+De conformidad con el numeral 1 del artículo 137 de la Constitución Política del Perú; la Ley N° 29158 - Ley Orgánica del Poder Ejecutivo; la Ley N° 29664 - Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD); el Reglamento de la Ley N° 29664 que crea el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD), aprobado mediante el Decreto Supremo N° 048-2011-PCM; y, la “Norma Complementaria sobre la Declaratoria de Estado de Emergencia por Desastre o Peligro Inminente, en el marco de la Ley N° 29664, del Sistema Nacional de Gestión de Riesgo de Desastres (SINAGERD)”, aprobada mediante el Decreto Supremo N° 074-2014-PCM;
+
+Con el voto aprobatorio del Consejo de Ministros, y con cargo a dar cuenta al nuevo Congreso;
+
+DECRETA:
