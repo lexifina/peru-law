@@ -1,0 +1,45 @@
+# Preámbulo
+
+DECRETO SUPREMO
+N° 010-2020-MTC
+EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, a través del Decreto Supremo N° 044-2020-PCM publicado el 15 de marzo de 2020, que declara el Estado de Emergencia Nacional por las graves circunstancias que afectan la vida de la Nación a consecuencia del brote del COVID-19, se dispuso el Estado de Emergencia Nacional por el plazo de quince (15) días calendario y el aislamiento social obligatorio (cuarentena); plazo prorrogado mediante el Decreto Supremo N° 051-2020PCM y el Decreto Supremo N° 064-2020-PCM, hasta el
+
+26 de abril de 2020;
+
+Que, con relación a los servicios de radiodifusión, el artículo 63 de la Ley N° 28278, Ley de Radio y Televisión, establece que los titulares de la autorización están obligados al pago de un derecho de autorización o renovación, una tasa por explotación de servicio y el canon por la utilización del espectro radioeléctrico;
+
+Que, al respecto, el artículo 38 y el numeral 5 del artículo 71 del Reglamento de la Ley de Radio y Televisión, aprobado mediante Decreto Supremo N° 005-2005-MTC, disponen el plazo de sesenta (60) días desde la notificación de la resolución autoritativa, para que el titular de la autorización efectúe el pago del derecho de autorización o renovación, respectivamente, y el canon anual, señalando además que en caso de incumplimiento el órgano competente notifica al administrado por única vez un requerimiento de pago otorgándole un plazo, ante cuyo vencimiento se expedirá la resolución que deje sin efecto la respectiva autorización;
+
+Que, asimismo, de acuerdo al artículo 124 del citado Reglamento, a efectos de determinar y pagar la tasa, los titulares de autorizaciones tienen la obligación de presentar la declaración anual de sus ingresos, para que se efectúe la liquidación final en el mes de abril de cada año; también deberán abonar cuotas mensuales con carácter de pago a cuenta de la tasa que en definitiva les corresponda abonar, y en caso de incumplimiento de dichos pagos a cuenta en los plazos establecidos, se dará lugar a la aplicación por cada mes de retraso y de manera acumulativa, de la tasa de interés moratorio (TIM);
+
+Que, además, el artículo 5 del Decreto Supremo N° 016-2010-MTC, Decreto Supremo que aprueba el Régimen de Canon por el uso del espectro radioeléctrico para los servicios de radiodifusión, establece que en el mes de febrero de cada año se efectúa por adelantado el pago del canon anual, vencido dicho plazo, se aplica por cada mes de retraso y de manera acumulativa, la tasa de interés moratorio (TIM); asimismo, el artículo 6 de la referida norma dispone que cuando la autorización del servicio de radiodifusión se otorga durante el transcurso del año, el canon anual será pagado proporcionalmente a tantos dozavos como meses faltaran para la terminación del año, computados a partir de la fecha de expedición de la autorización;
+
+Que, respecto a la solicitud de renovación de la autorización, conforme al artículo 68 del Reglamento de la Ley de Radio y Televisión, esta puede presentarse desde los seis (6) meses previos a la fecha de vencimiento del plazo de vigencia de la respectiva autorización hasta el mismo día de su vencimiento; en caso este sea inhábil, la solicitud puede presentarse el primer día hábil siguiente;
+
+Que, con relación a los servicios privados de telecomunicaciones, el artículo 171 del Texto Único Ordenado del Reglamento General de la Ley de Telecomunicaciones, aprobado mediante Decreto Supremo N° 020-2007-MTC, establece que el titular de la autorización debe cumplir con el pago por derecho de autorización y del canon anual dentro de los sesenta (60) días hábiles siguientes a la fecha de su notificación; en caso de incumplimiento, la resolución de otorgamiento de autorización quedará sin efecto de pleno derecho, sin perjuicio de que el Ministerio de Transportes y Comunicaciones emita el acto administrativo correspondiente;
+
+Que, el artículo 235 del citado Reglamento, dispone que el pago del canon anual se efectuará por adelantado en el mes de febrero de cada año, ante cuyo vencimiento se aplicará por cada mes de retraso y de manera acumulativa, la tasa de interés moratorio (TIM) establecido en el artículo 230; asimismo, el primer párrafo del artículo 236 del mismo cuerpo normativo establece que en los casos de autorizaciones para prestar servicios de telecomunicaciones otorgadas durante el transcurso del año, el canon anual será pagado proporcionalmente a tantos dozavos como meses faltaran para la terminación del año, computados a partir de la fecha de expedición de la autorización, para lo cual se computará como período mensual cualquier número de días comprendidos dentro del mes calendario;
+
+Que, además, el numeral 1) del artículo 178 del Texto Único Ordenado del Reglamento General de la Ley de Telecomunicaciones, establece como causal de extinción de pleno derecho de la autorización del servicio privado de telecomunicaciones, el incumplimiento de pago del canon anual por dos (2) años consecutivos;
+
+Que, según lo dispuesto en el artículo 194 del referido Reglamento, aquellos titulares que desean continuar prestando el servicio privado de telecomunicaciones, pueden presentar la correspondiente solicitud de renovación de la autorización hasta el último día de vencimiento del plazo de la autorización otorgada;
+
+Que, de acuerdo al artículo 14 de la Constitución Política del Perú, los medios de comunicación social deben colaborar con el Estado en la educación y en la formación moral y cultural; asimismo, de acuerdo al artículo 4 de la Ley de Radio y Televisión, los servicios de radiodifusión tienen por finalidad satisfacer las necesidades de las personas en el campo de la información, el conocimiento, la cultura, la educación y el entretenimiento, en un marco de respeto de los deberes y derechos fundamentales, así como de promoción de los valores humanos y de la identidad nacional;
+
+en esa línea, la quinta Disposición Complementaria y Final de la referida ley establece que los medios de radiodifusión destinan un porcentaje mínimo dentro de su programación a los contenidos educativos, el que es establecido por los propios radiodifusores;
+
+Que, en esa medida, los servicios de radiodifusión por señal abierta cumplen una función social primordial en estados de emergencia, pues constituyen canales para garantizar el ejercicio efectivo del derecho de la ciudadanía a mantenerse informada, así como pueden contribuir en la difusión de contenidos educativos en beneficio de la población; sin embargo, dichas actividades se están viendo afectadas por la disminución de publicidad comercial, debido a la postergación de diversos eventos deportivos, cinematográficos, entre otros, y por la suspensión temporal de actividades de diversos anunciantes a causa de las medias de distanciamiento social, en el marco del estado de emergencia dispuesto en todo el país por el gobierno nacional;
+
+Que, a fin de contrarrestar los efectos ocasionados por el brote del Coronavirus (COVID – 19) y su impacto económico negativo en los titulares de autorizaciones para prestar servicios de radiodifusión y servicios privados de telecomunicaciones, resulta necesario adoptar medidas con carácter excepcional y temporal que promuevan el cumplimiento de obligaciones económicas generadas por la prestación de dichos servicios y otorgar facilidades para la continuidad de la vigencia de las autorizaciones;
+
+Que, en consecuencia, corresponde al Ministerio de Transportes y Comunicaciones prorrogar el plazo para pagar el derecho y canon derivados del otorgamiento y renovación de la autorización, así como el plazo para presentar la declaración jurada mensual y realizar el pago a cuenta de la tasa por explotación comercial del servicio de radiodifusión; prorrogar el plazo para presentar declaración jurada anual y realizar la liquidación final de la tasa por concepto de explotación comercial del servicio de radiodifusión; prorrogar el plazo para presentar la solicitud de renovación de autorizaciones para prestar los servicios de radiodifusión y servicios privados de telecomunicaciones, sin afectar la vigencia del título habilitante; asimismo, disponer la suspensión del cobro de intereses por omisión de declaración y pago de la tasa por explotación comercial de servicios de radiodifusión y del canon por uso del espectro radioeléctrico; y además, suspender las causales para dejar sin efecto o extinguir autorizaciones por adeudar obligaciones económicas, según corresponda;
+
+De conformidad con lo dispuesto en el numeral 8) del artículo 118 de la Constitución Política del Perú; la Ley Nº 29370, Ley de Organización y Funciones del Ministerio de Transportes y Comunicaciones; la Ley Nº 28278, Ley de Radio y Televisión; y su Reglamento, aprobado por Decreto Supremo Nº 005-2005-MTC; el Texto Único Ordenado de la Ley de Telecomunicaciones, aprobado por el Decreto Supremo Nº 013-93-TCC; y el Texto
+
+Único Ordenado del Reglamento General de la Ley de Telecomunicaciones, aprobado por el Decreto Supremo Nº 020-2007-MTC;
+
+SE DECRETA:
