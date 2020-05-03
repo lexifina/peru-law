@@ -1,0 +1,60 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los treinta días del mes de abril del año dos mil veinte.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+VICENTE ANTONIO ZEBALLOS SALINAS
+Presidente del Consejo de Ministros
+
+JORGE LUIS MONTENEGRO CHAVESTA
+Ministro de Agricultura y Riego
+
+WALTER MARTOS RUIZ
+Ministro de Defensa
+
+GASTON CESAR A. RODRIGUEZ LIMO
+Ministro del Interior
+
+GLORIA MONTENEGRO FIGUEROA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+VÍCTOR ZAMORA MESÍA
+Ministro de Salud
+
+SYLVIA E. CÁCERES PIZARRO
+Ministra de Trabajo y Promoción del Empleo
+
+CARLOS LOZADA CONTRERAS
+Ministro de Transportes y Comunicaciones
+
+RODOLFO YAÑEZ WENDORFF
+Ministro de Vivienda, Construcción y Saneamiento
+
+DISTRITOS EN LOS QUE SE DECLARA EL ESTADO DE EMERGENCIA POR
+
+DESASTRE DEBIDO A INTENSAS PRECIPITACIONES PLUVIALES
+
+DEPARTAMENTO N° PROVINCIA N° DISTRITO
+HUÁNUCO
+
+1 HUÁNUCO 1 CHURUBAMBA
+
+2 SAN PABLO DE PILLAO
+
+2 AMBO 3 COLPAS
+
+3 HUMALÍES 4 MONZÓN
+
+4 LEONCIO PRADO
+
+5 DANIEL ALOMIA ROBLES
+
+6 HERMILIO VALDIZÁN
+
+5 PUERTO INCA 7 CODO DEL POZUZO
+
+6 YAROWILCA 8 PAMPAMARCA
+
+01 DEPARTAMENTO 06 PROVINCIAS 08 DISTRITOS
