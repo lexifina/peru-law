@@ -1,0 +1,6 @@
+# Decreto Supremo N° 115-2020-EF, Autorizan Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2020 a favor del Ministerio de Relaciones Exteriores
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDM5VzlXOVc5V0xIVU5ZQllCTEhZQkxIV1ZfX1VOWUJWQlZCVkJYQzlX>
+- Date: 2020-05-22 (día siguiente de su publicación en el diario oficial El Peruano (2020-05-21): Constitución, art. 109 y Ley 29158, art. 11 (la norma reglamentaria rige desde el día siguiente de su publicación))
+- Text layer: born-digital
+- Units: 4
