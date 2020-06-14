@@ -1,0 +1,19 @@
+# Firma
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los once días del mes de junio de dos mil veinte.
+
+MANUEL MERINO DE LAMA
+Presidente del Congreso de la República
+
+LUIS ALBERTO VALDEZ FARÍAS
+Primer Vicepresidente del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA Lima, 12 de junio de 2020.
+
+Cúmplase, regístrese, comuníquese, publíquese y archívese.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+VICENTE ANTONIO ZEBALLOS SALINAS
+Presidente del Consejo de Ministros
