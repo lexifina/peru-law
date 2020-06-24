@@ -1,0 +1,18 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 157 -2020-EF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, de acuerdo al numeral 50.5 del artículo 50 del Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, la Dirección General de Presupuesto Público, sobre la base de las Resoluciones que aprueban la incorporación de mayores ingresos en las Empresas y Organismos Públicos de los Gobiernos Regionales y Gobiernos Locales, propone el proyecto de Decreto Supremo que aprueba las modificaciones al Presupuesto Consolidado de las citadas Empresas y Organismos Públicos;
+
+Que, el artículo 5 del Decreto Supremo Nº 374-2019EF, que aprueba el Presupuesto Consolidado de Ingresos y Egresos para el Año Fiscal 2020 de las Empresas y Organismos Públicos de los Gobiernos Regionales y Gobiernos Locales, establece, entre otros, que las modificaciones a dicho Presupuesto Consolidado, por la mayor captación u obtención de recursos que se perciban durante el período de ejecución presupuestaria del Año Fiscal 2020, se aprueban en períodos trimestrales y mediante Decreto Supremo, de acuerdo con los procedimientos establecidos en la Directiva para la Ejecución Presupuestaria aprobada por la Dirección General de Presupuesto Público;
+
+Que, el artículo 17 de la Directiva N° 010-2019EF/50.01, Directiva para la Aprobación del Presupuesto Institucional de Apertura y la Ejecución Presupuestaria de las Empresas No Financieras y Organismos Públicos de los Gobiernos Regionales y Gobiernos Locales, aprobada mediante Resolución Directoral Nº 034-2019-EF/50.01, dispone en el numeral 17.2 que la Dirección General de Presupuesto Público sobre la base de las Resoluciones o Acuerdos de Directorio que las Empresas y Organismos Públicos emiten para la aprobación de las modificaciones presupuestarias que impliquen créditos suplementarios, propone el proyecto de Decreto Supremo que aprueba las modificaciones al Presupuesto Consolidado de las Empresas y Organismos Públicos de los Gobiernos Regionales y Gobiernos Locales; estableciendo en el numeral 17.3 que el mencionado proyecto de Decreto Supremo recoge las Resoluciones o Acuerdos tomando en cuenta la periodicidad trimestral;
+
+Que, en consecuencia, corresponde aprobar la formalización de los Créditos Suplementarios del Primer Trimestre del Año Fiscal 2020, en el Presupuesto Consolidado de los Organismos Públicos y Empresas de los Gobiernos Regionales y Gobiernos Locales;
+
+De conformidad con el numeral 50.5 del artículo 50 del Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, y el Decreto Supremo Nº 374-2019-EF;
+
+DECRETA:
