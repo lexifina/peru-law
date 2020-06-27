@@ -1,0 +1,48 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veinticinco días del mes de junio del año dos mil veinte.
+
+MARTÍN ALBERTO VIZCARRA CORNEJO
+Presidente de la República
+
+VICENTE ANTONIO ZEBALLOS SALINAS
+Presidente del Consejo de Ministros
+
+JORGE LUIS MONTENEGRO CHAVESTA
+Ministro de Agricultura y Riego
+
+WALTER MARTOS RUIZ
+Ministro de Defensa
+
+CARLOS MARTÍN BENAVIDES ABANTO
+Ministro de Educación
+
+GASTÓN CÉSAR A. RODRÍGUEZ LIMO
+Ministro del Interior
+
+VÍCTOR ZAMORA MESÍA
+Ministro de Salud
+
+CARLOS LOZADA CONTRERAS
+Ministro de Transportes y Comunicaciones
+
+RODOLFO YAÑEZ WENDORFF
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS EN LOS QUE SE PRORROGA EL ESTADO DE EMERGENCIA POR
+
+DESASTRE DEBIDO A INTENSAS PRECIPITACIONES PLUVIALES
+
+DEPARTAMENTO PROVINCIA N° DISTRITO
+
+CUSCO LA CONVENCIÓN 1 SANTA TERESA
+PUNO
+
+AZÁNGARO 2 ASILLO
+MELGAR
+
+3 MACARI
+
+4 NUÑOA
+
+02 DEPARTAMENTOS 03 PROVINCIAS 04 DISTRITOS
