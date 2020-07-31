@@ -1,0 +1,15 @@
+# Preámbulo
+
+decreto supremo n° 020-2020-re EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que la “Enmienda No. Dieciocho al Convenio de Donación entre los Estados Unidos de América y la República del Perú (Convenio de Donación de USAID No.
+
+527-0426)” fue suscrita el 30 de junio de 2020;
+
+Que es conveniente a los intereses del Perú la ratificación del citado instrumento jurídico internacional;
+
+Lo dispuesto en los artículos 57º y 118º inciso 11 de la Constitución Política del Perú, que facultan al Presidente de la República para celebrar tratados o adherir a estos sin el requisito de la aprobación previa del Congreso;
+
+DECRETA:
