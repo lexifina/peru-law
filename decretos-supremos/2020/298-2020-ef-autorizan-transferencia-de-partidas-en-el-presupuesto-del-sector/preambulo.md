@@ -1,0 +1,31 @@
+# Preámbulo
+
+decreto supremo Nº 298-2020-eF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el literal c) del numeral 2.1 del artículo 2 del Decreto de Urgencia N° 053-2020, Decreto de Urgencia que otorga un Bono Extraordinario al personal del Instituto Nacional Penitenciario, del Programa Nacional de Centros Juveniles, al personal del Ministerio de Defensa y al personal del Ministerio del Interior, por cumplir acciones de alto riesgo ante la emergencia producida por el COVID-19, y dicta otras disposiciones, autoriza, de manera excepcional, el otorgamiento de una bonificación extraordinaria mensual, por el periodo de un (01) mes, a favor del personal de la Policía Nacional del Perú del pliego Ministerio del Interior, conforme a las condiciones determinadas en los artículos 6 y 7 del citado Decreto de Urgencia; y, el numeral 2.8 del citado artículo 2, dispone que, excepcionalmente, la bonificación extraordinaria autorizada en el numeral 2.1, puede otorgarse por el periodo adicional de un (01) mes, de ampliarse la Emergencia Sanitaria a nivel nacional declarada mediante Decreto Supremo N° 008-2020-SA;
+
+para lo cual, se autoriza a utilizar el mecanismo señalado en los numerales 2.4, 2.5 y 2.6 del artículo 2 del Decreto de Urgencia N° 053-2020, previo cumplimiento de las condiciones establecidas en dicha norma;
+
+Que, el literal d) del numeral 2.4 del artículo 2 del referido Decreto de Urgencia señala que lo dispuesto en el numeral 2.1 se financia con cargo a los recursos a los que se refiere el artículo 53 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, hasta por la suma de S/ 93 522 960,00 (NOVENTA Y TRES MILLONES QUINIENTOS
+
+VEINTIDÓS MIL NOVECIENTOS SESENTA Y 00/100
+SOLES), a favor del Ministerio del Interior; para lo cual, en el numeral 2.5 del referido artículo, se autoriza al Ministerio de Economía y Finanzas a realizar modificaciones presupuestarias en el nivel institucional a favor del citado pliego, entre otros; las que se aprueban utilizando sólo el mecanismo establecido en el artículo 54 del Decreto Legislativo N° 1440, debiendo contar con el refrendo del Ministro del Interior, a solicitud de este último;
+
+Que, mediante el Oficio N° 462-2020/IN/DM, el Ministerio del Interior solicita una demanda adicional de recursos con cargo a la Reserva de Contingencia del Ministerio de Economía y Finanzas, para financiar el otorgamiento excepcional de la bonificación extraordinaria autorizada en el numeral 2.8 del artículo 2 del Decreto de Urgencia N° 053-2020, a favor del personal de la Policía Nacional del Perú; adjuntando, para dicho efecto, el Informe N° 000382-2020/IN/OGPP/OP de la Oficina de Presupuesto de la Oficina General de Planeamiento y Presupuesto del citado Ministerio, con los respectivos sustentos;
+
+Que, mediante Memorando Nº 10762020-EF/53.04, que adjunta el Informe N° 1026-2020-EF/53.04, la Dirección General de Gestión Fiscal de los Recursos Humanos del Ministerio de Economía y Finanzas, señala el costo para financiar el otorgamiento de la Bonificación Extraordinaria a favor del personal policial de la Policía Nacional del Perú, de conformidad con lo establecido en los numerales 2.1 y 2.8 del artículo 2 del Decreto de Urgencia N° 053-2020;
+
+Que, los artículos 53 y 54 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, establecen que las Leyes de Presupuesto del Sector Público consideran una Reserva de Contingencia que constituyen un crédito presupuestario global dentro del presupuesto del Ministerio de Economía y Finanzas, destinada a financiar los gastos que por su naturaleza y coyuntura no pueden ser previstos en los presupuestos de los pliegos, disponiendo que las transferencias o habilitaciones que se efectúen con cargo a la Reserva de Contingencia se autorizan mediante decreto supremo refrendado por la Ministra de Economía y Finanzas;
+
+Que, conforme a lo dispuesto por el numeral 2.1 del artículo 2 del Decreto de Urgencia N° 051-2020, Decreto de Urgencia que dicta medidas extraordinarias para financiar los mayores gastos derivados de la Emergencia Sanitaria del COVID-19 durante el Año Fiscal 2020, las demandas de gasto destinadas a la prevención y contención del COVID-19, pueden ser financiadas de manera extraordinaria y temporal durante el Año Fiscal 2020 con recursos de la fuente de financiamiento Recursos por Operaciones Oficiales de Crédito, provenientes de la emisión de bonos que se autoriza en el numeral 3.1 del artículo 3 del citado Decreto de Urgencia y con los recursos provenientes de las líneas de crédito contingentes aprobadas por los Decretos Supremos N°s 398-2015-EF, 031 y 032-2016EF, siempre que se traten de gastos de capital y gastos corrientes no permanentes, destinados a la prevención y contención del COVID-19 y la reactivación económica en el 2020, así como para la atención de los gastos previstos en el Presupuesto del Sector Público para el Año Fiscal 2020 afectados por la caída de la recaudación producida como consecuencia del COVID-19, a los que se refiere el artículo 53 del Decreto Legislativo N° 1440 y los que se dispongan mediante una norma con rango de Ley que deben ser financiados con cargo a los recursos de la Reserva de Contingencia;
+
+Que, en consecuencia, corresponde autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2020, con cargo a los recursos de la Reserva de Contingencia del Ministerio de Economía y Finanzas, hasta por la suma de S/ 89 040 240,00 (OCHENTA Y NUEVE MILLONES
+
+CUARENTA MIL DOSCIENTOS CUARENTA Y 00/100
+SOLES), a favor del Ministerio del Interior, para financiar lo señalado en los considerandos precedentes;
+
+De conformidad con lo establecido en el artículo 2 del Decreto de Urgencia N° 053-2020, Decreto de Urgencia que otorga un Bono Extraordinario al personal del Instituto Nacional Penitenciario, del Programa Nacional de Centros Juveniles, al personal del Ministerio de Defensa y al personal del Ministerio del Interior, por cumplir acciones de alto riesgo ante la emergencia producida por el COVID-19, y dicta otras disposiciones; y, los artículos 53 y 54 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público;
+
+DECRETA:
