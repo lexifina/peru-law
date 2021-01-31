@@ -1,0 +1,25 @@
+# Preámbulo
+
+DECRETO SUPREMO
+N° 003-2021-MINEDU
+EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el numeral 1 de la Undécima Disposición Complementaria Final de la Ley Nº 31084, Ley de Presupuesto del Sector Público para el Año Fiscal 2021, dispone la reactivación de la Comisión Evaluadora de las deudas del Estado generadas por sentencias judiciales emitidas, creada mediante la Sexagésima Novena Disposición Complementaria Final de la Ley Nº 29812, y conformada por Resolución Suprema Nº 100-2012-PCM, a fin de que se apruebe un listado complementario de las deudas del Estado generadas por sentencias judiciales en calidad de cosa juzgada y en ejecución al 31 de diciembre de 2020, para la cancelación y/o amortización de montos hasta por la suma de S/ 30 000,00 (TREINTA MIL Y 00/100 SOLES) por acreedor, en un plazo de 60 (sesenta) días hábiles contados a partir de la instalación de la Comisión, para continuar con el proceso del pago de sentencias judiciales en calidad de cosa juzgada y en ejecución, iniciado por la Ley Nº 30137, Ley que establece criterios de priorización para la atención del pago de sentencias judiciales;
+
+Que, el numeral 2 de la citada Disposición Complementaria Final señala que el listado a ser elaborado por la Comisión Evaluadora, contiene sentencias judiciales en calidad de cosa juzgada y en ejecución al 31 de diciembre de 2020, de pliegos del Gobierno Nacional y de los gobiernos regionales, que se financian con recursos por la fuente de financiamiento Recursos Ordinarios. Dicho listado se elabora sobre la base de la información presentada por los “Comités para la elaboración y aprobación del listado priorizado de obligaciones derivadas de sentencias en calidad de cosa juzgada”, a que se refiere el artículo 9 del Reglamento de la Ley N° 30137, aprobado por Decreto Supremo N° 003-2020-JUS;
+
+Que, el numeral 6 de la Undécima Disposición Complementaria Final de la Ley Nº 31084, establece que la atención del pago de sentencias judiciales en calidad de cosa juzgada del Sector Educación, se financia con cargo a los recursos a los que se refiere el artículo 53 del Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, hasta por la suma de S/ 200 000 000,00 (DOSCIENTOS MILLONES Y 00/100 SOLES); asimismo, el numeral 7 de la citada Undécima Disposición Complementaria Final señala que para efectos de lo establecido en el numeral 6, mediante decreto supremo refrendado por el Ministro de Justicia y Derechos Humanos y el Ministro de Educación, a propuesta de este último, se aprueban los criterios que deben observar las entidades respectivas para la elaboración de la información a que se refiere el numeral 2 de la citada Disposición y demás normas complementarias. Dicho decreto supremo debe ser aprobado dentro de los treinta (30) días calendario siguientes a la entrada en vigencia de la Ley Nº 31084;
+
+Que, mediante Informe N° 00021-2021-MINEDU/ VMGP-DIGEDD-DITEN, la Dirección Técnico Normativa de Docentes de la Dirección General de Desarrollo Docente del Ministerio de Educación, sustenta y propone los criterios de priorización para la atención del pago de sentencias judiciales en calidad de cosa juzgada y en ejecución del Sector Educación, para efectos de reducir costos al Estado, así como determinar las obligaciones de las entidades, en el marco de lo establecido en el numeral
+
+6 de la Undécima Disposición Complementaria Final de la Ley Nº 31084;
+
+Que, mediante Informe N° 00065-2021-MINEDU/SPE-OPEP-UPP, la Unidad de Planificación y Presupuesto de la Oficina de Planificación Estratégica y Presupuesto de la Secretaría de Planificación Estratégica del Ministerio de Educación señala que es técnicamente factible la aprobación del proyecto de Decreto Supremo que establece los criterios de priorización para la atención del pago de sentencias judiciales en calidad de cosa juzgada y en ejecución del Sector Educación; por cuanto, se encuentra alineado con los documentos de planificación estratégica del sector y su implementación, desde el punto de vista presupuestal, no irroga gastos al Pliego 010: Ministerio de Educación, en tanto se financia con cargo a los recursos a los que se refiere el artículo 53 del Decreto Legislativo N° 1440 según lo preceptuado en el numeral 6 de la Undécima Disposición Complementaria Final de la Ley Nº 31084;
+
+Que, en consecuencia resulta necesario aprobar los criterios de priorización para la atención del pago de sentencias judiciales en calidad de cosa juzgada y en ejecución del Sector Educación, para la elaboración del listado que contiene las sentencias judiciales en calidad de cosa juzgada cuyo pago se financia con cargo a los recursos a los que se refiere el artículo 53 del Decreto Legislativo Nº 1440, hasta por la suma de S/ 200 000 000,00 (DOSCIENTOS MILLONES Y 00/100 SOLES);
+
+De conformidad con lo dispuesto en la Ley Nº 31084, Ley de Presupuesto del Sector Publico para el Año Fiscal 2021; y en el Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público;
+
+DECRETA:
