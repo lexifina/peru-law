@@ -1,0 +1,9 @@
+# Preámbulo
+
+ley nº 31125 LA PRESIDENTA A. I. DEL CONGRESO DE LA REPÚBLICA POR CUANTO:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+ley QUe DeClARA en eMeRGenCIA el SISTeMA nACIOnAl De SAlUD y ReGUlA SU PROCeSO De ReFORMA
