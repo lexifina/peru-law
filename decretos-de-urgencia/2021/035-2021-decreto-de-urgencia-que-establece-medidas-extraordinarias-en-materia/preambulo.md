@@ -1,0 +1,70 @@
+# Preámbulo
+
+DeCReTO De URGeNCIA Nº 035-2021 DeCReTO De URGeNCIA QUe eSTABleCe
+
+MEDIDAS EXTRAORDINARIAS EN MATERIA
+
+ECONÓMICA Y FINANCIERA PARA LA ATENCIÓN
+DE ACCIONES EN EL MARCO DE LA EMERGENCIA
+
+SANITARIA Y PARA MINIMIZAR LOS EFECTOS
+
+ECONÓMICOS DERIVADOS DE LA PANDEMIA
+
+OCASIONADA POR lA COVID-19 EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, con Decreto Supremo N° 008-2020-SA, Decreto Supremo que declara en Emergencia Sanitaria a nivel nacional por el plazo de noventa (90) días calendario y dicta medidas de prevención y control del COVID-19, se declara en Emergencia Sanitaria a nivel nacional por el plazo de noventa (90) días calendario por la existencia del COVID-19, y se dictan medidas de prevención y control para evitar su propagación; la misma que fue prorrogada por los Decretos Supremos N° 020-2020-SA, N° 0272020-SA, N° 031-2020-SA y N° 009-2021-SA, hasta el 02 de setiembre de 2021;
+
+Que, mediante Decreto Supremo Nº 184-2020-PCM, Decreto Supremo que declara Estado de Emergencia Nacional por las graves circunstancias que afectan la vida de las personas a consecuencia de la COVID-19 y establece las medidas que debe seguir la ciudadanía en la nueva convivencia social, se declara el Estado de Emergencia Nacional por el plazo de treinta y un (31) días calendario, a partir del martes 01 de diciembre de 2020, por las graves circunstancias que afectan la vida de las personas a consecuencia de la COVID-19 quedando restringido el ejercicio de los derechos constitucionales relativos a la libertad y la seguridad personales, la inviolabilidad del domicilio, y la libertad de reunión y de tránsito en el territorio, comprendidos en los incisos 9, 11 y 12 del artículo 2 y en el inciso 24, apartado f) del mismo artículo de la Constitución Política del Perú; el mismo que fue prorrogado por los Decretos Supremos N° 201-2020PCM, N° 008-2021-PCM,N° 036-2021-PCM y N° 0582021-PCM;
+
+Que, en dicho contexto, se ha identificado la necesidad de establecer diversas medidas excepcionales, en materia económica y financiera, aplicables para las entidades de los tres niveles de Gobierno que no solo promoverán la dinamización de la economía y la reactivación económica, sino también coadyuvarán en la atención de acciones en el marco de la Emergencia Sanitaria y en la continuidad de su propia operatividad;
+
+Que, de ese modo, se ha previsto que durante el Año Fiscal 2021, el financiamiento de Inversiones de Optimización, de Ampliación Marginal, de Reposición y de Rehabilitación (IOARR), a que se refiere el Decreto Legislativo N° 1252, Decreto Legislativo que crea el Sistema Nacional de Programación Multianual y Gestión de Inversiones, se efectúe de manera excepcional con recursos provenientes de operaciones de endeudamiento público;
+
+Que, asimismo, en el marco del numeral 3.1 del artículo
+
+3 del Decreto Legislativo N° 1508, Decreto Legislativo que crea el Programa de Garantía del Gobierno Nacional a la Cartera Crediticia de las Empresas del Sistema Financiero, se autorizó el otorgamiento de la Garantía del Gobierno Nacional para cubrir la cartera de créditos de las Empresas del Sistema Financiero (ESF) elegibles que cumplan con las condiciones y requisitos para acceder al Programa de Garantía del Gobierno Nacional a la Cartera Crediticia de las Empresas del Sistema Financiero, resultando necesario establecer un nuevo plazo para la emisión del decreto supremo que aprueba la referida Garantía del Gobierno Nacional;
+
+Que, de igual forma, se requiere establecer un nuevo plazo para la aprobación de las operaciones de endeudamiento en trámite correspondientes al Año Fiscal 2020, comprendidas en los alcances de los incisos 1 y
+
+2 del numeral 3.1 e incisos 1, 2 y 3 del numeral 3.2 del artículo 3 del Decreto de Urgencia N° 016-2019, Decreto de Urgencia para el Endeudamiento del Sector Público para el Año Fiscal 2020, que al 31 de diciembre de 2020 se encuentren en trámite;
+
+Que, de otro lado, mediante el numeral 7 de la Décima Disposición Complementaria Final del Decreto de Urgencia N° 021-2020, Decreto de Urgencia que establece el modelo de ejecución de inversiones públicas a través de proyectos especiales de inversión pública y dicta otras disposiciones, se regula la devolución al Tesoro Público de las facilidades financieras otorgadas a favor de los Gobiernos Regionales y Gobiernos Locales en el marco del citado Decreto de Urgencia, a partir del primer año que reciban los recursos por concepto de canon minero; por lo que a fin que dichos Gobiernos no empiecen a reembolsar apenas inicien los desembolsos a su favor, es necesario suspender la aplicación de la mencionada disposición para el Año Fiscal 2021;
+
+Que, resulta necesario dictar medidas complementarias para implementar lo dispuesto por numeral 2.1 del artículo 2 del Decreto de Urgencia N° 031-2021, Decreto de Urgencia que aprueba medidas económico financieras para asegurar el financiamiento del proceso de inmunización contra la COVID-19, así como el pago de obligaciones a cargo del Estado a favor de las personas que recibieron en territorio peruano las vacunas contra la COVID-19, mediante el cual se autoriza al Ministerio de Economía y Finanzas, entre otros, a concertar operaciones de endeudamiento y financiamientos contingentes para la atención de demandas de gasto en el marco de la Emergencia Sanitaria producida por el COVID-19, del proceso de adquisición, distribución y aplicación de las vacunas contra la COVID-19 y la atención de las eventuales indemnizaciones referidas en el artículo 3 del citado Decreto de Urgencia; dichas medidas están relacionadas con la administración de los recursos provenientes de las mencionadas operaciones de endeudamiento, la gestión de los saldos y demás que correspondan para asegurar la operatividad de tales disposiciones; así como medidas necesarias para la disposición oportuna de los citados recursos;
+
+Que, mediante el numeral 3.1 del artículo 3 del Decreto de Urgencia N° 119-2020, Decreto de Urgencia que dicta medidas extraordinarias que permitan la adquisición de vacunas contra la COVID-19 y otras disposiciones, se autorizó una Transferencia de Partidas a favor del Ministerio de Salud, a través del Centro Nacional de Abastecimiento de Recursos Estratégicos de Salud (CENARES), para financiar la garantía para la adquisición de vacunas contra la COVID-19, lo cual implicó la constitución de un depósito por parte de CENARES en cuentas del Banco de la Nación, por lo que, en el marco de la eficiencia en la Gestión de Liquidez del Tesoro Público, se requiere disponer la devolución de los citados recursos con la finalidad de que sean revertidos al Tesoro Público; y asimismo, establecer las medidas necesarias para la disposición oportuna de los citados recursos para financiar el gasto público en respuesta a la referida Emergencia Sanitaria y reactivación económica;
+
+Que, de otro lado, se ha identificado la necesidad de brindar continuidad al proceso de implementación de los Fondos Bursátiles cuya autorización con cargo a los recursos del Fondo de Deuda Soberana y/o con otros recursos que aporten terceros, para su constitución consta en el numeral 17.1 del artículo 17 de la Ley N° 31086, Ley de Endeudamiento del Sector Público para el Año Fiscal 2021;
+
+Que, de conformidad con el literal e) del artículo 7 de la Ley N° 28749, Ley General de Electrificación Rural, son recursos para la electrificación rural, entre otros, el 4% de las utilidades de las empresas generadoras, transmisoras y distribuidoras del sector eléctrico, que se aplica con cargo al Impuesto a la Renta. A efectos de la transferencia de los citados recursos a favor del Ministerio de Energía y Minas por parte de la Dirección General del Tesoro Público del Ministerio de Economía y Finanzas, se requiere aplicar los 4/30 (cuatro treintavos) al monto que es informado por la Superintendencia Nacional de Aduanas y de Administración Tributaria (SUNAT), el mismo que no considera lo correspondiente a las empresas que se dediquen a otras actividades productivas y/o extractivas y que generan electricidad para uso propio;
+
+Que, de otro lado, considerando que la contratación pública es un instrumento eficaz para dinamizar la economía, resulta necesario establecer disposiciones en materia de contrataciones del Estado que permitan dotar de herramientas en el proceso de contratación para que las entidades cuenten con los bienes, servicios y obras que contribuyan al servicio público a favor de la ciudadanía, y de ese modo continuar minimizando los efectos de la crisis económica originada por la COVID-19;
+
+Que, con el objetivo de que el Estado continúe el proceso de pago de las acreencias generadas por sentencias en calidad de cosa juzgada, iniciado por la Primera Disposición Complementaria Transitoria de la Ley N° 30137, Ley que establece criterios de priorización para la atención del pago de sentencias judiciales, a fin de lograr la consiguiente rebaja de la deuda social, es necesario disponer la suspensión temporal del proceso de atención de pago de sentencias judiciales con calidad de cosa juzgada y en ejecución, establecido en la Undécima Disposición Complementaria Final de la Ley N° 31084, Ley de Presupuesto del Sector Público para el Año Fiscal
+
+2021 y en sus Normas Reglamentarias aprobadas por Decreto Supremo N° 015-2021-EF, para que los Pliegos del Gobierno Nacional y los Gobiernos Regionales que se financian con Recursos Ordinarios, puedan incluir en sus listados priorizados para el pago de sentencias en calidad de cosa juzgada y en ejecución al 31 de diciembre de 2020, a la mayor cantidad de acreedores que se encuentran en condiciones preferentes de atención de pago, contribuyendo de ese modo a minimizar los efectos de la crisis económica originada por la COVID-19;
+
+Que, el numeral 11.1 del artículo 11 del Decreto de Urgencia N° 015-2019, Decreto de Urgencia para el Equilibrio Financiero del Presupuesto del Sector Público para el Año Fiscal 2020, establece que, a partir del 1 de julio de 2020, la Oficina de Normalización Previsional (ONP) se encarga de la administración y pago de las pensiones de los pensionistas del Decreto Ley N° 20530, Régimen de Pensiones y Compensaciones por Servicios Civiles prestados al Estado no comprendidos en el Decreto Ley N° 19990, y sus normas complementarias de las Unidades Ejecutoras (UE) a cargo del Ministerio de Educación (MINEDU), así como de las contingencias que se deriven de dicha administración y pago; asimismo, asume la sucesión procesal de los procesos judiciales en trámite;
+
+Que, el artículo 4 del Decreto de Urgencia N° 0772020, Decreto de Urgencia que establece medidas para el otorgamiento y pago de las pensiones a cargo de la Oficina de Normalización Previsional (ONP) a los afiliados que se encuentran en situación de riesgo en el marco de la Emergencia Sanitaria producida por el COVID-19, y dicta otras disposiciones, dispone el proceso de transferencia
+
+de la administración, pago y otras contingencias de las pensiones del régimen pensionario del Decreto Ley N° 20530 de las Unidades Ejecutoras del Ministerio de Educación (MINEDU); sin embargo, debido a las medidas adoptadas en el marco de la Emergencia Sanitaria y del Estado de Emergencia Nacional a consecuencia de la COVID-19 se ha generado un desfase en el proceso de transferencia a la ONP de la administración y pago de las pensiones en el régimen pensionario del Decreto Ley N°
+
+20530 en algunas de las UE a cargo del citado Ministerio;
+
+Que, asimismo, debido a las medidas adoptadas en el marco de la Emergencia Sanitaria a nivel nacional y del Estado de Emergencia Nacional a consecuencia de la COVID-19, las entidades no han podido solicitar con normalidad la actualización de sus registros en el Aplicativo Informático para el Registro Centralizado de Planillas y de Datos de los Recursos Humanos del Sector Público (AIRHSP), impidiendo con ello la ejecución de lo dispuesto en el inciso 9.12.1 del numeral 9.12 del artículo
+
+9 de la Ley N° 31084;
+
+Que, en consecuencia, resulta necesario dictar medidas extraordinarias que permitan establecer un nuevo plazo para la culminación del proceso de transferencia a la Oficina de Normalización Previsional (ONP) de la administración y pago de las pensiones en el régimen pensionario del Decreto Ley N° 20530 de las Unidades Ejecutoras (UE) a cargo del Ministerio de Educación (MINEDU), y para que las entidades puedan efectuar modificaciones presupuestarias, previa actualización de los registros correspondientes en el Aplicativo Informático para el Registro Centralizado de Planillas y de Datos de los Recursos Humanos del Sector Público (AIRHSP);
+
+Que, el incremento de los casos de violencia contra las mujeres durante el mes de enero de 2021, ascendió a 707 casos conforme a las cifras que presenta el Centro Emergencia Mujer (CEM); fenómeno que viene dándose durante la Emergencia Sanitaria declarada por Decreto Supremo Nº 008-2020-SA y sus prórrogas, lo que constituye una circunstancia de carácter excepcional e imprevisible, que impone la necesidad por parte del Estado Peruano, en cumplimiento de los mandatos constitucionales y convencionales de protección de los derechos de las mujeres y de una vida libre de violencia, de implementar medidas necesarias para prevenir y revertir dicho escenario con la aprobación de las metas de implementación y el mecanismo de seguimiento de las acciones financiadas en el numeral 22.5 del artículo 22 de la Ley N° 31084, en el marco del Programa Presupuestal Orientado a Resultados de Reducción de la Violencia contra la Mujer, creado mediante la Resolución Suprema N° 024-2019-EF, siendo necesario establecer un nuevo plazo para la aprobación de las metas de implementación y el mecanismo de seguimiento de las acciones financiadas con el numeral 22.5 del artículo 22 de la Ley N° 31084;
+
+En uso de las facultades conferidas en el inciso 19) del artículo 118 de la Constitución Política del Perú;
+
+Con el voto aprobatorio del Consejo de Ministros; y, con cargo de dar cuenta al Congreso de la República:
+
+DECRETA:
