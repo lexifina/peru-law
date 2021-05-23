@@ -1,0 +1,6 @@
+# Ley N° 31199, LEY DE GESTIÓN Y PROTECCIÓN DE LOS ESPACIOS PÚBLICOS
+
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Texto_Consolidado/31199-TXM.pdf>
+- Date: 2021-05-23 (día siguiente de su publicación en el diario oficial El Peruano (2021-05-22): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Text layer: born-digital
+- Units: 20
