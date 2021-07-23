@@ -1,0 +1,36 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiún días del mes de julio del año dos mil veintiuno.
+
+FRANCISCO RAFAEL SAGASTI HOCHHAUSLER
+Presidente de la República
+
+VIOLETA BERMÚDEZ VALDIVIA
+Presidenta del Consejo de Ministros
+
+GABRIEL QUIJANDRÍA ACOSTA
+Ministro del Ambiente
+
+ALEJANDRO NEYRA SÁNCHEZ
+Ministro de Cultura
+
+NURIA ESPARCH FERNÁNDEZ
+Ministra de Defensa
+
+FEDERICO TENORIO CALDERON
+Ministro de Desarrollo Agrario y Riego
+
+SILVANA VARGAS WINSTANLEY
+Ministra de Desarrollo e Inclusión Social
+
+JOSÉ MANUEL ANTONIO ELICE NAVARRO
+Ministro del Interior
+
+SILVIA LOLI ESPINOZA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+OSCAR UGARTE UBILLUZ
+Ministro de Salud
+
+JAVIER EDUARDO PALACIOS GALLEGOS
+Ministro de Trabajo y Promoción del Empleo
