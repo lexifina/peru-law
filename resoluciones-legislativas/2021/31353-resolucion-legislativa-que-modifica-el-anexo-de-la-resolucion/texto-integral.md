@@ -1,41 +1,42 @@
-Resolución Legislativa n° 31353 EL CONGRESO DE LA REPÚBLICA;
+PUBLICADA EL 29 DE SETIEMBRE DE 2021 EN EL DIARIO OFICIAL EL PERUANO
+
+RESOLUCIÓN LEGISLATIVA QUE MODIFICA EL ANEXO DE LA RESOLUCIÓN
+
+LEGISLATIVA 31350, RESOLUCIÓN LEGISLATIVA QUE AUTORIZA EL INGRESO DE
+
+UNIDADES NAVALES Y PERSONAL MILITAR EXTRANJERO CON ARMAS DE
+
+GUERRA AL TERRITORIO DE LA REPÚBLICA DEL PERÚ
+
+RESOLUCIÓN LEGISLATIVA 31353
+EL CONGRESO DE LA REPÚBLICA;
 
 Ha dado la Resolución Legislativa siguiente:
 
-RESOLUCIÓN LEGISLATIVA QUE MODIFICA EL
+RESOLUCIÓN LEGISLATIVA QUE MODIFICA EL ANEXO DE LA RESOLUCIÓN
 
-ANEXO DE LA RESOLUCIÓN LEGISLATIVA 31350,
+LEGISLATIVA 31350, RESOLUCIÓN LEGISLATIVA QUE AUTORIZA EL INGRESO DE
 
-RESOLUCIÓN LEGISLATIVA QUE AUTORIZA EL
+UNIDADES NAVALES Y PERSONAL MILITAR EXTRANJERO CON ARMAS DE
 
-INGRESO DE UNIDADES NAVALES Y PERSONAL
+GUERRA AL TERRITORIO DE LA REPÚBLICA DEL PERÚ
+Artículo Único. Modificación del Anexo de la Resolución Legislativa 31350 Modifícase el Anexo de la Resolución Legislativa 31350, Resolución Legislativa que autoriza el ingreso de unidades navales y personal militar extranjero con armas de guerra al territorio de la República del Perú, en los términos siguientes: “ “ANEXO
 
-MILITAR EXTRANJERO CON ARMAS DE GUERRA
-AL TERRITORIO DE LA REPÚBLICA DEL PERÚ
-Artículo Único. Modificación del Anexo de la Resolución Legislativa 31350 Modifícase el Anexo de la Resolución Legislativa 31350, Resolución Legislativa que autoriza el ingreso de unidades navales y personal militar extranjero con armas de guerra al territorio de la República del Perú, en los términos siguientes:
+CUADRO DE CARACTERÍSTICAS DE UNIDADES NAVALES DE SUPERFICIE,
 
-“ANEXO
+SUBMARINAS Y AERONAVALES EXTRANJERAS Y DEL PERSONAL MILITAR
 
-CUADRO DE CARACTERÍSTICAS DE UNIDADES
+EXTRANJERO QUE INGRESARÁN AL PAÍS CON ARMAS DE GUERRA
+(…)
 
-NAVALES DE SUPERFICIE, SUBMARINAS Y
-
-AERONAVALES EXTRANJERAS Y DEL PERSONAL
-
-MILITAR EXTRANJERO QUE INGRESARÁN AL PAÍS
-CON ARMAS DE GUERRA
-[…]
-
-UNIDAD AERONAVAL HELICÓPTERO PANTHER AS-565MBe (A BORDO DEL ARM. BENITO JUÁREZ) Objetivo Participar en el Ejercicio Multinacional Bicentenario organizado por la Marina de Guerra del Perú Lugar Callao Fecha de inicio 15 de setiembre de 2021 Tiempo de permanencia Treinta y un (31) días País participante Estados Unidos Mexicanos Tipo de unidad participante Helicóptero Cantidad Uno (1) Nombre y/o número de casco Panther AS-565 MBe Cantidad de personal Catorce (14) tripulantes Desplazamiento 4.3 toneladas Eslora 13.7 metros Peso 2.3 toneladas Manga 11.9 metros Altura 4.1 metros Tipo y cantidad de armamento - Un (1) cañón GIAT M261
+UNIDAD AERONAVAL HELICÓPTERO PANTHER AS-565MBe (A BORDO DEL ARM. BENITO JUÁREZ) Objetivo Participar en el Ejercicio Multinacional Bicentenario organizado por la Marina de Guerra del Perú Lugar Callao Fecha de inicio 15 de setiembre de 2021 Tiempo de permanencia Treinta y un (31) días País participante Estados Unidos Mexicanos Tipo de unidad participante Helicóptero Cantidad Uno (1) Nombre y/o número de casco Panther AS-565 MBe Cantidad de personal Catorce (14) tripulantes Desplazamiento 4.3 toneladas Eslora 13.7 metros Peso 2.3 toneladas Manga 11.9 metros Altura 4.9 metros Tipo y cantidad de armamento - Un (1) cañón GIAT M261
 
 - Un (1) lanzacohetes de 68/70 mm Sistemas electrónicos (radares, sonar, contramedidas, otros) No indica Sistemas de comunicaciones (HF, VHF, canal 16, satelital sistema de navegación) HF/UHF/VHF
 
 UNIDAD NAVAL USS. JOHN P. MURTHA (LPD-26)
 Objetivo Participar en el Ejercicio Multinacional Bicentenario organizado por la Marina de Guerra del Perú.
 
-Lugar Callao Fecha de inicio 29 de setiembre de 2021 Tiempo de permanencia Diecisiete (17) días País participante Estados Unidos de América Tipo de unidad participante Transporte anfibio Cantidad 1 Clase y/o tipo de buque San Antonio / transporte anfibio Nombre y/o número de casco USS John P. Murtha (LPD-26) Cantidad de personal
-
-676 (incluido 185 personal militar que conforma la Fuerza de Tarea Aero Terrestre de la Infantería de Marina de los Estados Unidos) Desplazamiento 25.000 t Eslora 208 m Manga 32 m Calado 7 m Tipo y cantidad de armamento
+Lugar Callao Fecha de inicio 29 de setiembre de 2021 Tiempo de permanencia Diecisiete (17) días País participante Estados Unidos de América Tipo de unidad participante Transporte anfibio Cantidad 1 Clase y/o tipo de buque San Antonio / transporte anfibio Nombre y/o número de casco USS John P. Murtha (LPD-26) Cantidad de personal 676 (incluido 185 personal militar que conforma la Fuerza de Tarea Aero Terrestre de la Infantería de Marina de los Estados Unidos) Desplazamiento 25.000 t Eslora 208 m Manga 32 m Calado 7 m Tipo y cantidad de armamento
 
 • Dos (2) cañones Bushmaster ii 30 mm
 
@@ -61,16 +62,13 @@ Lugar Callao Fecha de inicio 29 de setiembre de 2021 Tiempo de permanencia Dieci
 
 4 LAV-25 Vehículos blindados ligeros
 
-1 LAV-Logística Vehículo de logística
-
-1 LAV-Remplazo Vehículo de remplazo
+1 LAV-Logística Vehículo de remplazo
 
 4 HMMW Vehículo Jeep de 4 ruedas
 
 2 MK-27 Camión grande de carga de 6 ruedas
 
-2 M1123
-Vehículo Jeep de 4 ruedas y paredes altas
+2 M1123 Vehículo Jeep de 4 ruedas y paredes altas
 
 2 Puma Drone
 
@@ -78,31 +76,37 @@ Vehículo Jeep de 4 ruedas y paredes altas
 
 8 25mm Bushmaster Arma en vehículo
 
-4 SASR .50
-Rifle de francotirador, calibre .50
+4 SASR .50 Rifle de francotirador, calibre .50
 
 250 RCO Rifle con miras
 
 12 M2A1 Ametralladora de calibre .50
 
-40 M9 Pistola Armas 81mm Sistema de mortero Sistema de mortero de fuego
+40 M9 Pistola Armas
 
-4 Vector Dagger USN/USMC Rib Zodiac Boats Botes pequeños para operaciones fluviales y oceánicas
+4 81mm Sistema de mortero Sistema de mortero de fuego
 
-1 M1151 Vehículo Trailer, Cargo 1-1/2T, 2-WHL Vehículo
+4 Vector Dagger
 
-145 (145) M4/
-M16 Rifle
+10 USN/USMC
+Rib Zodiac Boats Botes pequeños para operaciones fluviales y oceánica
+
+1 M1151 Vehículo
+
+1 Trailer, Cargo 11/2T, 2WHL Vehículo (145) M4/ M16 Rifle
 
 6 M2 Arma de calibre .50
 
-3 MK-19 Lanzagranadas automático
+3 MK-19
+Lanzagranadas automático
 
 6 MTVR Vehículo de carga
 
 1 MTVR Trir Tráiler de carga
 
-6 MTVR LWB Vehículo de carga
+6 MTVR
+LWB
+Vehículo de carga
 
 1 EET Tráiler de carga
 
@@ -115,11 +119,10 @@ Wreker Vehículo de carga
 
 1 EET Tráiler de carga
 
-3 JLTV Vehículo Jeep de 4 ruedas Municiones 100.000 7.62mm Ball and Tracer Municiones para ametralladora
+3 JLTV
+Vehículo Jeep de 4 ruedas Municiones 100.000 7.62mm Ball and Tracer Municiones para ametralladora 10.000 .50 cal, M2/ M10 Municiones para ametralladora H663 RKT, WHD, 2.75 inch Cohetes para helicópteros HA07 RKT MTR, 2.75 in, MK66/4 Cohetes para helicópteros 60.000
 
-10.000 .50 cal, M2/ M10 Municiones para ametralladora H663 RKT, WHD, 2.75 inch Cohetes para helicópteros HA07 RKT MTR, 2.75 in, MK66/4 Cohetes para helicópteros
-
-60.000 5.56 Green Ball Munición
+5.56 Green Ball Munición
 
 20.000 .50 cal Munición
 
@@ -129,11 +132,7 @@ Wreker Vehículo de carga
 
 4.000 40mm Munición lanzagranadas automática
 
-1.000 .50cal Munición calibre .50 – munición de rifle de francotirador Sistemas electrónicos / radares, sonar, contramedidas, otros (HF, VHF, canal 16, satelital sistema de navegación) •Sistema AEM/S •Sistema SSDS MK2 •AN/SPS-48 CG radar aéreo •AN/SPQ-9B radar •AN/SPQ-32A (V) 2EMS Aeronaves embarcadas (número de matrícula, tipo, clase) • No cuenta
-
-Embarcaciones
-
-• Una (1) Lancha de desembarco (LCU)
+1.000 50cal Munición calibre .50 – munición de rifle de francotirador Sistemas electrónicos / radares, sonar, contramedidas, otros (HF, VHF, canal 16, satelital sistema de navegación •Sistema AEM/S •Sistema SSDS MK2 •AN/SPS-48 CG radar aéreo •AN/SPQ-9B radar •AN/SPQ-32A (V) 2EMS Aeronaves embarcadas (número de matrícula, tipo, clase) . No cuenta Embarcaciones • Una (1) Lancha de desembarco (LCU)
 
 • Catorce (14) vehículos de asalto anfibio (AAV) Sistemas de comunicaciones (HF, VHF, canal 16, satelital sistema de navegación)
 
