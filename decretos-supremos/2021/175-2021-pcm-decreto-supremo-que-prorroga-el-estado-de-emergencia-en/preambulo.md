@@ -1,0 +1,43 @@
+# Preámbulo
+
+DECRETO SUPREMO
+N° 175-2021-PCM
+EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, mediante el Decreto Supremo Nº 158-2021PCM, publicado en el Diario Oficial El Peruano el
+
+28 de setiembre de 2021, se declaró el Estado de Emergencia en varias localidades de los distritos de Coata, Huata y Capachica de la provincia de Puno y del distrito de Caracoto de la provincia de San Román, del departamento de Puno, que se encuentran detalladas en el Anexo que forma parte del citado decreto supremo, por peligro inminente ante contaminación de agua para consumo humano, por el plazo de sesenta (60) días calendario, para la ejecución de medidas y acciones de excepción, inmediatas y necesarias, de reducción del Muy Alto Riesgo existente, así como de respuesta y rehabilitación que correspondan;
+
+Que, conforme a lo establecido en el artículo 69 del Reglamento de la Ley Nº 29664, Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD), aprobado por el Decreto Supremo Nº 048-2011-PCM, y en los artículos 6 y 15 de la “Norma Complementaria sobre la Declaratoria de Estado de Emergencia por Desastre o Peligro Inminente, en el marco de la Ley Nº 29664, del Sistema Nacional de Gestión de Riesgo de Desastres– SINAGERD”, aprobada por el Decreto Supremo Nº 0742014-PCM; el Gobierno Regional presenta al Instituto Nacional de Defensa Civil (INDECI), la solicitud de prórroga del Estado de Emergencia, la que no deberá exceder de sesenta (60) días calendario, adjuntando los informes técnicos que fundamenten su solicitud, así como las medidas de carácter presupuestal necesarias;
+
+Que, mediante el Oficio Nº 1308-2021-GR-PUNO/ GR, de fecha 12 de noviembre de 2021 y el Oficio Nº 1388-2021-GR-PUNO/GR, de fecha 18 de noviembre de 2021, el Gobernador Regional (e) del Gobierno Regional de Puno solicita al INDECI, la prórroga del Estado de Emergencia en varias localidades de los distritos de Coata, Huata y Capachica de la provincia de Puno y del distrito de Caracoto de la provincia de San Román, del departamento de Puno, por peligro inminente ante contaminación de agua para consumo humano;
+
+Que, de acuerdo a lo establecido en los artículos 8 y
+
+17 de la “Norma Complementaria sobre la Declaratoria de Estado de Emergencia por Desastre o Peligro Inminente, en el marco de la Ley Nº 29664, del Sistema Nacional de Gestión de Riesgo de Desastres–SINAGERD”, aprobada por el Decreto Supremo Nº 074-2014-PCM, el INDECI emite opinión técnica respecto a la procedencia de la solicitud de prórroga del Estado de Emergencia y remite el expediente a la Presidencia del Consejo de Ministros;
+
+Que, mediante el Oficio Nº 5457-2021/INDECI/5.0, de fecha 19 de noviembre de 2021 y el Oficio Nº 5491-2021/INDECI/1.0, de fecha 22 de noviembre de 2021, el Jefe del INDECI remite el Informe Técnico N° 00132-2021-INDECI/11.0 de fecha 19 de noviembre de
+
+2021 y el Informe Técnico N° 00133-2021-INDECI/11.0 de fecha 22 de noviembre de 2021, respectivamente, emitidos por el Director de Respuesta (e) de la indicada Edición Extraordinaria
+
+2021 / El Peruano entidad, sobre la procedencia de la solicitud de prórroga del Estado de Emergencia, teniendo en consideración el sustento contenido en: (i) el Informe N° 180-2021-GR-PUNO/GR/ORGRDyS, de fecha 12 de noviembre de 2021 y el Informe N° 192-2021-GR- PUNO/GR/ORGRDyS, de fecha 18 de noviembre de 2021, de la Oficina Regional de Gestión del Riesgo de Desastres y Seguridad del Gobierno Regional de Puno; (ii) el Informe N° 026-2021/ GR-PUNO/GRPPAT, de fecha 15 de noviembre de 2021, de la Gerencia Regional de Planeamiento, Presupuesto y Acondicionamiento Territorial del Gobierno Regional de Puno; (iii) el Informe Técnico Nº 00691-2021-INDECI/14.0/ PML, de fecha 17 de noviembre de 2021, de la Dirección de Rehabilitación del INDECI; y, (iv) el Reporte de Peligro Inminente Nº 218-15/11/2021/COEN-INDECI/ 21:40 Horas (Reporte N° 12), emitido por el Centro de Operaciones de Emergencia Nacional (COEN) administrado por el INDECI;
+
+Que, en el Informe Técnico N° 00133-2021-INDECI/11.0, la Dirección de Respuesta del INDECI señala que, dada la magnitud de la situación identificada en la zona rural de los distritos de Coata, Huata y Capachica de la provincia de Puno y del distrito de Caracoto de la provincia de San Román, del departamento de Puno, por peligro inminente ante contaminación de agua para consumo humano, y habiéndose identificado acciones pendientes de culminar principalmente en lo correspondiente a garantizar la continuidad de la distribución de agua apta para el consumo humano, entre otras; se hace necesario continuar con la ejecución de medidas y acciones de excepción, inmediatas y necesarias, de reducción del Muy Alto Riesgo existente, así como de respuesta y rehabilitación, en caso corresponda;
+
+Que, asimismo, el mencionado informe técnico señala que, para las acciones a desarrollarse durante la prórroga del Estado de Emergencia solicitada, el Gobierno Regional de Puno y los gobiernos locales comprendidos, con la coordinación técnica y seguimiento del INDECI y la participación del Ministerio de Salud, del Ministerio de Educación, del Ministerio de Desarrollo Agrario y Riego, del Ministerio de Vivienda, Construcción y Saneamiento, del Ministerio del Interior, del Ministerio de Defensa, del Ministerio del Ambiente y demás instituciones públicas y privadas involucradas, en cuanto les corresponda, continuarán con la ejecución de medidas y acciones de excepción, inmediatas y necesarias, de reducción del Muy Alto Riesgo existente, así como de respuesta y rehabilitación que correspondan. Dichas acciones deberán tener nexo directo de causalidad entre las intervenciones y el evento, y podrán ser modificadas de acuerdo a las necesidades y elementos de seguridad que se vayan presentando durante su ejecución, sustentados en los estudios técnicos de las entidades competentes;
+
+Que, adicionalmente, el citado informe técnico señala que la capacidad de respuesta del Gobierno Regional de Puno continúa sobrepasada; por lo que, se hace necesario continuar con la intervención técnica y operativa de las entidades del Gobierno Nacional.
+
+Por dicha razón, la Dirección de Respuesta del INDECI opina que es procedente la solicitud de prórroga del Estado de Emergencia declarado mediante el Decreto Supremo Nº 158-2021-PCM, en varias localidades de los distritos de Coata, Huata y Capachica de la provincia de Puno y del distrito de Caracoto de la provincia de San Román, del departamento de Puno, que se encuentran detalladas en el Anexo que forma parte del presente decreto supremo, por peligro inminente ante contaminación de agua para consumo humano, por el plazo de sesenta (60) días calendario, teniendo en consideración la naturaleza de las acciones pendientes de ejecutar y la complejidad de solución, lo que permitirá continuar con la ejecución de medidas y acciones de excepción, inmediatas y necesarias, de reducción del Muy Alto Riesgo existente, así como de respuesta y rehabilitación que correspondan. Para dicho efecto, se cuenta con la opinión favorable del Viceministerio de Gobernanza Territorial de la Presidencia del Consejo de Ministros;
+
+Que, en consecuencia, encontrándose por vencer el plazo de vigencia del Estado de Emergencia declarado mediante el Decreto Supremo Nº 158-2021-PCM; y, subsistiendo la necesidad de continuar con la ejecución de medidas y acciones de excepción, inmediatas y necesarias, de reducción del Muy Alto Riesgo existente, así como de respuesta y rehabilitación, que correspondan;
+
+resulta necesario prorrogar el Estado de Emergencia en varias localidades de los distritos de Coata, Huata y Capachica de la provincia de Puno y del distrito de Caracoto de la provincia de San Román, del departamento de Puno, por peligro inminente ante contaminación de agua para consumo humano, por el plazo de sesenta (60) días calendario;
+
+De conformidad con lo dispuesto en el numeral 1) del artículo 137 de la Constitución Política del Perú; la Ley N° 29158, Ley Orgánica del Poder Ejecutivo; la Ley N° 29664, Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD); el Reglamento de la Ley N° 29664, Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD), aprobado mediante el Decreto Supremo N° 048-2011-PCM; y, la “Norma Complementaria sobre la Declaratoria de Estado de Emergencia por Desastre o Peligro Inminente, en el marco de la Ley N° 29664, del Sistema Nacional de Gestión de Riesgo de Desastres–SINAGERD”, aprobada mediante el Decreto Supremo N° 074-2014-PCM;
+
+Con el voto aprobatorio del Consejo de Ministros, y con cargo a dar cuenta al Congreso de la República;
+
+DECRETA:
