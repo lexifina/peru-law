@@ -1,0 +1,15 @@
+# Preámbulo
+
+decreto suPremo N° 360-2021-eF el PReSIDeNTe De lA RePÚBlICA CoNSIDeRANDo:
+
+Que, el literal c) del artículo 13 de la ley N° 29664, ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres, establece que el Instituto Nacional de Defensa Civil (INDECI) tiene como función realizar y coordinar las acciones necesarias a fin de procurar una óptima respuesta de la sociedad en caso de desastres, garantizando una adecuada y oportuna atención de personas afectadas, así como la rehabilitación de los servicios básicos indispensables;
+
+Que, en ese marco, mediante los Oficios N°s 00659 y 00673-2021-MINDEF/DM, el Ministerio de Defensa solicita una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2021, con cargo a los recursos de la Reserva de Contingencia del Ministerio de Economía y Finanzas, a favor del Instituto Nacional de Defensa Civil (INDECI), para financiar acciones de respuesta ante el movimiento sísmico ocurrido el 28 de noviembre de 2021, de magnitud 7.5 en el distrito de Barranca, provincia de Datem del Marañón, departamento de Loreto, referenciado a 98 km al este de Santa María de Nieva, Condorcanqui - Amazonas; adjuntando, para dicho efecto, los Oficios N°s 02246 y 02278-2021-MINDEF/ VRD-DGPP que adjunta los Informes N°s 00506 y 00517-2021-MINDEF/VRD-DGPP-DIPP, de la Dirección General de Planeamiento y Presupuesto del Ministerio de Defensa, con los sustentos correspondientes; asimismo, mediante el Oficio N° 02261-2021-MINDEF/VRD-DGPP la citada Dirección General, remite información complementaria;
+
+Que, los artículos 53 y 54 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, establecen que las leyes de Presupuesto del Sector Público consideran una Reserva de Contingencia que constituye un crédito presupuestario global dentro del presupuesto del Ministerio de economía y Finanzas, destinada a financiar los gastos que por su naturaleza y coyuntura no pueden ser previstos en los Presupuestos de los Pliegos, disponiendo que las transferencias o habilitaciones que se efectúen con cargo a la Reserva de Contingencia se autorizan mediante Decreto Supremo refrendado por el Ministro de economía y Finanzas;
+
+Que, en tal sentido, corresponde autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2021, con cargo a los recursos de la Reserva de Contingencia del Ministerio de Economía y Finanzas, hasta por la suma de S/ 3 540 000,00 (TRES MIlloNeS QUINIeNToS CUAReNTA MIl Y 00/100 SOLES), a favor del Instituto Nacional de Defensa Civil, para financiar lo señalado en los considerandos precedentes, teniendo en cuenta que los citados recursos por su naturaleza y coyuntura, no han sido previstos en el presupuesto institucional de dicho pliego para el presente Año Fiscal;
+
+De conformidad con lo establecido en los artículos 53 y 54 del Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público;
+
+DeCReTA:
