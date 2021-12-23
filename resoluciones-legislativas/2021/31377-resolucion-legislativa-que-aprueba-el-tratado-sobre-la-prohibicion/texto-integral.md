@@ -1,0 +1,39 @@
+PUBLICADA EL 22 DE DICIEMBRE DE 2021 EN EL DIARIO OFICIAL EL PERUANO
+
+RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL TRATADO SOBRE LA
+
+PROHIBICIÓN DE LAS ARMAS NUCLEARES
+
+RESOLUCIÓN LEGISLATIVA 31377
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Resolución Legislativa siguiente:
+
+RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL TRATADO SOBRE LA
+
+PROHIBICIÓN DE LAS ARMAS NUCLEARES
+Artículo único. Aprobación del tratado Apruébase el Tratado sobre la Prohibición de las Armas Nucleares, que fue adoptado el 7 de julio de 2017 en la ciudad de Nueva York, Estados Unidos de América, con la siguiente declaración:
+
+“En virtud de lo dispuesto en el párrafo 1 del artículo 2 del Tratado sobre la Prohibición de las Armas Nucleares (TPAN), la República del Perú:
+
+a) Declara que no ha tenido en propiedad, poseído o controlado armas nucleares, o dispositivos explosivos nucleares, ni tampoco ha contado con ningún programa de armas nucleares, incluida la eliminación o conversión irreversible de todas las instalaciones relacionadas con armas nucleares, antes de la entrada en vigor del TPAN para el Estado peruano;
+
+b) Sin perjuicio de lo dispuesto en el artículo 1 a) del TPAN, declara que no tiene en propiedad, posee o controla armas nucleares u otros dispositivos explosivos nucleares;
+
+c) Sin perjuicio de lo dispuesto en el artículo 1 g) del TPAN, declara que no hay armas nucleares u otros dispositivos explosivos nucleares en su territorio o en cualquier lugar bajo su jurisdicción o control que otro Estado tenga en propiedad, posea o controle”.
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los catorce días del mes de diciembre de dos mil veintiuno.
+
+MARÍA DEL CARMEN ALVA PRIETO
+Presidenta del Congreso de la República
+
+LADY MERCEDES CAMONES SORIANO
+Primera Vicepresidenta del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA Lima, 21 de diciembre de 2021 Cúmplase, regístrese, comuníquese, publíquese y archívese.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+MIRTHA ESTHER VÁSQUEZ CHUQUILÍN
+Presidenta del Consejo de Ministros
