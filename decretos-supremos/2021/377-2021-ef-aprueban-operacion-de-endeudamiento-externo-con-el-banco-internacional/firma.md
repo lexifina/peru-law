@@ -1,0 +1,15 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintitrés días del mes de diciembre del año dos mil veintiuno.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+MIRTHA ESTHER VÁSQUEZ CHUQUILÍN
+Presidenta del Consejo de Ministros
+
+PEDRO FRANCKE BALLVÉ
+Ministro de Economía y Finanzas
+
+EDUARDO GONZÁLEZ TORO
+Ministro de Energía y Minas
