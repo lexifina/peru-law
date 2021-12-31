@@ -1,6 +1,6 @@
-# Ley N° 27342, LEY QUE REGULA LOS CONVENIOS DE ESTABILIDAD JURÍDICA AL AMPARO DE LOS DECRETOS LEGISLATIVOS NÚMS. 662 Y 757
+# Ley N° 27342, LEY QUE REGULA LOS CONVENIOS DE ESTABILIDAD JURÍDICA AL AMPARO DE LOS DECRETOS LEGISLATIVOS NÚMS. 662 Y 757 (modificada por la Decreto Legislativo N° 1516: art. 1)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/27342.pdf>
-- Date: 2000-09-07 (día siguiente de su publicación en el diario oficial El Peruano (2000-09-06), según su propio texto: "entrará en vigencia al día siguiente de su publicación y será de aplicación incluso para aquellos casos que se encontraran en trámite ante el organismo competen")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://busquedas.elperuano.pe/api/archivo/file/EmI8YUG3acb9Z8dwkzJi3t/*/2026383-2.pdf>
+- Date: 2021-12-31 (día en que rige la Decreto Legislativo N° 1516 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2021-12-30), según su propio texto: "entra en vigencia al día siguiente de su publicación")
 - Text layer: decoded from the PDF's embedded glyph outlines
 - Units: 5
