@@ -1,0 +1,140 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veintiocho días del mes de enero del año dos mil veintidós.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República Mirtha Esther Vásquez Chuquilin Presidenta del Consejo de Ministros Rubén Ramírez Mateo Ministro del Ambiente Gisela Ortiz Perea Ministra de Cultura Encargada del despacho del Ministerio de la Mujer y Poblaciones Vulnerables Víctor Raúl Maita Frisancho Ministro de Desarrollo Agrario y Riego Rosendo Leoncio Serna Román Ministro de Educación Eduardo González Toro Ministro de Energía y Minas Avelino Trifón Guillén Jáuregui Ministro del Interior Hernando Cevallos Flores Ministro de Salud Geiner Alvarado López Ministro de Vivienda, Construcción y Saneamiento y Encargado del despacho del Ministerio de Defensa ANEXO
+
+DISTRITOS DONDE SE PRORROGA EL ESTADO DE
+
+EMERGENCIA POR IMPACTO DE DAÑOS ANTE LA
+
+OCURRENCIA DE MOVIMIENTO
+SÍSMICO
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO AMAZONAS
+
+CONDORCANQUI 1 NIEVA
+
+BONGARA 2 VALERA
+LUYA
+
+3 SAN JERONIMO
+
+4 COCABAMBA
+
+5 TINGO
+
+6 PISUQUIA
+
+7 TRITA
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO AMAZONAS CHACHACHAPOYAS
+
+8 HUANCAS
+
+9 CHACHAPOYAS
+
+10 SONCHE
+
+11 LA JALCA
+
+12 CHETO
+
+13 MARISCAL CASTILLA
+
+14 LEVANTO
+
+15 MAGDALENA
+BAGUA
+
+16 IMAZA
+
+17 LA PECA
+
+18 ARAMANGO
+UTCUBAMBA
+
+19 CAJARURO
+
+20 JAMALCA
+
+21 BAGUA GRANDE
+CAJAMARCA
+
+CAJAMARCA 22 LLACANORA
+SAN MARCOS 23 JOSE MANUEL QUIROZ
+CUTERVO
+
+24 SAN ANDRES DE
+CUTERVO
+
+25 SAN LUIS DE LUCMA
+
+26 CALLAYUC
+
+27 SANTO DOMINGO DE
+LA CAPILLA
+SAN IGNACIO
+
+28 SAN JOSE DE
+LOURDES
+
+29 TABACONAS
+CELENDIN
+
+30 MIGUEL IGLESIAS
+
+31 UTCO
+JAEN
+
+32 JAEN
+
+33 SALLIQUE
+
+34 HUABAL
+
+CHOTA 35 PACCHA
+LORETO
+
+ALTO AMAZONAS
+
+36 LAGUNAS
+
+37 YURIMAGUAS
+
+DATEM DEL
+
+MARAÑON 38 ANDOAS
+SAN MARTIN
+SAN MARTIN
+
+39 CHAZUTA
+
+40 LA BANDA DE
+SHILCAYO
+MOYOBAMBA
+
+41 MOYOBAMBA
+
+42 YANTALO
+
+PICOTA 43 BUENOS AIRES
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO SAN MARTIN RIOJA
+
+44 YORONGOS
+
+45 ELIAS SOPLIN VARGAS
+
+46 PARDO MIGUEL
+
+47 YARACYACU
+LAMAS
+
+48 LAMAS
+
+49 PINTO RECODO
+
+50 CAYNARACHI
+EL DORADO 51 SAN JOSE DE SISA
