@@ -1,0 +1,35 @@
+PUBLICADA EL 31 DE ENERO DE 2022 EN EL DIARIO OFICIAL EL PERUANO
+
+RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL ARREGLO DE ESTRASBURGO
+
+RELATIVO A LA CLASIFICACIÓN INTERNACIONAL DE PATENTES
+
+RESOLUCIÓN LEGISLATIVA 31402
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Resolución Legislativa siguiente:
+
+RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL ARREGLO DE ESTRASBURGO
+
+RELATIVO A LA CLASIFICACIÓN INTERNACIONAL DE PATENTES
+Artículo único. Aprobación del Arreglo de Estrasburgo Apruébase el Arreglo de Estrasburgo relativo a la Clasificación Internacional de Patentes, adoptado en Estrasburgo el 24 de marzo de 1971, con la siguiente declaración:
+
+“En relación con lo establecido en el apartado b del párrafo 3 del artículo 11 del ‘Arreglo de Estrasburgo relativo a la Clasificación Internacional de Patentes’ de 1971, la República del Perú declara que todas las modificaciones a los artículos 7, 8, 9 y 11 del referido Arreglo solo entrarán en vigor para el Perú una vez que haya notificado al Director General de la Organización Mundial de la Propiedad Intelectual que las acepta”.
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los veintiún días del mes de enero de dos mil veintidós.
+
+MARÍA DEL CARMEN ALVA PRIETO
+Presidenta del Congreso de la República
+
+LADY MERCEDES CAMONES SORIANO
+Primera Vicepresidenta del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA Lima, 31 de enero de 2022.
+
+Cúmplase, regístrese, comuníquese, publíquese y archívese.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+MIRTHA ESTHER VÁSQUEZ CHUQUILÍN
+Presidenta del Consejo de Ministros
