@@ -1,0 +1,39 @@
+PUBLICADA EL 31 DE ENERO DE 2022 EN EL DIARIO OFICIAL EL PERUANO
+
+RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL ACUERDO DE VIENA POR EL QUE
+SE ESTABLECE UNA CLASIFICACIÓN INTERNACIONAL DE LOS ELEMENTOS
+
+FIGURATIVOS DE MARCAS
+
+RESOLUCIÓN LEGISLATIVA 31401
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Resolución Legislativa siguiente:
+
+Artículo único. Aprobación del Acuerdo de Viena Apruébase el Acuerdo de Viena por el que se establece una Clasificación Internacional de los elementos figurativos de las marcas, adoptado en Viena el 12 de junio de 1973, con las siguientes declaraciones:
+
+“En relación con lo establecido en el ‘Acuerdo de Viena por el que se establece una Clasificación Internacional de los elementos figurativos de las marcas’ de 1973, la República del Perú declara lo siguiente:
+
+1. Respecto del apartado b del párrafo 3 del artículo 11, todas las modificaciones a los artículos 7, 8, 9 y 11 del referido Acuerdo, solo entrarán en vigor para la República del Perú una vez que haya notificado al Director General de la Organización Mundial de la Propiedad Intelectual que las acepta.
+
+2. Respecto del párrafo 5 del artículo 4, la República del Perú se reserva el derecho de no hacer figurar totalmente los números de las secciones en los documentos o publicaciones oficiales de los registros y renovaciones de marcas.
+
+3. Respecto del párrafo 2 del artículo 13, el referido Acuerdo entrará en vigor, para la República del Perú, dos años después de la fecha en la que el Director General de la OMPI notifique su adhesión”.
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los veintiún días del mes de enero de dos mil veintidós.
+
+MARÍA DEL CARMEN ALVA PRIETO
+Presidenta del Congreso de la República
+
+LADY MERCEDES CAMONES SORIANO
+Primera Vicepresidenta del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA Lima, 31 de enero de 2022.
+
+Cúmplase, regístrese, comuníquese, publíquese y archívese.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+MIRTHA ESTHER VÁSQUEZ CHUQUILÍN
+Presidenta del Consejo de Ministros
