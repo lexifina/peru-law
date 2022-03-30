@@ -1,0 +1,88 @@
+# Firma
+
+Comuníquese al señor Presidente de la República para su promulgación.
+
+En Lima, a los veintiún días del mes de marzo de dos mil veintidós.
+
+MARÍA DEL CARMEN ALVA PRIETO
+Presidenta del Congreso de la República
+
+ENRIQUE WONG PUJADA
+Segundo Vicepresidente del Congreso de la República AL SEÑOR PRESIDENTE DE LA REPÚBLICA POR TANTO:
+
+Mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los veintiocho días del mes de marzo del año dos mil veintidós.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+ANÍBAL TORRES VÁSQUEZ
+Presidente del Consejo de Ministros
+
+ANEXO Nº 2 Inversiones ejecutadas por Empresas Prestadoras de Servicios de Saneamiento (En soles) ENTIDAD HABILITADA CUI PROYECTO MONT O
+
+EMPRESA MU
+
+NICIPAL DE
+
+AGUA POTABLE
+Y
+ALCANTARILLA
+DO DE ICA S.A.
+
+2333
+
+MEJORAMIENTO DE LOS
+
+SERVICIOS DE AGUA POTABLE Y
+
+ALCANTARILLADO DE LOS PASAJES 2,3, 5, 6,
+9, 10 Y CALLES 1, 4 Y 8 ENTRE LAS
+
+MANZANAS O, N, J, I, E, D, K, Q, H, M, F, G, K y L DE LA URB. ABRAHAM VALDELOMAR DEL
+
+SECTOR ACOMAYO, DISTRITO DE PARCONA
+ICA - ICA
+760,31 EMPRESA
+PRESTADORA
+DE SERVICIOS
+DE
+SANEAMIENTO
+DE CAJAMARCA
+S.A.
+
+2335
+
+453 AMPLIACIÓN Y MEJORAMIENTO
+DE REDES DE AGUA POTABLE Y ALCAN
+
+TARILLADO 2016-2019 DE LA CIUDAD DE
+CAJAMARCA, CAJAMARCA, CAJAMARCA,
+CAJAMARCA
+15,713,
+
+EMPRESA MU
+
+NICIPAL DE
+
+AGUA POTABLE
+Y
+ALCANTARILLA
+DO DE ICA S.A.
+
+2436
+
+MEJORAMIENTO Y AMPLIACION DEL
+
+SERVICIO DE AGUA POTABLE Y
+
+ALCANTARILLADO DE LOS CENTROS
+
+POBLADOS 29 DE ENERO Y LOS AROMOS DE
+LA ZONA SUR DEL DISTRITO DE PARCONA -
+
+PROVINCIA DE ICA - DEPARTAMENTO DE ICA
+49,700
+
+TOTAL 16,523,908
