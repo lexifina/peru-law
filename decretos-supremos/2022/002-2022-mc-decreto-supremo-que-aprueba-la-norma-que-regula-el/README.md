@@ -1,0 +1,6 @@
+# Decreto Supremo N° 002-2022-MC, Decreto Supremo que aprueba la norma que regula el procedimiento excepcional para la autorizacion sectorial en via de regularizacion de obras vinculadas a bienes inmuebles integrantes del Patrimonio Cultural de la Nacion del periodo posterior al prehispanico ejecutadas en el marco de los proyectos priorizados en el Plan Nacional de Infraestructura para la Competitividad (PNIC) y de los Proyectos Especiales de Inversion Publica  y el procedimiento de autorizacion sectorial para la ejecucion de obras vinculadas a bienes inmuebles integrantes del Patrimonio Cultural de la Nacion del periodo posterior al prehispanico en el marco de los proyectos priorizados en el Plan Nacional de Infraestructura para la Competitividad (PNIC) y de los proyectos especiales de inversion publica
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNMSExITEhMSFlCVE1ZQkxITEhZQkxITEhfX1RNWUJZWFRNVU5ZQkxI>
+- Date: 2022-04-03 (día siguiente de su publicación en el diario oficial El Peruano (2022-04-02): Constitución, art. 109 y Ley 29158, art. 11 (la norma reglamentaria rige desde el día siguiente de su publicación))
+- Text layer: born-digital
+- Units: 4
