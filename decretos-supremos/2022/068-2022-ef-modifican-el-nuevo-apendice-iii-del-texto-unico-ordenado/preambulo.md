@@ -1,0 +1,13 @@
+# Preámbulo
+
+decreto supremo Nº 068-2022-ef EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el artículo 61º del Texto Único Ordenado – TUO de la Ley del Impuesto General a las Ventas e Impuesto Selectivo al Consumo, aprobado por Decreto Supremo Nº 055-99-EF y normas modificatorias, establece que por Decreto Supremo refrendado por el Ministro de Economía y Finanzas, se podrán modificar las tasas y/o montos fijos, así como los bienes contenidos en los Apéndices III y/o IV;
+
+Que, se ha considerado conveniente modificar el Nuevo Apéndice III del citado TUO;
+
+En uso de las facultades conferidas por el artículo 61º del TUO de la Ley del Impuesto General a las Ventas e Impuesto Selectivo al Consumo, aprobado por Decreto Supremo Nº 055-99-EF y normas modificatorias;
+
+DECRETA:
