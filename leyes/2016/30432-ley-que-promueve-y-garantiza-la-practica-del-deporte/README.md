@@ -1,6 +1,6 @@
-# Ley N° 30432, LEY QUE PROMUEVE Y GARANTIZA LA PRÁCTICA DEL DEPORTE Y LA EDUCACIÓN FÍSICA EN LOS DIFERENTES NIVELES DE LA EDUCACIÓN BÁSICA PÚBLICA
+# Ley N° 30432, LEY QUE PROMUEVE Y GARANTIZA LA PRÁCTICA DEL DEPORTE Y LA EDUCACIÓN FÍSICA EN LOS DIFERENTES NIVELES DE LA EDUCACIÓN BÁSICA PÚBLICA (modificada por la Ley N° 31466: art. 5, 7)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNUTVRNVE1UTTlXVU5ZQlZCOVdZQkxIOVdfX1RNVU5TOFlCWENTODlX>
-- Date: 2016-05-15 (día siguiente de su publicación en el diario oficial El Peruano (2016-05-14): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31466-TXM.pdf>
+- Date: 2022-05-07 (día en que rige la Ley N° 31466 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2022-05-06): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
 - Text layer: born-digital
-- Units: 6
+- Units: 7
