@@ -1,0 +1,46 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veinte días del mes de mayo del año dos mil veintidós.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+ANÍBAL TORRES VÁSQUEZ
+Presidente del Consejo de Ministros
+
+JOSÉ LUIS GAVIDIA ARRASCUE
+Ministro de Defensa
+
+ROSENDO LEONCIO SERNA ROMÁN
+Ministro de Educación
+
+ALFONSO CHÁVARRY ESTRADA
+Ministro del Interior
+
+GEINER ALVARADO LÓPEZ
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DONDE SE PRORROGA
+EL ESTADO DE EMERGENCIA POR IMPACTO
+DE DAÑOS ANTE LA OCURRENCIA
+DE MOVIMIENTO SÍSMICO
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO
+
+AREQUIPA CAYLLOMA
+
+1 CABANACONDE
+
+2 ICHUPAMPA
+
+3 MADRIGAL
+
+4 MACA
+
+5 COPORAQUE
+
+6 TAPAY
+
+7 ACHOMA
+
+8 LARI
