@@ -1,6 +1,6 @@
-# Ley N° 27933, LEY DEL SISTEMA NACIONAL DE SEGURIDAD CIUDADANA (modificada por la Decreto Legislativo N° 1260: art. 7)
+# Ley N° 27933, LEY DEL SISTEMA NACIONAL DE SEGURIDAD CIUDADANA (modificada por la Ley N° 31494: art. 7, 14, 15, 16)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01260.pdf>
-- Date: 2016-12-09 (día en que rige la Decreto Legislativo N° 1260 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2016-12-08), según su propio texto: "entra en vigencia al día siguiente de su publicación, con excepción de lo previsto en el Título III de la presente norma, que entrará en vigencia a la aprobació")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31494-TXM.pdf>
+- Date: 2022-06-17 (día en que rige la Ley N° 31494 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2022-06-16): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
 - Text layer: decoded from the PDF's embedded glyph outlines
 - Units: 19
