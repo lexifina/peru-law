@@ -1,0 +1,33 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 144-2022-EF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, mediante el literal b) del numeral 30.1 del artículo
+
+30 de la Ley Nº 31365, Ley de Presupuesto del Sector Público para el Año Fiscal 2022, modificado por la Única Disposición Complementaria Modificatoria de la Ley Nº
+
+31375, Ley que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2021 destinado a financiar intervenciones en el marco de la reactivación económica y dicta otras disposiciones, se establece que en el presupuesto institucional del Pliego Ministerio de Economía y Finanzas se han asignado recursos hasta por la suma de S/ 100 000 000,00 (CIEN MILLONES Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, con cargo a los recursos a los que se refiere el artículo 53 del Decreto Legislativo 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, destinados, exclusivamente, para el financiamiento de los fines del Reconocimiento a la Ejecución de Inversiones (REI); asimismo, se dispone que la transferencia de los recursos autorizados se aprueba utilizando solo el mecanismo establecido en el artículo 54 del Decreto Legislativo 1440, a solicitud de la Dirección General de Presupuesto Público, y se incorporan en los Gobiernos Regionales y Gobiernos Locales, en la fuente de financiamiento Recursos Ordinarios, para el financiamiento de inversiones;
+
+Que, mediante la Resolución Directoral Nº 0002-2022EF/50.01, la Dirección General de Presupuesto Público aprueba la Directiva Nº 0001-2022-EF/50.01 “Directiva que establece los Procedimientos para el cumplimiento de metas correspondientes al primer tramo establecidas al 31 de marzo de 2022 y la asignación de los recursos del Reconocimiento a la Ejecución de Inversiones del Año Fiscal 2022”, aplicables a los Gobiernos Regionales y los Gobiernos Locales que cumplan metas en materia de inversión; asimismo, aprueba las “Metas del Reconocimiento a la Ejecución de Inversiones establecidas al 31 de marzo de 2022 correspondientes al primer tramo del Año Fiscal 2022”, y se establece que las transferencias de recursos a favor de los Gobiernos Regionales y los Gobiernos Locales por el cumplimiento de las metas antes señaladas, se realizan hasta el 30 de junio de 2022, con cargo a los recursos a los que se refiere el literal b) del numeral 30.1 del artículo 30 de la Ley Nº 31365;
+
+Que, el artículo 8 de la Directiva Nº 0001-2022EF/50.01 establece que la transferencia de recursos del Reconocimiento a la Ejecución de Inversiones por el cumplimiento de metas correspondiente al 31 de marzo de 2022, se realiza en función al resultado de la evaluación del cumplimiento de metas a que se hace referencia en los numerales 5.1 y 5.2 del artículo 5 de la citada Directiva, y se aprueba mediante Decreto Supremo, refrendado por el Ministerio de Economía y Finanzas en la fuente de financiamiento Recursos Ordinarios, para el financiamiento de inversiones;
+
+Que, mediante la Resolución Directoral Nº 0012-2022EF/50.01, complementada por la Resolución Directoral Nº 0015-2022-EF/50.01, la Dirección General de Presupuesto Público aprueba los resultados de la evaluación del cumplimiento de las metas del Reconocimiento a la Ejecución de Inversiones al 31 de marzo de 2022;
+
+Que, mediante Oficios Nº D000288-2022-PCM-SD, Nº D000289-2022-PCM-SD y Nº D000333-2022-PCM-SD, la Secretaría de Descentralización de la Presidencia del Consejo de Ministros, en cumplimiento de lo establecido en la Nonagésima Octava Disposición Complementaria Final de la Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, modificada por la Sexta Disposición Complementaria Modificatoria de la Ley Nº 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014, remite la información de los Gobiernos Regionales y Gobiernos Locales que se encuentran comprendidos en cualquiera de los supuestos señalados en la mencionada Disposición Complementaria Final, la cual se considera para la transferencia de recursos del Reconocimiento a la Ejecución de Inversiones conforme a lo señalado en el artículo 6 de la Directiva Nº 0001-2022EF/50.01 aprobada por Resolución Directoral Nº 00022022-EF/50.01;
+
+Que, los artículos 53 y 54 del Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, establecen que las Leyes de Presupuesto del Sector Público consideran una Reserva de Contingencia que constituye un crédito presupuestario global dentro del presupuesto del Ministerio de Economía y Finanzas, destinada a financiar los gastos que por su naturaleza y coyuntura no pueden ser previstos en los presupuestos de los Pliegos; disponiendo que las transferencias o habilitaciones que se efectúen con cargo a la Reserva de Contingencia se autorizan mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas;
+
+Que, en consecuencia, resulta necesario autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2022, hasta por la suma de S/ 99 594 301,00 (NOVENTA Y NUEVE MILLONES
+
+QUINIENTOS NOVENTA Y CUATRO MIL TRESCIENTOS
+UNO Y 00/100 SOLES), a favor de los Gobiernos Regionales y Gobiernos Locales que han cumplido las metas del Reconocimiento a la Ejecución de Inversiones al 31 de marzo de 2022, y no se encuentran incursos en los alcances de la Nonagésima Octava Disposición Complementaria Final de la Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, modificada por la Sexta Disposición Complementaria Modificatoria de la Ley Nº 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014, según lo informado por la Secretaría de Descentralización de la Presidencia del Consejo de Ministros;
+
+De conformidad con lo establecido en el literal b) del numeral 30.1 del artículo 30 la Ley Nº 31365, Ley de Presupuesto del Sector Público para el Año Fiscal 2022;
+
+en la Nonagésima Octava Disposición Complementaria Final de la Ley Nº 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, modificada por la Sexta Disposición Complementaria Modificatoria de la Ley Nº 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014; y en la Directiva Nº 0001-2022-EF/50.01 “Directiva que establece los procedimientos para el cumplimiento de metas correspondientes al primer tramo establecidas al 31 de marzo de 2022 y la asignación de los recursos del Reconocimiento a la Ejecución de Inversiones del Año Fiscal 2022”, aprobada mediante Resolución Directoral Nº 0002-2022-EF/50.01; y en los artículos 53 y 54 del Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público;
+
+DECRETA:
