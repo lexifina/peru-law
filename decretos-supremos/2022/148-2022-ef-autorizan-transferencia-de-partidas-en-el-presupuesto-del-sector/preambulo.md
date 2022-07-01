@@ -1,0 +1,23 @@
+# Preámbulo
+
+decreto supremo n° 148-2022-ef EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el numeral 1 de la Cuadragésima Quinta Disposición Complementaria Final de la Ley N° 31365, Ley de Presupuesto del Sector Público para el Año Fiscal 2022, autoriza al Ministerio de Economía y Finanzas, durante el Año Fiscal 2022, a realizar modificaciones presupuestarias en el nivel institucional con cargo a los recursos del presupuesto institucional de las entidades del Gobierno Nacional, los Gobiernos Regionales y los Gobiernos Locales, por las fuentes de financiamiento Recursos Ordinarios y Recursos por Operaciones Oficiales de Crédito, lo que comprende los recursos que se autoricen mediante modificaciones presupuestarias en el nivel institucional o en el nivel funcional programático mediante una norma con rango de ley y los recursos que se asignen o transfieran para el financiamiento de los fines de los Fondos en el Presupuesto del Sector Público para el Año Fiscal 2022, a favor de la Reserva de Contingencia a la que se refiere el artículo 53 del Decreto Legislativo Nº 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, las que se aprueban utilizando sólo el mecanismo establecido en el artículo 54 del Decreto Legislativo N° 1440; exceptuándose a las entidades del Gobierno Nacional, los Gobiernos Regionales y los Gobiernos Locales de lo establecido en el artículo 49 del citado Decreto Legislativo;
+
+Que, asimismo, el numeral 4 de la referida Disposición Complementaria Final, señala que los recursos por la fuente de financiamiento Recursos por Operaciones Oficiales de Crédito a los que se puede aplicar lo establecido en el numeral 1 de dicha Disposición Complementaria Final, corresponden a los recursos provenientes de las operaciones de endeudamiento a través de la emisión de bonos;
+
+Que, los artículos 53 y 54 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, establecen que las Leyes de Presupuesto del Sector Público consideran una Reserva de Contingencia que constituye un crédito presupuestario global dentro del presupuesto del Ministerio de Economía y Finanzas, destinada a financiar los gastos que por su naturaleza y coyuntura no pueden ser previstos en los Presupuestos de los Pliegos, disponiendo que las transferencias o habilitaciones que se efectúen con cargo a la Reserva de Contingencia se autorizan mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas;
+
+Que, la Presidencia del Consejo de Ministros, el Ministerio de Educación, el Ministerio de Salud, el Ministerio de Vivienda, Construcción y Saneamiento y el Organismo de Formalización de la Propiedad Informal han informado al Ministerio de Economía y Finanzas sus proyecciones de ejecución y saldos del gasto de inversión al cierre del Año Fiscal 2022 por las fuentes de financiamiento Recursos Ordinarios y Recursos por Operaciones Oficiales de Crédito;
+
+Que, en consecuencia, corresponde autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2022, hasta por la suma de S/ 1 486 223 930,00 (MIL CUATROCIENTOS OCHENTA Y SEIS MILLONES DOSCIENTOS VEINTITRÉS MIL
+
+NOVECIENTOS TREINTA Y 00/100 SOLES), con cargo a los recursos del presupuesto institucional de la Presidencia del Consejo de Ministros, el Ministerio de Educación, el Ministerio de Salud, el Ministerio de Vivienda, Construcción y Saneamiento y el Organismo de Formalización de la Propiedad Informal, por las fuentes de financiamiento Recursos Ordinarios y Recursos por Operaciones Oficiales de Crédito, a favor de la Reserva de Contingencia del Ministerio de Economía y Finanzas, en el marco de lo establecido en el numeral 1 de la Cuadragésima Quinta Disposición Complementaria Final de la Ley N° 31365, para ser reorientados a la atención de los gastos asociados a la Emergencia Sanitaria producida por la COVID-19, la reactivación económica, y los gastos a los que se refiere el artículo 53 del Decreto Legislativo N° 1440, así como otros gastos que se dispongan mediante norma con rango de Ley y que deben ser financiados con cargo a los recursos de la Reserva de Contingencia, conforme a lo señalado en el numeral 2 de la Cuadragésima Quinta Disposición Complementaria Final de la Ley N° 31365, Ley de Presupuesto del Sector Público para el Año Fiscal 2022;
+
+De conformidad con lo establecido en los numerales 1 y
+
+4 de la Cuadragésima Quinta Disposición Complementaria Final de la Ley N° 31365, Ley de Presupuesto del Sector Público para el Año Fiscal 2022; y, en los artículos 53 y 54 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público;
+
+DECRETA:
