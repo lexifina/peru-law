@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los siete días del mes de julio del año dos mil veintidós.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+MARIANO GONZÁLEZ FERNÁNDEZ
+Ministro del Interior
