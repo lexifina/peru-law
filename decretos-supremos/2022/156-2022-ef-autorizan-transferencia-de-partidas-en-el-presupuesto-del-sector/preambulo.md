@@ -1,0 +1,61 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 156-2022-EF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, mediante el artículo 1 de la Ley Nº 30556, Ley que aprueba disposiciones de carácter extraordinario para las intervenciones del Gobierno Nacional frente a desastres y que dispone la creación de la Autoridad para la Reconstrucción con Cambios, se declara prioritaria, de interés nacional y necesidad pública la implementación de un Plan Integral para la Reconstrucción con Cambios, con enfoque de gestión del riesgo de desastres, para la reconstrucción y construcción de la infraestructura pública y viviendas afectadas por desastres naturales con un nivel de emergencia 4 y 5, así como para la implementación de soluciones integrales de prevención;
+
+Que, a través del artículo 1 del Decreto Supremo Nº 091-2017-PCM, Decreto Supremo que aprueba el Plan de la Reconstrucción al que se refiere la Ley Nº 30556, Ley que aprueba disposiciones de carácter extraordinario para las intervenciones del Gobierno Nacional frente a desastres y que dispone la creación de la Autoridad para la Reconstrucción con Cambios, se aprueba el Plan Integral para la Reconstrucción con Cambios, en el marco de lo dispuesto en la citada Ley Nº 30556;
+
+Que, el literal d) del numeral 67.1 del artículo 67 de la Ley Nº 31365, Ley de Presupuesto del Sector Público para el Año Fiscal 2022, dispone que se han asignado hasta por la suma de S/ 211 748 435,00 (DOSCIENTOS
+
+ONCE MILLONES SETECIENTOS CUARENTA Y OCHO
+MIL CUATROCIENTOS TREINTA Y CINCO Y 00/100
+SOLES), de los cuales hasta por la suma de S/ 107 497 162,00 (CIENTO SIETE MILLONES CUATROCIENTOS
+
+NOVENTA Y SIETE MIL CIENTO SESENTA Y DOS
+Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, y hasta por la suma de S/ 104 251 273,00 (CIENTO CUATRO MILLONES DOSCIENTOS
+
+CINCUENTA Y UN MIL DOSCIENTOS SETENTA Y
+
+TRES Y 00/100 SOLES), por la fuente de financiamiento Recursos por Operaciones Oficiales de Crédito, en el pliego Presidencia del Consejo de Ministros - Unidad Ejecutora Autoridad para la Reconstrucción con Cambios, para el financiamiento de las intervenciones incluidas en el Plan Integral para la Reconstrucción con Cambios;
+
+asimismo, se autoriza, excepcionalmente, a la Autoridad para la Reconstrucción con Cambios, previa opinión de la Oficina de Presupuesto o la que haga sus veces en la referida Autoridad, y siempre que se asegure el financiamiento de las intervenciones a ser ejecutadas en el marco del Acuerdo Gobierno a Gobierno para el Programa de la Reconstrucción celebrado entre el Departamento de Comercio Internacional del Gobierno del Reino Unido de Gran Bretaña e Irlanda del Norte y la Autoridad para la Reconstrucción con Cambios del Gobierno del Perú, de acuerdo con la programación que establezca dicha Autoridad, a destinar recursos a que se refiere el acápite iii) del literal c) del numeral 67.1 a los fines a que se refiere el literal d) del citado numeral, priorizándose las intervenciones en ejecución a cargo de los Gobiernos Regionales y Gobiernos Locales;
+
+Que, el segundo párrafo del numeral 67.2 del artículo
+
+67 de la Ley Nº 31365, señala que los recursos se transfieren a través de modificaciones presupuestarias en el nivel institucional, las que se aprueban mediante Decreto Supremo refrendado por el Presidente del Consejo de Ministros y por el Ministro de Economía y Finanzas, a solicitud de la Autoridad para la Reconstrucción con Cambios;
+
+Que, el numeral 67.3 del artículo 67 de la Ley Nº 31365, establece que, en el caso de modificación y/o actualización del Plan Integral para la Reconstrucción con Cambios, y/o actualización en el Banco de Inversiones del Sistema Nacional de Programación Multianual y Gestión de Inversiones y/o de existir saldos de libre disponibilidad según proyección al cierre del Año Fiscal
+
+2022 de las intervenciones consignadas en el referido Plan, se autoriza a las entidades del Gobierno Nacional, los Gobiernos Regionales y los Gobiernos Locales, para realizar modificaciones presupuestarias en el nivel institucional a favor del pliego Presidencia del Consejo de Ministros - Unidad Ejecutora Autoridad para la Reconstrucción con Cambios, de conformidad con las disposiciones que para el efecto imparta esta última;
+
+las cuales se aprueban mediante Decreto Supremo refrendado por el Presidente del Consejo de Ministros y por el Ministro de Economía y Finanzas, a solicitud de la Autoridad para la Reconstrucción con Cambios, las que comprenden los recursos a los que se refieren los literales
+
+b) y d) del numeral 67.1, los cuales se destinan a financiar los fines establecidos en los acápites ii y iii del literal c) y el literal d) del numeral 67.1 del artículo 67 de la citada Ley;
+
+Que, mediante los Oficios Nºs 0608 y 00631-2022ARCC/DE, la Autoridad para la Reconstrucción con Cambios solicita una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2022, a favor de cinco (05) pliegos del Gobierno Nacional, de cinco (05) Gobiernos Regionales y de ciento trece (113) Gobiernos Locales, para financiar doscientos seis (206) intervenciones del Plan Integral para la Reconstrucción con Cambios, las cuales corresponden a doscientos dos (202) Intervenciones de Reconstrucción mediante Inversiones (IRI) y a cuatro (04) intervenciones para la elaboración de expedientes técnicos; adjuntando, para dicho efecto, los Informes Nºs 139 y 148-2022-ARCC/ GG/OPP que remite los Informes Nºs 199 y 211-2022ARCC/GG/OPP-LGTG de su Oficina de Planificación y Presupuesto, con los respectivos sustentos; asimismo, mediante los Oficios Nºs 248 y 249-2022-ARCC/GG/OPP la citada Oficina remite información complementaria;
+
+Que, el numeral 8-A.1 del artículo 8-A de la Ley Nº 30556, señala que las intervenciones de reconstrucción que se implementan a través de la ejecución de inversiones se denominan “Intervención de Reconstrucción mediante Inversiones” – IRI, las mismas que no constituyen proyectos de inversión y no les resulta aplicable la fase de Programación Multianual, ni requieren la declaración de viabilidad en el marco del Sistema Nacional de Programación Multianual y Gestión de Inversiones, aprobándose con el solo registro del “Formato Único de Reconstrucción” en el Banco de Inversiones;
+
+Que, asimismo, el numeral 8-A.5 del citado artículo, dispone, en relación a los requerimientos de financiamiento de las IRI, que la Dirección General
+
+de Programación Multianual de Inversiones del Ministerio de Economía y Finanzas emite opinión técnica únicamente respecto al monto actualizado de la inversión y el estado de aprobado de la IRI, según la información registrada en el Banco de Inversiones;
+
+aspecto que se ha verificado para las doscientos dos (202) Intervenciones de Reconstrucción mediante Inversiones (IRI) consignadas en los Oficios Nºs
+
+0608 y 00631-2022-ARCC/DE, conforme a la opinión emitida por la referida Dirección General mediante los Informes Nºs 0214 y 0217-2022-EF/63.04, adjunto a los Memorandos Nºs 0257 y 0262-2022-EF/63.04;
+
+Que, en consecuencia, corresponde autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2022, hasta por la suma de S/ 233 548 060,00 (DOSCIENTOS TREINTA Y TRES
+
+MILLONES QUINIENTOS CUARENTA Y OCHO MIL
+
+SESENTA Y 00/100 SOLES), de la Presidencia del Consejo de Ministros, Unidad Ejecutora Autoridad para la Reconstrucción con Cambios, a favor de cinco (05) pliegos del Gobierno Nacional, de cinco (05) Gobiernos Regionales y de ciento trece (113) Gobiernos Locales, para financiar lo señalado en los considerandos precedentes;
+
+De conformidad con lo establecido en la Ley Nº 30556, Ley que aprueba disposiciones de carácter extraordinario para las intervenciones del Gobierno Nacional frente a desastres y que dispone la creación de la Autoridad para la Reconstrucción con Cambios; y en el literal d) del numeral 67.1 y en los numerales 67.2 y 67.3 del artículo
+
+67 de la Ley Nº 31365, Ley de Presupuesto del Sector Público para el Año Fiscal 2022;
+
+DECRETA:
