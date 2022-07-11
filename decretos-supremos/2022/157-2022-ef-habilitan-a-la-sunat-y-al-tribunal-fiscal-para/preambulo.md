@@ -1,0 +1,30 @@
+# Preámbulo
+
+DECRETO SUPREMO
+nº 157-2022-eF EL PRESIDENTE DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el primer párrafo del inciso f) del artículo 85 del Texto Único Ordenado del Código Tributario, aprobado por Decreto Supremo Nº 133-2013-EF, establece que constituye excepción a la reserva tributaria la información que solicite el Gobierno Central respecto de sus propias acreencias, pendientes o canceladas, por tributos cuya recaudación se encuentre a cargo de la Superintendencia Nacional de Aduanas y de Administración Tributaria–
+
+SUNAT siempre que su necesidad se justifique por norma con rango de Ley o por Decreto Supremo;
+
+Que, el numeral 2 del referido inciso señala que se encuentra comprendido en aquél, la información requerida por las dependencias competentes del Gobierno Central para la defensa de los intereses del Estado Peruano en procesos judiciales o arbitrales, en los cuales este último sea parte;
+
+Que, asimismo se señala que la solicitud de información será presentada por el titular de la dependencia competente del Gobierno Central a través del Ministerio de Economía y Finanzas para la expedición del Decreto Supremo habilitante;
+
+Que, mediante la Ley Nº 28933, se crea el Sistema de Coordinación y Respuesta del Estado en Controversias Internacionales de Inversión, con la finalidad de atender oportuna y adecuadamente las controversias ante tribunales arbitrales internacionales surgidas con inversionistas, quedando sujetas a lo dispuesto en la mencionada Ley todas las Entidades Públicas;
+
+Que, el párrafo 7.1 del artículo 7 de la citada Ley establece que la Comisión Especial integrante de dicho sistema adscrita al Ministerio de Economía y Finanzas tiene por objeto la representación del Estado en las Controversias Internacionales de Inversión;
+
+Que, por su parte, el inciso b) del artículo 8 de la misma Ley establece como función de la referida Comisión Especial, el solicitar informes técnicos a las Entidades Públicas involucradas en una controversia respecto de las materias vinculadas a la misma; asimismo, el literal i) de la referida norma establece como una de las funciones de la Comisión Especial asignar encargos y responsabilidades.
+
+Que, mediante Decreto Supremo Nº 058-2004-EF, se aprueba el Reglamento de la excepción a la reserva tributaria en el caso de información requerida para la defensa de los intereses del Estado Peruano en procesos judiciales o arbitrales a que se refiere el numeral 2 del inciso f) del artículo 85 de la citada norma; el mismo que resulta aplicable a la referida Comisión Especial en tanto tiene la representación del Estado en las Controversias Internacionales de Inversión al amparo del párrafo 7.1 del artículo 7 de la Ley Nº 28933;
+
+Que, la empresa Telefónica S.A. ha presentado una solicitud de arbitraje ante el Centro Internacional de Arreglo de Diferencias Relativas a Inversiones–CIADI, con sede en Washington, D.C., Estados Unidos de América contra la República del Perú, en el marco del Acuerdo de Promoción, Protección Recíproca de Inversiones entre la República del Perú y el Reino de España, relacionados a ciertos actos de la Superintendencia Nacional de Aduanas y de Administración Tributaria–SUNAT y del Tribunal Fiscal;
+
+Que, para una adecuada defensa de los intereses del Estado Peruano en el referido proceso arbitral, resulta necesario solicitar a cualquier instancia de la Superintendencia Nacional de Aduanas y de Administración Tributaria–SUNAT y del Tribunal Fiscal, toda información relacionada a los argumentos planteados por Telefónica S.A que sea relevante para el arbitraje iniciado en contra del Estado Peruano;
+
+De conformidad con lo establecido en el numeral 8 del artículo 118 de la Constitución Política del Perú y en el numeral 2 del inciso f) del artículo 85 del Texto Único Ordenado del Código Tributario;
+
+DECRETA:
