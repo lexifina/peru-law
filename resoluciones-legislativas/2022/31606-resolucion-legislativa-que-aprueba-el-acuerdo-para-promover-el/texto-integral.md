@@ -1,11 +1,22 @@
-resolución legislativa nº 31606 EL CONGRESO DE LA REPÚBLICA;
+PUBLICADA EL 5 DE NOVIEMBRE DE 2022 EN EL DIARIO OFICIAL EL PERUANO
+
+RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL ACUERDO PARA PROMOVER EL
+
+CUMPLIMIENTO DE LAS MEDIDAS INTERNACIONALES DE CONSERVACIÓN Y
+
+ORDENACIÓN POR LOS BUQUES PESQUEROS QUE PESCAN EN ALTA MAR
+
+RESOLUCIÓN LEGISLATIVA 31606
+EL CONGRESO DE LA REPÚBLICA;
 
 Ha dado la Resolución Legislativa siguiente:
 
-resolución legislativa Que aPrueBa el
+RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL ACUERDO PARA PROMOVER EL
 
-ACUERDO PARA PROMOVER EL CUMPLIMIENTO
-De las MeDiDas internacionales De conservación Y orDenación Por los BuQues PesQueros Que Pescan en alta Mar Artículo Único.- Objeto de la Resolución Legislativa Aprúebase el Acuerdo para Promover el Cumplimiento de las Medidas Internacionales de Conservación y Ordenación por los Buques Pesqueros que Pescan en Alta Mar, adoptado mediante Resolución 15/93 de noviembre de 1993 en el marco del período de sesiones de la Conferencia de la Organización de las Naciones Unidas para la Agricultura y la Alimentación.
+CUMPLIMIENTO DE LAS MEDIDAS INTERNACIONALES DE CONSERVACIÓN Y
+
+ORDENACIÓN POR LOS BUQUES PESQUEROS QUE PESCAN EN ALTA MAR
+Artículo Único.- Objeto de la Resolución Legislativa Aprúebase el Acuerdo para Promover el Cumplimiento de las Medidas Internacionales de Conservación y Ordenación por los Buques Pesqueros que Pescan en Alta Mar, adoptado mediante Resolución 15/93 de noviembre de 1993 en el marco del período de sesiones de la Conferencia de la Organización de las Naciones Unidas para la Agricultura y la Alimentación.
 
 Comuníquese al señor Presidente de la República para su promulgación.
 
