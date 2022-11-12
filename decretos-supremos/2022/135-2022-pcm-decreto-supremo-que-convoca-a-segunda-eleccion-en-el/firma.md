@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los diez días del mes de noviembre del año dos mil veintidós.
+
+JOSÉ PEDRO CASTILLO TERRONES
+Presidente de la República
+
+ANÍBAL TORRES VÁSQUEZ
+Presidente del Consejo de Ministros
