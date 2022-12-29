@@ -1,6 +1,6 @@
-# Decreto Legislativo N° 1310, DECRETO LEGISLATIVO QUE APRUEBA MEDIDAS ADICIONALES DE SIMPLIFICACIÓN ADMINISTRATIVA (modificada por la Decreto Legislativo N° 1449: art. 5)
+# Decreto Legislativo N° 1310, DECRETO LEGISLATIVO QUE APRUEBA MEDIDAS ADICIONALES DE SIMPLIFICACIÓN ADMINISTRATIVA (modificada por la Ley N° 31649: art. 9-A)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NjNWQlZCVkI5V1lYWUJYQzlXWUJMSFRNTEhfX1hDV1ZZQkxIWVhWQjlX>
-- Date: 2018-09-17 (día en que rige la Decreto Legislativo N° 1449 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2018-09-16): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31649-TXM.pdf>
+- Date: 2022-12-29 (día en que rige la Ley N° 31649 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2022-12-28): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
 - Text layer: born-digital
-- Units: 10
+- Units: 11
