@@ -1,0 +1,33 @@
+# Preámbulo
+
+Decreto sUPreMo Nº 047-2023-ef LA PRESIDENTA DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el Decreto Legislativo N° 1326, Decreto Legislativo que reestructura el Sistema Administrativo de Defensa Jurídica del Estado y crea la Procuraduría General del Estado, tiene como objeto restructurar el Sistema Administrativo de Defensa Jurídica del Estado y crear la Procuraduría General del Estado como ente rector, a efectos de mantener y preservar la autonomía, uniformidad y coherencia en el ejercicio de la función de los procuradores públicos en el ámbito nacional, supranacional e internacional, así como fortalecer, unificar y modernizar la Defensa Jurídica del Estado;
+
+Que, la Séptima Disposición Complementaria Final del Decreto Legislativo Nº 1326 dispone que la implementación de la Procuraduría General del Estado así como el proceso de transferencia de plazas, personal, recursos presupuestarios, bienes y acervo documentario de las Procuradurías Públicas a la Procuraduría General del Estado se encuentra sujeto al Plan de implementación de la Procuraduría General del Estado, aprobado por Resolución Ministerial del Ministro de Justicia y Derechos Humanos, con opinión previa del Ministerio de Economía y Finanzas en cuanto se refiere a los aspectos presupuestales del referido proceso de transferencia.
+
+En ese sentido, las entidades públicas que cuentan con Procuradurías Públicas y se encuentran comprendidas en el mencionado Plan de Implementación, quedan autorizadas a realizar modificaciones presupuestarla en el nivel institucional a favor de la Procuraduría General del Estado, a efectos de transferir los recursos correspondientes en el marco de dicho Plan. Dichas modificaciones se aprueban mediante decreto supremo refrendado por el ministro de Economía y Finanzas y el ministro de Justicia y Derechos Humanos, a propuesta de este último;
+
+Que, mediante Resolución Ministerial N° 02872022-JUS, se aprobó el Plan de Implementación de la Procuraduría General del Estado; asimismo, mediante Resolución Ministerial N° 0439-2022-JUS, se dispone la ampliación del plazo para culminar la incorporación de la Procuraduría Pública Especializada en Materia Hacendaria, la Procuraduría Pública Especializada en Materia Constitucional y la Procuraduría Pública Especializada Supranacional hasta el 31 de diciembre de 2023, prevista en el numeral VI del Plan de Implementación;
+
+Que, la Vigésima Quinta Disposición Complementaria Final de la Ley N° 31638, Ley de Presupuesto Público del Sector Público para el Año Fiscal 2023, dispone que las modificaciones presupuestarias en el nivel institucional que se requieran realizar, en los pliegos involucrados, como consecuencia de los mecanismos de reforma de la estructura del Estado a los que se refiere el Título III de los “Lineamientos de Organización del Estado”, aprobados mediante el Decreto Supremo 054-2018-PCM, se realizan conforme al mecanismo establecido en el artículo 78 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público;
+
+Que, asimismo, el artículo 78 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público, establece que las modificaciones presupuestarias en el nivel institucional que se requieran realizar como consecuencia, entre otros de la fusión de direcciones, programas, dependencias, Entidades, organismos públicos y comisiones, así como las transferencias de funciones que se efectúen entre Entidades del Poder Ejecutivo como parte de la reforma de la estructura del Estado, de acuerdo con la Ley N° 27658, Ley Marco de Modernización de la Gestión del Estado, se aprueban mediante decreto supremo refrendado por el ministro del sector correspondiente y el ministro de Economía y Finanzas;
+
+Que, mediante el Oficio N° 383-2023-JUS/SG, el Ministerio de Justicia y Derechos Humanos solicita una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2023, con cargo a los recursos de su presupuesto institucional, hasta por la suma de S/ 963 701,00 (NOVECIENTOS SESENTA Y TRES MIL SETECIENTOS UNO Y 00/100 SOLES) a favor de la Procuraduría General del Estado, para financiar la operatividad de la Procuraduría Pública Especializada Supranacional y la Procuraduría Pública Especializada en Materia Constitucional en el año fiscal 2023, en el marco de la Séptima Disposición Complementaria Final del Decreto Legislativo N° 1326, Decreto Legislativo que reestructura el Sistema Administrativo de Defensa Jurídica del Estado y crea la Procuraduría General del Estado; adjuntando para dicho efecto, el Informe N° 0472023-JUS/OGPM de la Oficina General de Planeamiento, Presupuesto y Modernización del referido Ministerio, con los respectivos sustentos. Asimismo, mediante Oficio N° 494-2023-JUS/SG, dicho ministerio remite información complementaria;
+
+Que, mediante el Memorando N° 0147-2023EF/53.04, que adjunta el Informe N° 0083-2023-EF/53.04, la Dirección General de Gestión Fiscal de los Recursos Humanos del Ministerio de Economía y Finanzas señala, en estricta sujeción a la información registrada en el
+
+Aplicativo Informático para el Registro Centralizado de Planillas y de Datos de los Recursos Humanos del Sector Público (AIRHSP) y la información remitida por el Ministerio de Justicia y Derechos Humanos, determina el costo para financiar la continuidad de once (11) servidores bajo el régimen especial de Contratación Administrativa de Servicios (CAS) de la Procuraduría Pública Especializada Supranacional y cuatro (04) servidores bajo el régimen especial de Contratación Administrativa de Servicios (CAS) de la Procuraduría Especializada en Materia Constitucional, para el periodo de marzo a diciembre de 2023;
+
+Que, en consecuencia, corresponde autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2023, hasta por la suma de S/ 963 701,00 (NOVECIENTOS SESENTA Y TRES MIL
+
+SETECIENTOS UNO Y 00/100 SOLES), a favor de la Procuraduría General del Estado, con cargo a la fuente de financiamiento Recursos Ordinarios del presupuesto institucional del Ministerio de Justicia y Derechos Humanos, para los fines señalados en los considerandos precedentes;
+
+De conformidad con lo establecido en la Séptima Disposición Complementaria Final del Decreto Legislativo N° 1326, Decreto Legislativo que reestructura el Sistema Administrativo de Defensa Jurídica del Estado y crea la Procuraduría General del Estado, la Vigésima Quinta Disposición Complementaria Final de la Ley Nº 31638, Ley de Presupuesto del Sector Público para el Año Fiscal
+
+2023 y el artículo 78 del Decreto Legislativo N° 1440, Decreto Legislativo del Sistema Nacional de Presupuesto Público;
+
+DECRETA:
