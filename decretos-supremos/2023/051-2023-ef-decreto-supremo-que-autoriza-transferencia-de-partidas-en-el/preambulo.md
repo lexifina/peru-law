@@ -1,0 +1,32 @@
+# Preámbulo
+
+decreto supremo Nº 051-2023-ef LA PRESIDENTA DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el literal b) del artículo 27 de la Ley N° 31638, Ley de Presupuesto del Sector Público para el Año Fiscal 2023, dispone que se han asignado recursos en el presupuesto institucional del pliego Ministerio de Economía y Finanzas hasta por la suma de S/ 280 000 000,00 (DOSCIENTOS
+
+OCHENTA MILLONES Y 00/100 SOLES), por la fuente de financiamiento Recursos Ordinarios, destinados, exclusivamente, para el financiamiento de los fines del Reconocimiento a la Ejecución de Inversiones (REI);
+
+estableciendo que la transferencia de los recursos autorizados se aprueba mediante decreto supremo refrendado por el Ministro de Economía y Finanzas, a propuesta de la Dirección General de Presupuesto Público, y se incorporan en los gobiernos regionales y gobiernos locales, en la fuente de financiamiento Recursos Ordinarios, para el financiamiento de inversiones en el marco del Sistema Nacional de Programación Multianual y Gestión de Inversiones;
+
+Que, mediante la Resolución Directoral Nº 0016-2022EF/50.01, la Dirección General de Presupuesto Público aprueba la Directiva N° 0004-2022-EF/50.01 “Directiva que establece los Procedimientos para el cumplimiento del indicador correspondiente al segundo tramo establecido al 31 de diciembre de 2022 y la asignación de los recursos del Reconocimiento a la Ejecución de Inversiones del Año Fiscal 2022”, aplicables a los gobiernos regionales y los gobiernos locales;
+
+MUNICIPALIDAD DE SAN JUAN DE MIRAFLORES
+Ordenanza Nº 485/MDSJM.- Fijan la Tasa de Interés Moratorio (TIM) aplicable a las obligaciones tributarias cuya administración y/o recaudación estuviera a cargo de la Municipalidad Distrital de San Juan de Miraflores 14 Acuerdo Nº 018-2023/MDSJM.- Ratifican remuneración mensual de alcaldesa y monto de dieta que vienen percibiendo los regidores del Concejo Distrital de San Juan de Miraflores 15 MUNICIPALIDAD DE SAN MARTÍN DE PORRES D.A. Nº 005-2023/MDSMP.- Prorrogan plazo señalado en el artículo primero del D.A. Nº 001-2023/MDSMP, como fecha máxima para que los Agentes Participantes hagan efectivo el aporte de su Cofinanciamiento 16
+
+Que, el numeral 7.1 del artículo 7 de la Directiva N° 0004-2022-EF/50.01 establece que la transferencia de recursos del Reconocimiento a la Ejecución de Inversiones (REI) por el cumplimiento del indicador correspondiente al segundo tramo se realiza en función al resultado de la verificación del cumplimiento del indicador; dicha transferencia se aprueba mediante decreto supremo, refrendado por el Ministro de Economía y Finanzas en la fuente de financiamiento Recursos Ordinarios;
+
+asimismo, el numeral 7.2 del citado artículo, dispone que la transferencia de recursos a favor de los gobiernos regionales y de los gobiernos locales que cumplan con el indicador del REI correspondiente al segundo tramo, se realiza hasta el 31 de marzo de 2023;
+
+Que, mediante la Resolución Directoral N° 00062023-EF/50.01, la Dirección General de Presupuesto Público aprueba los resultados finales de la verificación de cumplimiento del indicador del Reconocimiento a la Ejecución de Inversiones establecido al 31 de diciembre de 2022 correspondiente al segundo tramo del Año Fiscal 2022, contenidos en los Anexos I “Resultados finales de la verificación de cumplimiento del indicador del Reconocimiento a la Ejecución de Inversiones establecido al 31 de diciembre de 2022 correspondiente al segundo tramo del Año Fiscal 2022 para los Gobiernos Regionales” y II “Resultados finales de la verificación de cumplimiento del indicador del Reconocimiento a la Ejecución de Inversiones establecido al 31 de diciembre de 2022 correspondiente al segundo tramo del Año Fiscal 2022 para los Gobiernos Locales”;
+
+Que, mediante el Oficio N° D000239-2023-PCM-SSFD, la Subsecretaría de Fortalecimiento de la Gestión Descentralizada de la Secretaría de Descentralización de la Presidencia del Consejo de Ministros en cumplimiento de lo dispuesto en la Nonagésima Octava Disposición Complementaria Final de la Ley N° 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, modificada por la Sexta Disposición Complementaria Modificatoria de la Ley N° 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014, remite la información de los gobiernos regionales y gobiernos locales que se encuentran comprendidos en cualquiera de los supuestos señalados en la mencionada Disposición Complementaria Final, la cual se considera para la transferencia de recursos del segundo tramo del Reconocimiento a la Ejecución de Inversiones (REI) del Año Fiscal 2022;
+
+Que, en consecuencia, resulta necesario autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2023, hasta por la suma de S/ 180 000 000,00 (CIENTO OCHENTA MILLONES Y 00/100 SOLES), a favor de los gobiernos regionales y gobiernos locales que han cumplido con el indicador del Reconocimiento a la Ejecución de Inversiones (REI) establecido al 31 de diciembre de 2022 correspondiente al segundo tramo del Año Fiscal 2022, y que no se encuentran incursos en los alcances de la Nonagésima Octava Disposición Complementaria Final de la Ley N° 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, modificada por la Sexta Disposición Complementaria Modificatoria de la Ley N° 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014, según lo informado por la Subsecretaría de Fortalecimiento de la Gestión Descentralizada de la Secretaría de Descentralización de la Presidencia del Consejo de Ministros;
+
+De conformidad con lo establecido en el literal b) del artículo 27 de la Ley Nº 31638, Ley de Presupuesto del Sector Público para el Año Fiscal 2023; en la Nonagésima Octava Disposición Complementaria Final de la Ley N° 29951, Ley de Presupuesto del Sector Público para el Año Fiscal 2013, modificada por la Sexta Disposición Complementaria Modificatoria de la Ley N° 30114, Ley de Presupuesto del Sector Público para el Año Fiscal 2014;
+
+y, en la Directiva N° 0004-2022-EF/50.01 “Directiva que establece los Procedimientos para el cumplimiento del indicador correspondiente al segundo tramo establecido al 31 de diciembre de 2022 y la asignación de los recursos del Reconocimiento a la Ejecución de Inversiones del Año Fiscal 2022”, aprobada mediante Resolución Directoral N° 0016-2022-EF/50.01;
+
+DECRETA:
