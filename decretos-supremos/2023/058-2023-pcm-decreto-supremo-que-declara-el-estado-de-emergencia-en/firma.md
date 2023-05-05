@@ -1,0 +1,79 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los tres días del mes de mayo del año dos mil veintitrés.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+LUIS ALBERTO OTÁROLA PEÑARANDA
+Presidente del Consejo de Ministros
+
+JORGE LUIS CHÁVEZ CRESTA
+Ministro de Defensa
+
+NELLY PAREDES DEL CASTILLO
+Ministra de Desarrollo Agrario y Riego
+
+JULIO JAVIER DEMARTINI MONTES
+Ministro de Desarrollo e Inclusión Social
+
+ALEX ALONSO CONTRERAS MIRANDA
+Ministro de Economía y Finanzas
+
+MAGNET CARMEN MÁRQUEZ RAMÍREZ
+Ministra de Educación
+
+OSCAR ELECTO VERA GARGUREVICH
+Ministro de Energía y Minas
+
+VICENTE ROMERO FERNÁNDEZ
+Ministro del Interior
+
+NANCY TOLENTINO GAMARRA
+Ministra de la Mujer y Poblaciones Vulnerables
+
+ROSA BERTHA GUTIÉRREZ PALOMINO
+Ministra de Salud
+
+PAOLA PIERINA LAZARTE CASTILLO
+Ministra de Transportes y Comunicaciones
+
+HANIA PÉREZ DE CUÉLLAR LUBIENSKA
+Ministra de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE EMERGENCIA
+POR IMPACTO DE DAÑOS A CONSECUENCIA DE INTENSAS
+
+PRECIPITACIONES PLUVIALES
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO SAN MARTIN
+
+BELLAVISTA 1 SAN RAFAEL
+HUALLAGA
+
+2 EL ESLABON
+
+3 SAPOSOA
+LAMAS
+
+4 CAYNARACHI
+
+5 TABALOSOS
+PICOTA
+
+6 PICOTA
+
+7 PUCACACA
+
+8 SAN CRISTOBAL
+
+9 SAN HILARION
+SAN MARTIN
+
+10 CHAZUTA
+
+11 PAPAPLAYA
+
+12 SHAPAJA
+
+TOCACHE 13 SHUNTE
