@@ -1,0 +1,44 @@
+PUBLICADA EL 14 DE JUNIO DE 2023 EN EL DIARIO OFICIAL EL PERUANO
+LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE
+
+ESTABLECER UN NUEVO CRITERIO PARA LA DETERMINACIÓN DEL UMBRAL
+
+DELICTIVO ENTRE DELITO Y FALTA
+LEY 31787
+LA PRESIDENTA DE LA REPÚBLICA
+POR CUANTO:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, A FIN DE
+
+ESTABLECER UN NUEVO CRITERIO PARA LA DETERMINACIÓN DEL UMBRAL
+
+DELICTIVO ENTRE DELITO Y FALTA
+Artículo único.- Modificación del artículo 444 del Código Penal, Decreto Legislativo Se modifica el artículo 444 del Código Penal, Decreto Legislativo 635, en los siguientes términos:
+
+“Artículo 444. Hurto simple y daño El que realiza cualquiera de las conductas previstas en los artículos 185 y 205, cuando la acción recae sobre un bien cuyo valor no sobrepase el diez por ciento de una unidad impositiva tributaria (UIT), será reprimido con prestación de servicios comunitarios de cuarenta a ciento veinte jornadas o con sesenta a ciento ochenta días multa, sin perjuicio de la obligación de restituir el bien sustraído o dañado.
+
+La misma pena se impone si el agente realiza la conducta prevista en el primer párrafo del artículo 189-A, cuando la acción recae sobre ganado cuyo valor no sobrepasa el diez por ciento de una unidad impositiva tributaria (UIT)”.
+
+Comuníquese a la señora Presidenta de la República para su promulgación.
+
+En Lima, a los veinticuatro días del mes de mayo de dos mil veintitrés.
+
+JOSÉ DANIEL WILLIAMS ZAPATA
+Presidente del Congreso de la República
+
+MARTHA LUPE MOYANO DELGADO
+Primera Vicepresidenta del Congreso de la República A LA SEÑORA PRESIDENTA DE LA REPÚBLICA POR TANTO:
+
+Mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los trece días del mes de junio del año dos mil veintitrés.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+LUIS ALBERTO OTÁROLA PEÑARANDA
+Presidente del Consejo de Ministros
