@@ -1,0 +1,6 @@
+# Firma
+
+Dado en la casa de Gobierno, en Lima, dieciséis días del mes de junio del año dos mil veintitrés.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República ANA CECILIA GERVASI DÍAZ Ministra de Relaciones Exteriores
