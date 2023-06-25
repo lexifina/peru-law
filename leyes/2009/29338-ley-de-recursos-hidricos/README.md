@@ -1,6 +1,6 @@
-# Ley N° 29338, LEY DE RECURSOS HIDRÍCOS (modificada por la Decreto Legislativo N° 1285: art. 79)
+# Ley N° 29338, LEY DE RECURSOS HIDRÍCOS (modificada por la Ley N° 31801: art. 27)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01285.pdf>
-- Date: 2016-12-30 (día en que rige la Decreto Legislativo N° 1285 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2016-12-29): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31801-TXM.pdf>
+- Date: 2023-06-25 (día en que rige la Ley N° 31801 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2023-06-24): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"); su texto prevé además: "entra en vigencia al día siguiente de la publicación de su reglamento")
 - Text layer: born-digital
 - Units: 125
