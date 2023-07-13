@@ -1,0 +1,9 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los once días del mes de julio del año dos mil veintitrés.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+NELLY PAREDES DEL CASTILLO
+Ministra de Desarrollo Agrario y Riego
