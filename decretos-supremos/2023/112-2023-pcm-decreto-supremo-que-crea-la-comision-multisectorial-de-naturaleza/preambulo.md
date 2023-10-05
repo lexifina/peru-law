@@ -1,0 +1,34 @@
+# Preámbulo
+
+DECRETO SUPREMO
+Nº 112-2023-PCM LA PRESIDENTA DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, conforme a lo dispuesto en el artículo 17 de la Ley Nº 29158, Ley Orgánica del Poder Ejecutivo, la Presidencia del Consejo de Ministros es el Ministerio responsable de la coordinación de las políticas nacionales y sectoriales del Poder Ejecutivo, y coordina las relaciones con los demás Poderes del Estado, los organismos constitucionales, gobiernos regionales, gobiernos locales y la sociedad civil;
+
+Que, el artículo 43 de la citada Ley, establece que los Sistemas son los conjuntos de principios, normas, procedimientos, técnicas e instrumentos mediante los cuales se organizan las actividades de la Administración Pública que requieren ser realizadas por todas o varias entidades de los Poderes del Estado, los organismos constitucionales y los niveles de gobierno;
+
+Que, el artículo 46 de la norma invocada, precisa que los sistemas administrativos tienen por finalidad regular la utilización de los recursos de las entidades de la administración pública, promoviendo la eficacia y eficiencia en su uso, son de aplicación nacional y están referidos a las siguientes materias: Gestión de Recursos Humanos, Abastecimiento, Presupuesto Público, Tesorería, Endeudamiento Público, Contabilidad, Inversión Pública, Planeamiento Estratégico, Defensa Judicial del Estado, Control y, Modernización de la Gestión Pública. Asimismo, señala entre otros aspectos, que el Poder Ejecutivo tiene la rectoría de los Sistemas Administrativos, con excepción del Sistema Nacional de Control; precisando además, que el Sistema Nacional de Planeamiento Estratégico se rige por la ley de la materia y, en ejercicio de la rectoría, el Poder Ejecutivo es responsable de reglamentar y operar los Sistemas Administrativos, aplicables a todas las entidades de la Administración Pública, independientemente de su nivel de gobierno y con arreglo a la Ley de Procedimiento Administrativo General. Dicha disposición no afecta la autonomía de los Organismos Constitucionales, con arreglo a la Constitución Política del Perú y a sus respectivas Leyes Orgánicas;
+
+Que, de conformidad con lo dispuesto en el artículo 5-A de la Ley Nº 27658, Ley Marco de Modernización de la Gestión del Estado, la Presidencia del Consejo de Ministros, a través de la Secretaría de Gestión Pública, ejerce la rectoría del Sistema Administrativo de Modernización de la Gestión Pública, el cual tiene por finalidad velar por la calidad de la prestación de los bienes y servicios; propiciar la simplificación administrativa; promover y mejorar la calidad en las regulaciones en el ámbito de competencia de la Presidencia del Consejo de Ministros; el gobierno abierto; la coordinación interinstitucional; la racionalidad de la estructura, organización y funcionamiento del Estado; y la búsqueda de mejoras en la productividad y en la gestión de procesos; la evaluación de riesgos de gestión y la gestión del conocimiento, hacia la obtención de resultados;
+
+Que, el numeral 9.1 del artículo 9 del Reglamento del Sistema Administrativo de Modernización de la Gestión Pública, aprobado por el Decreto Supremo Nº 123-2018-PCM, establece que la Presidencia del Consejo de Ministros, en el marco de la rectoría del Sistema Administrativo de Modernización de la Gestión Pública, propicia con los entes rectores de los sistemas administrativos espacios de armonización a fin de articular, simplificar y actualizar los sistemas administrativos;
+
+Que, la Política Nacional de Modernización de la Gestión Pública al 2030, aprobada mediante Decreto Supremo Nº 103-2022-PCM, contiene, entre otros, el grafico Nº 01: Árbol de problemas de la PNMGP al 2030 y los cuadros Nº 03: Objetivos prioritarios, indicadores y lineamientos, y Nº 04: Objetivos Prioritarios, Lineamientos y Actividades Operativas de la PNMGP al 2030, de los cuales se desprende que uno de los puntos críticos que sigue debilitando la operación de las entidades públicas es el limitado funcionamiento de los sistemas administrativos, que muchas veces terminan siendo los principales obstáculos para la provisión de bienes y servicios a favor de las personas, debiendo buscar mejorar el funcionamiento y articulación de los sistemas administrativos para facilitar la labor que realizan los servidores civiles en cada una de las entidades públicas, así como generar condiciones adecuadas para poder implementar intervenciones que respondan a las necesidades y expectativas de las personas;
+
+Que, el artículo 35 de la Ley Nº 29158, concordante con el numeral 21.1 del artículo 21 de los Lineamientos de Organización del Estado, aprobados por Decreto Supremo Nº 054-2018-PCM, establece que las Comisiones del Poder Ejecutivo son órganos que se crean para cumplir con las funciones de seguimiento, supervisión, fiscalización, propuesta o emisión de informes, que deben servir de base para las decisiones de otras entidades.
+
+Sus conclusiones carecen de efectos jurídicos frente a terceros. No tienen personería jurídica ni administración propia y están integradas a una entidad pública;
+
+Que, el numeral 3 del artículo 36 de la citada Ley, dispone que las Comisiones Multisectoriales de naturaleza permanente, se crean con fines específicos para cumplir funciones de seguimiento, fiscalización, o emisión de informes técnicos. Se crean formalmente mediante decreto supremo refrendado por el Presidente del Consejo de Ministros y los titulares de los Sectores involucrados y cuentan con un Reglamento Interno aprobado por Resolución Ministerial del Sector al cual dependen;
+
+Que, mediante el artículo 3 del Decreto Legislativo Nº 1554, Decreto Legislativo que modifica la Ley Nº 27658, Ley Marco de Modernización de la Gestión del Estado, se incorpora la Décima Disposición Complementaria y Final en la Ley Nº 27658, Ley Marco de Modernización de la Gestión del Estado, por la cual se dispone crear una Comisión Multisectorial de carácter permanente, dependiente de la Presidencia del Consejo de Ministros e integrada por los rectores de los sistemas administrativos, con el objeto de proponer medidas y acciones de mejora, así como efectuar el seguimiento, vinculadas a la articulación y fortalecimiento de los sistemas administrativos y uso más eficiente de los recursos públicos;
+
+Con la opinión técnica favorable de la Secretaría de Gestión Pública de la Presidencia del Consejo de Ministros;
+
+De conformidad con lo dispuesto en el numeral 8) del artículo 118 de la Constitución Política del Perú; la Ley Nº 29158, Ley Orgánica del Poder Ejecutivo; la Ley Nº 27658, Ley Marco de Modernización de la Gestión del Estado;
+
+el Decreto Supremo Nº 123-2018-PCM, que aprueba el Reglamento del Sistema Administrativo de Modernización de la Gestión Pública; y, el Decreto Supremo Nº 054-2018PCM, Decreto Supremo que aprueba los Lineamientos de Organización del Estado;
+
+DECRETA:
