@@ -1,6 +1,6 @@
-# Ley N° 27073, LEY DE SERVICIOS INDUSTRIALES DE LA MARINA S.A. SIMA-PERU S.A
+# Ley N° 27073, LEY DE SERVICIOS INDUSTRIALES DE LA MARINA S.A. SIMA-PERU S.A (modificada por la Ley N° 31912: art. 12, 13, 15, 16, 18)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/Leyes/27073.pdf>
-- Date: 1999-03-27 (día siguiente de su publicación en el diario oficial El Peruano (1999-03-26): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31912-TXM.pdf>
+- Date: 2024-01-01 (día en que rige la Ley N° 31912 que la modifica: fecha fijada en su propio texto: "entra en vigencia a partir del 1 de enero de 2024")
 - Text layer: decoded from the PDF's embedded glyph outlines
 - Units: 28
