@@ -1,0 +1,29 @@
+# Preámbulo
+
+decreto supremo N° 067-2024-EF LA PRESIDENTA DE LA REPÚBLICA
+
+CONSIDERANDO:
+
+Que, el numeral 1 de la Centésima Décima Octava Disposición Complementaria Final de la Ley N° 31953, Ley de Presupuesto del Sector Público para el Año Fiscal 2024, autoriza, durante el Año Fiscal 2024, a las entidades del Gobierno Nacional que cuenten con recursos públicos asignados en su presupuesto institucional para la ejecución de las inversiones en el marco del Sistema Nacional de Programación Multianual y Gestión de Inversiones a cargo de los gobiernos regionales y los gobiernos locales, incluidas en el Anexo VI de la citada ley, por la fuente de financiamiento Recursos Ordinarios, para aprobar modificaciones presupuestarias en el nivel institucional, mediante decreto supremo refrendado por el ministro de Economía y Finanzas y el ministro del sector correspondiente, a propuesta de este último, previa suscripción de convenio, el cual debe suscribirse por el costo total de la inversión o monto pendiente de financiamiento respecto al costo total de la inversión y debe precisar i) el presupuesto multianual requerido hasta la culminación de la inversión y, ii) los montos a financiar en cada año fiscal por parte del Gobierno Nacional y, de corresponder, por los gobiernos regionales y los gobiernos locales, sin demandar recursos adicionales al Tesoro Público; asimismo, dispone que los decretos supremos que aprueban las transferencias de recursos en el marco de la citada disposición se publican hasta el
+
+30 de abril de 2024 y las propuestas de decreto supremo correspondientes solo pueden ser presentadas al Ministerio de Economía y Finanzas hasta el 29 de marzo de 2024;
+
+Que, asimismo, el numeral 2 de la Centésima Décima Octava Disposición Complementaria Final de la Ley N° 31953, establece, entre otros, que las inversiones bajo el ámbito del Sistema Nacional de Programación Multianual y Gestión de Inversiones cuyo financiamiento sea propuesto en el marco de la citada disposición, deben contar con la opinión favorable de la Oficina de Programación Multianual de Inversiones del Sector o la que haga sus veces, y/o la unidad orgánica competente, según corresponda, sobre el cumplimiento de las normas técnicas y criterios de priorización aprobados por el Sector, y respecto a su registro en la Cartera de Inversiones del Programa Multianual de Inversiones del Sector, a fin de verificar que se encuentren alineadas con los objetivos priorizados, metas e indicadores establecidos en la Programación Multianual de Inversiones. Para el caso de las referidas inversiones que no cuenten con expediente técnico o documento equivalente, la transferencia de recursos se efectúa solo para financiar la elaboración de dichos documentos, y deben cumplir con las condiciones señaladas en el numeral precedente;
+
+Que, el numeral 3 de la Centésima Décima Octava Disposición Complementaria Final de la Ley N° 31953, establece que las entidades del Gobierno Nacional que transfieran recursos en el marco de la presente disposición son responsables de la verificación y seguimiento, lo que incluye el avance físico y financiero de los recursos, del cumplimiento de las acciones contenidas en el convenio y en el cronograma de ejecución de las inversiones en el marco del Sistema Nacional de Programación Multianual y Gestión de Inversiones;
+
+Que, mediante el Oficio N° 0705-2024-MTC/04, el Ministerio de Transportes y Comunicaciones solicita una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2024, con cargo a
+
+los recursos de su presupuesto institucional a favor de diversos gobiernos locales para financiar la ejecución de diez (10) inversiones en materia de infraestructura vial, de conformidad con lo dispuesto en la Centésima Décima Octava Disposición Complementaria Final de la Ley N° 31953, Ley de Presupuesto del Sector Público para el Año Fiscal 2024; adjuntando, para dicho efecto, el Informe N° 0119-2024-MTC/09.03 de la Oficina de Presupuesto y el Informe N° 0092-2024-MTC/09.02 de la Oficina de Inversiones, de la Oficina General de Planeamiento y Presupuesto del citado Ministerio, con el sustento correspondiente. Asimismo, mediante los Oficios N° 0104-2024-MTC/09 y N°0127-2024-MTC/09, la Oficina General de Planeamiento y Presupuesto del Ministerio de Transporte y Comunicaciones adjunta los Informes N° 0165-2024-MTC/09.03 y N° 0197-2024MTC/09.03 de la Oficina de Presupuesto del citado Ministerio y el Informe N° 231-2024-MTC/21.OPP de la Oficina de Planeamiento y Presupuesto de Provias Descentralizado; así como información complementaria;
+
+Que, mediante el Memorando N° 0200-2024EF/63.04, la Dirección General de Programación Multianual de Inversiones del Ministerio de Economía y Finanzas remite el Informe N° 0096-2024-EF/63.04 de la Dirección de Gestión de Inversiones, en el cual señala que 09 (nueve) inversiones se encuentran enmarcadas en las disposiciones del Sistema Nacional de Programación Multianual y Gestión de Inversiones, en base a los registros en el aplicativo informático del Banco de Inversiones, y sobre las cuales no presentan comentarios;
+
+Que, en consecuencia, corresponde autorizar una Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2024, hasta por la suma de S/ 14 717 740,00, (CATORCE MILLONES
+
+SETECIENTOS DIECISIETE MIL SETECIENTOS
+
+CUARENTA Y 00/100 SOLES), con cargo a los recursos del presupuesto institucional del Ministerio de Transportes y Comunicaciones, a favor de diversos gobiernos locales, en el marco de lo establecido en la Centésima Décima Octava Disposición Complementaria Final de la Ley N° 31953, Ley de Presupuesto del Sector Público para el Año Fiscal 2024, para los fines señalados en los considerandos precedentes;
+
+De conformidad con lo establecido en la Centésima Décima Octava Disposición Complementaria Final de la Ley N° 31953, Ley de Presupuesto del Sector Público para el Año Fiscal 2024;
+
+DECRETA:
