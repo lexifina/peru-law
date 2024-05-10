@@ -1,6 +1,6 @@
-# Ley N° 29344, LEY MARCO DE ASEGURAMIENTO UNIVERSAL EN SALUD
+# Ley N° 29344, LEY MARCO DE ASEGURAMIENTO UNIVERSAL EN SALUD (modificada por la Ley N° 32016: art. 3)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/Fzn8g61zKxM91ei_D-yThX/*/334935-1.pdf>
-- Date: 2009-04-10 (día siguiente de su publicación en el diario oficial El Peruano (2009-04-09): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32016-TXM.pdf>
+- Date: 2024-05-10 (día en que rige la Ley N° 32016 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2024-05-09): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
 - Text layer: born-digital
 - Units: 22
