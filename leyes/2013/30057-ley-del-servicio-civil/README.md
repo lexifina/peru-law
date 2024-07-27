@@ -1,6 +1,6 @@
-# Ley N° 30057, LEY DEL SERVICIO CIVIL (modificada por la Decreto Legislativo N° 1602: art. 24, 84, 95)
+# Ley N° 30057, LEY DEL SERVICIO CIVIL (modificada por la Ley N° 32103: art. 17)
 
-- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/1MUJmxv34xyAJDztK9DKwB/*/2246611-1.PDF>
-- Date: 2023-12-22 (día en que rige la Decreto Legislativo N° 1602 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2023-12-21): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32103-TXM.pdf>
+- Date: 2024-07-27 (día en que rige la Ley N° 32103 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2024-07-26): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"); su texto prevé además: "entra en vigencia a partir del día siguiente de la publicación en el diario oficial El Peruano del Decreto Supremo que modifica el Reglamento de la Ley 30356 en")
 - Text layer: born-digital
 - Units: 98
