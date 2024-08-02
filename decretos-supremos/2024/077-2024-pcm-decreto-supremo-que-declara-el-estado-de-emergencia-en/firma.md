@@ -1,0 +1,74 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los treinta y un días del mes de julio del año dos mil veinticuatro.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+GUSTAVO LINO ADRIANZÉN OLAYA
+Presidente del Consejo de Ministros
+
+JUAN CARLOS CASTRO VARGAS
+Ministro del Ambiente
+
+WALTER ENRIQUE ASTUDILLO CHAVEZ
+Ministro de Defensa
+
+ÁNGEL MANUEL MANERO CAMPOS
+Ministro de Desarrollo Agrario y Riego
+
+MORGAN NICCOLO QUERO GAIME
+Ministro de Educación
+
+ROMULO MUCHO MAMANI
+Ministro de Energía y Minas
+
+JUAN JOSÉ SANTIVAÑEZ ANTÚNEZ
+Ministro del Interior
+
+SERGIO GONZÁLEZ GUERRERO
+Ministro de la Producción
+
+CÉSAR HENRY VÁSQUEZ SÁNCHEZ
+Ministro de Salud
+
+HANIA PÉREZ DE CUÉLLAR LUBIENSKA
+Ministra de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE
+
+EMERGENCIA POR PELIGRO INMINENTE ANTE
+
+CONTAMINACIÓN HÍDRICA
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO
+
+AREQUIPA ISLAY
+
+1 PUNTA DE BOMBON
+
+2 COCACHACRA
+
+3 DEAN VALDIVIA
+
+4 MOLLENDO
+
+5 ISLAY
+
+6 MEJIA
+MOQUEGUA
+GENERAL
+SANCHEZ
+CERRO
+
+7 CHOJATA
+
+8 MATALAQUE
+
+9 QUINISTAQUILLAS
+
+10 OMATE
+
+11 COALAQUE
+
+12 LA CAPILLA
