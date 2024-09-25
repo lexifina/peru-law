@@ -1,0 +1,34 @@
+# Preámbulo
+
+DECRETO LEGISLATIVO
+Nº 1661 LA PRESIDENTA DE LA REPÚBLICA POR CUANTO:
+
+Que, el artículo 21 de la Constitución Política del Perú señala que los yacimientos y restos arqueológicos, construcciones, monumentos, lugares, documentos bibliográficos y de archivo, objetos artísticos y testimonios de valor histórico, expresamente declarados bienes culturales, y provisionalmente los que se presumen como tales, son patrimonio cultural de la Nación, independientemente de su condición de propiedad privada o pública. Están protegidos por el Estado;
+
+Que, por la Ley Nº 29565, Ley de creación del Ministerio de Cultura y su modificatoria, se crea el Ministerio de Cultura, como organismo del Poder Ejecutivo con personería jurídica de derecho público, estableciéndose las áreas programáticas de acción sobre las cuales ejerce sus competencias y atribuciones para el logro de los objetivos y metas del Estado;
+
+Que, los artículos 4 y 7 de la Ley Nº 29565, señalan que, entre las áreas programáticas de acción del Ministerio de Cultura, se encuentran aquellas vinculadas al Patrimonio Cultural de la Nación; siendo una función exclusiva del Ministerio de Cultura realizar, entre otras, acciones de declaración, generación de catastro, delimitación, actualización catastral, investigación, protección, conservación, puesta en valor, promoción y difusión del Patrimonio Cultural de la Nación;
+
+Que, en este sentido, el artículo IV del Título Preliminar de la Ley Nº 28296, Ley General del Patrimonio Cultural de la Nación, dispone que es de interés social y de necesidad pública la identificación, generación de catastro, delimitación, actualización catastral, registro, inventario, declaración, protección, restauración, investigación, conservación, puesta en valor y difusión del Patrimonio Cultural de la Nación y su restitución en los casos pertinentes;
+
+Que, a través de la Política Nacional de Cultura al 2030, aprobada mediante el Decreto Supremo Nº 0092020-MC, se han establecido objetivos prioritarios que concretarán las intervenciones del sector, siendo uno de ellos el Objetivo Prioritario Nº 5 vinculado a fortalecer la protección y salvaguardia del patrimonio cultural para su uso social;
+
+Que, el Congreso de la República, mediante el subnumeral 2.1.19 del numeral 2.1 del artículo 2 de la Ley Nº 32089, Ley que delega en el Poder Ejecutivo la facultad de legislar en materias de reactivación económica, simplificación y calidad regulatoria, actividad empresarial del Estado, seguridad ciudadana y defensa nacional, ha delegado en el Poder Ejecutivo, por el plazo de noventa (90) días calendario, la facultad de legislar en materia de fortalecimiento, simplificación y calidad regulatoria en materia de inversión pública, privada y público-privada, y gestión de servicios públicos, con el objetivo de regular el saneamiento físico legal automático de zonas arqueológicas declaradas Patrimonio Cultural de la Nación, a efectos de facilitar la inversión público o privada, y facilitar la conservación, restauración y su puesta en valor;
+
+Que, en este sentido, resulta necesario contar con un marco normativo que implemente el saneamiento físico legal automático para zonas arqueológicas declaradas Patrimonio Cultural de la Nación, a efectos de facilitar la inversión público o privada, y facilitar la conservación, restauración y su puesta en valor;
+
+Que, en virtud al numeral 18 del inciso 28.1 del artículo 28 del Reglamento que desarrolla el Marco Institucional que rige el Proceso de Mejora de la Calidad Regulatoria y establece los Lineamientos Generales para la aplicación del Análisis de Impacto Regulatorio Ex Ante, aprobado por Decreto Supremo Nº 063-2021PCM, la presente norma se considera excluida del alcance del AIR Ex Ante por la materia que comprende consistente en simplificar el proceso que sigue el Ministerio de Cultura para lograr el saneamiento de los bienes inmuebles prehispánicos;
+
+De conformidad con lo establecido en el artículo 104 de la Constitución Política del Perú; y, en el ejercicio de las facultades delegadas en el sub numeral 2.1.19 del numeral 2.1 del artículo 2 de la Ley Nº 32089, Ley que delega en el Poder Ejecutivo la facultad de legislar en materias de reactivación económica, simplificación y calidad regulatoria, actividad empresarial del Estado, seguridad ciudadana y defensa nacional;
+
+Con el voto aprobatorio del Consejo de Ministros; y Con cargo a dar cuenta al Congreso de la República;
+
+Ha dado el Decreto Legislativo siguiente:
+
+DECRETO LEGISLATIVO QUE REGULA EL
+
+SANEAMIENTO FÍSICO LEGAL AUTOMÁTICO
+DE ZONAS ARQUEOLÓGICAS DECLARADAS
+
+PATRIMONIO CULTURAL DE LA NACIÓN A EFECTO
+DE FACILITAR LA INVERSIÓN PÚBLICA O PRIVADA
