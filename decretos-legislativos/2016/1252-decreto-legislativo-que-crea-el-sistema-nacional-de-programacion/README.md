@@ -1,6 +1,6 @@
-# Decreto Legislativo N° 1252, DECRETO LEGISLATIVO QUE CREA EL SISTEMA NACIONAL DE PROGRAMACIÓN MULTIANUAL Y GESTIÓN DE INVERSIONES Y DEROGA LA LEY 27293, LEY DEL SISTEMA NACIONAL DE INVERSIÓN PÚBLICA
+# Decreto Legislativo N° 1252, DECRETO LEGISLATIVO QUE CREA EL SISTEMA NACIONAL DE PROGRAMACIÓN MULTIANUAL Y GESTIÓN DE INVERSIONES Y DEROGA LA LEY 27293, LEY DEL SISTEMA NACIONAL DE INVERSIÓN PÚBLICA (modificada por la Decreto Legislativo N° 1664: art. 3, 3-A)
 
-- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01252.pdf>
-- Date: 2016-12-02 (día siguiente de su publicación en el diario oficial El Peruano (2016-12-01): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"); su texto prevé además: "entra en vigencia al día siguiente de la publicación de su Reglamento")
+- Source: Congreso de la República del Perú (Archivo Digital de la Legislación del Perú), <https://epdoc2.elperuano.pe/EpPo/DescargaINDA.asp?Referencias=NDNUTVRNVE1UTUxIWVhZQlRNTEhZQkxIUzhfX0xIVkJZQlhDTEhTOExI>
+- Date: 2024-09-25 (día en que rige la Decreto Legislativo N° 1664 que la modifica: día siguiente de su publicación en el diario oficial El Peruano (2024-09-24): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"))
 - Text layer: born-digital
-- Units: 5
+- Units: 6
