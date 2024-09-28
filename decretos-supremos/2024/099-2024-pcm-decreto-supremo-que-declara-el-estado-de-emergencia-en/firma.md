@@ -1,0 +1,97 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los veinticinco días del mes de setiembre del año dos mil veinticuatro.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+GUSTAVO LINO ADRIANZÉN OLAYA
+Presidente del Consejo de Ministros
+
+JUAN CARLOS CASTRO VARGAS
+Ministro del Ambiente
+
+WALTER ENRIQUE ASTUDILLO CHÁVEZ
+Ministro de Defensa y Encargado del despacho del Ministerio de Economía y Finanzas
+
+JULIO JAVIER DEMARTINI MONTES
+Ministro de Desarrollo e Inclusión Social
+
+ÁNGEL MANUEL MANERO CAMPOS
+Ministro de Desarrollo Agrario y Riego
+
+MORGAN NICCOLO QUERO GAIME
+Ministro de Educación
+
+JUAN JOSÉ SANTIVÁÑEZ ANTÚNEZ
+Ministro del Interior
+
+ANGELA TERESA HERNANDEZ CAJO
+Ministra de la Mujer y Poblaciones Vulnerables
+
+DANIEL YSAU MAURATE ROMERO
+Ministro de Trabajo y Promoción del Empleo Encargado del despacho del Ministerio de Salud
+
+DURICH FRANCISCO WHITTEMBURY TALLEDO
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE
+
+EMERGENCIA POR IMPACTO DE DAÑOS A
+
+CONSECUENCIA DE INCENDIOS FORESTALES
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO CAJAMARCA
+
+CHOTA 1 QUEROCOTO
+
+CONTUMAZA 2 GUZMANGO
+
+HUALGAYOC 3 BAMBAMARCA
+JAEN
+
+4 PUCARA
+
+5 SAN FELIPE
+
+6 SAN JOSE DEL ALTO
+
+7 SANTA ROSA
+SAN IGNACIO
+
+8 LA COIPA
+
+9 TABACONAS
+SAN MIGUEL
+
+10 CATILLUC
+
+11 LLAPA
+
+12 SAN SILVESTRE DE
+COCHAN
+
+SANTA CRUZ 13 CATACHE
+HUANUCO
+
+AMBO 14 CONCHAMARCA
+HUAMALIES
+
+15 JACAS GRANDE
+
+16 TANTAMAYO
+
+HUANUCO 17 QUISQUI (KICHKI)
+LAURICOCHA
+
+18 BAÑOS
+
+19 JESUS
+
+20 SAN MIGUEL DE CAURI
+
+LEONCIO PRADO 21 PUEBLO NUEVO
+
+PACHITEA 22 MOLINO
+
+LAMBAYEQUE FERREÑAFE 23 INCAHUASI
