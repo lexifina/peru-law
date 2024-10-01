@@ -1,0 +1,61 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los treinta días del mes de setiembre del año dos mil veinticuatro.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+GUSTAVO LINO ADRIANZÉN OLAYA
+Presidente del Consejo de Ministros
+
+WALTER ENRIQUE ASTUDILLO CHÁVEZ
+Ministro de Defensa
+
+ÁNGEL MANUEL MANERO CAMPOS
+Ministro de Desarrollo Agrario y Riego
+
+JUAN JOSÉ SANTIVÁÑEZ ANTÚNEZ
+Ministro del Interior
+
+CÉSAR HENRY VÁSQUEZ SÁNCHEZ
+Ministro de Salud
+
+DURICH FRANCISCO WHITTEMBURY TALLEDO
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS A SER CONSIDERADOS EN LA PRÓRROGA
+DEL ESTADO DE EMERGENCIA POR PELIGRO
+
+INMINENTE ANTE CONTAMINACIÓN HÍDRICA.
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO
+
+AREQUIPA ISLAY
+
+1 PUNTA DE BOMBON
+
+2 COCACHACRA
+
+3 DEAN VALDIVIA
+
+4 MOLLENDO
+
+5 ISLAY
+
+6 MEJIA
+MOQUEGUA
+GENERAL
+SANCHEZ
+CERRO
+
+7 CHOJATA
+
+8 MATALAQUE
+
+9 QUINISTAQUILLAS
+
+10 OMATE
+
+11 COALAQUE
+
+12 LA CAPILLA
