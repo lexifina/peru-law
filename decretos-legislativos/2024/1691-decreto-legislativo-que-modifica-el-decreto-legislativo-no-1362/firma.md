@@ -1,0 +1,16 @@
+# Firma
+
+POR TANTO:
+
+Mando se publique y cumpla, dando cuenta al
+
+Dado en la Casa de Gobierno, en Lima, a los dos días del mes de octubre del año dos mil veinticuatro.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+GUSTAVO LINO ADRIANZÉN OLAYA
+Presidente del Consejo de Ministros
+
+JOSÉ BERLEY ARISTA ARBILDO
+Ministro de Economía y Finanzas
