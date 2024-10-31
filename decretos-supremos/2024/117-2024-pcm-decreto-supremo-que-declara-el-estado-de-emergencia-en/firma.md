@@ -1,0 +1,113 @@
+# Firma
+
+Dado en la Casa de Gobierno, en Lima, a los treinta días del mes de octubre del año dos mil veinticuatro.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+GUSTAVO LINO ADRIANZÉN OLAYA
+Presidente del Consejo de Ministros
+
+WALTER ENRIQUE ASTUDILLO CHÁVEZ
+Ministro de Defensa
+
+ÁNGEL MANUEL MANERO CAMPOS
+Ministro de Desarrollo Agrario y Riego y Encargado del Despacho del Ministerio de Desarrollo e Inclusión Social
+
+JUAN JOSÉ SANTIVÁÑEZ ANTÚNEZ
+Ministro del Interior
+
+EDUARDO MELCHOR ARANA YSA
+Ministro de Justicia y Derechos Humanos Encargado del Despacho del Ministerio de Educación
+
+SERGIO GONZALEZ GUERRERO
+Ministro de la Producción
+
+CÉSAR HENRY VÁSQUEZ SÁNCHEZ
+Ministro de Salud
+
+DURICH FRANCISCO WHITTEMBURY TALLEDO
+Ministro de Vivienda, Construcción y Saneamiento ANEXO
+
+DISTRITOS DECLARADOS EN ESTADO DE
+
+EMERGENCIA POR PELIGRO INMINENTE ANTE
+
+DÉFICIT HÍDRICO
+
+DEPARTAMENTO PROVINCIA Nº DISTRITO PIURA AYABACA
+
+1 JILILI
+
+2 MONTERO
+
+3 PACAIPAMPA
+
+4 SICCHEZ
+HUANCABAMBA
+
+5 CANCHAQUE
+
+6 SAN MIGUEL DE EL
+FAIQUE
+
+7 SONDORILLO
+MORROPON
+
+8 BUENOS AIRES
+
+9 CHALACO
+
+10 CHULUCANAS
+
+11 LA MATANZA
+
+12 SANTA CATALINA DE
+MOSSA
+
+13 SANTO DOMINGO
+
+14 SALITRAL
+PAITA
+
+15 AMOTAPE
+
+16 EL ARENAL
+
+17 LA HUACA
+
+18 PAITA
+
+19 TAMARINDO
+
+20 VICHAYAL
+PIURA
+
+21 CURA MORI
+
+22 EL TALLAN
+
+23 LA ARENA
+
+24 LA UNION
+
+25 LAS LOMAS
+
+26 PIURA
+
+27 TAMBO GRANDE
+
+28 VEINTISEIS DE OCTUBRE
+SULLANA
+
+29 LANCONES
+
+30 MARCAVELICA
+
+31 QUERECOTILLO
+
+32 SALITRAL
+
+33 SULLANA
+
+TALARA 34 EL ALTO
