@@ -1,0 +1,43 @@
+PUBLICADA EL 22 DE MARZO DE 2025 EN EL DIARIO OFICIAL EL PERUANO
+LEY QUE DEROGA LA LEY 27600 —LEY QUE SUPRIME FIRMA Y ESTABLECE
+
+PROCESO DE REFORMA CONSTITUCIONAL— Y RESTITUYE LA FIRMA DEL
+
+PRESIDENTE ALBERTO FUJIMORI FUJIMORI EN LA CONSTITUCIÓN POLÍTICA DEL
+
+PERÚ DE 1993
+LEY 32265
+LA PRESIDENTA DE LA REPÚBLICA POR CUANTO:
+
+EL CONGRESO DE LA REPÚBLICA;
+
+Ha dado la Ley siguiente:
+
+LEY QUE DEROGA LA LEY 27600 —LEY QUE SUPRIME FIRMA Y ESTABLECE
+
+PROCESO DE REFORMA CONSTITUCIONAL— Y RESTITUYE LA FIRMA DEL
+
+PRESIDENTE ALBERTO FUJIMORI FUJIMORI EN LA CONSTITUCIÓN POLÍTICA DEL
+
+PERÚ DE 1993
+Artículo único. Derogación de ley y restitución de firma Se deroga la Ley 27600 —Ley que suprime firma y establece proceso de reforma constitucional—, y, en consecuencia, se restituye la firma de Alberto Fujimori Fujimori —Presidente Constitucional de la República— en el texto de la Constitución Política del Perú de 1993.
+
+Comuníquese a la señora Presidenta de la República para su promulgación.
+
+En Lima, a los siete días del mes de marzo de dos mil veinticinco.
+
+EDUARDO SALHUANA CAVIDES
+Presidente del Congreso de la República
+
+CARMEN PATRICIA JUÁREZ GALLEGOS
+Primera Vicepresidenta del Congreso de la República A LA SEÑORA PRESIDENTA DE LA REPÚBLICA POR TANTO:
+
+Mando se publique y cumpla.
+
+Dado en la Casa de Gobierno, en Lima, a los veintiún días del mes de marzo del año dos mil veinticinco.
+
+DINA ERCILIA BOLUARTE ZEGARRA
+Presidenta de la República
+
+GUSTAVO LINO ADRIANZÉN OLAYA
+Presidente del Consejo de Ministros
