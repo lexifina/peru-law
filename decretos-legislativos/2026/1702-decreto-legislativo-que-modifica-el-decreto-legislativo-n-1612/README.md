@@ -1,0 +1,6 @@
+# Decreto Legislativo N° 1702, Decreto Legislativo que modifica el Decreto Legislativo N° 1612, Decreto Legislativo que fortalece el Sistema Nacional de Focalización mediante la creación del Organismo Técnico Especializado denominado Organismo de Focalización e Información Social (OFIS) y dicta otras medidas complementarias, a fin de incorporar el padrón nominal de la población menor de seis años como instrumento del OFIS y determinar el alcance del rol de los gobiernos locales y del OFIS para el seguimiento nominal a la primera infancia, desde la gestación y con miras a un seguimiento longitudinal
+
+- Source: Editora Perú, diario oficial El Peruano (Normas Legales), <https://busquedas.elperuano.pe/api/archivo/file/2TVciNl2Kis8vddQGC7BSl/*/2480387-4.PDF>
+- Date: 2026-01-25 (día siguiente de su publicación en el diario oficial El Peruano (2026-01-24): Constitución, art. 109 ("La ley es obligatoria desde el día siguiente de su publicación en el diario oficial, salvo disposición contraria"); su texto prevé además: "entra en vigencia a partir de los noventa (90) días hábiles contados a partir de la publicación del Instrumento normativo al que se refiere la Primera Disposici")
+- Text layer: born-digital
+- Units: 7
