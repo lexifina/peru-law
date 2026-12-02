@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/national/acts",
+ "path": "peru/national/acts",
+ "acts": 63,
+ "future_branch": "futuro",
+ "publisher": "Congreso de la República del Perú",
+ "name": "Peru",
+ "code": "PE",
+ "language": "es",
+ "coverage": "63 acts, 378 dated versions from 1993-12-31 to 2026-08-02",
+ "history": "in-force",
+ "history_from": "1993-12-31",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Congreso de la República del Perú.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
