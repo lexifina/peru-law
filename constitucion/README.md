@@ -238,3 +238,5 @@ CPP · 33 versions, from 1993-12-31 (latest in force: 2026-04-12) · <https://ww
 | Disposición transitoria especial tercera | [dte-03.md](dte-03.md) | 1 | 2009-09-09 |
 | Disposición transitoria especial cuarta | [dte-04.md](dte-04.md) | 1 | 2024-10-16 |
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |
+
+Notas: notes.json reúne las notas (*) de la edición del Congreso (diciembre de 2024): la ley que modificó cada disposición y desde cuándo rige.
