@@ -86,7 +86,7 @@ Cada cambio se atribuye a la ley, el decreto o la sentencia que lo hizo, con una
 
 Véase [`LICENSE`](LICENSE). El Decreto Legislativo 822 (Ley sobre el Derecho de Autor), art. 9, excluye de la protección del derecho de autor los textos oficiales de carácter legislativo, administrativo o judicial. Las aportaciones propias de Lexifina (la ordenación del historial, los mensajes de commit, las tablas y las herramientas) se dedican al dominio público bajo CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 

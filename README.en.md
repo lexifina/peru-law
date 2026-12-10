@@ -86,7 +86,7 @@ Each change is credited to the law, decree or ruling that made it, with an addre
 
 See [`LICENSE`](LICENSE). Decreto Legislativo 822 (Ley sobre el Derecho de Autor), art. 9, excludes official texts of a legislative, administrative or judicial nature from copyright protection. Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are dedicated to the public domain under CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
