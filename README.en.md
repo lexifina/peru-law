@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution of 1993, 9 codes and 53 other laws and decrees, 63 acts in all, with 377 versions that took effect between 31 December 1993 and 2 August 2026; 2 more, made by Ley 32701 and due on 1 January 2027, are on the `futuro` branch. [`data/versions.json`](data/versions.json) lists every act with the day each version took effect; [`data/laws.csv`](data/laws.csv) lists the 361 laws and decrees and the one ruling in the record, with their dates.
 
-Each act is a folder named after it (`constitucion/`, `codigo-penal/`; `ley-productividad-competitividad-laboral/` is the Texto Único Ordenado of Decreto Legislativo 728, the main labour law), with one file per article or provision (`constitucion/art-112.md` is Article 112 of the Constitution, on the presidential term) and a `README.md` listing its provisions and how often each changed.
+Each act is a folder named after it, inside a folder for its kind of norm (`constitucion/`, `codigos/codigo-penal/`, `leyes/ley-general-salud/`; `decretos-supremos/ley-productividad-competitividad-laboral/` is the Texto Único Ordenado of Decreto Legislativo 728, the main labour law, approved by decreto supremo; see [`STRUCTURE.md`](STRUCTURE.md)), with one file per article or provision (`constitucion/art-112.md` is Article 112 of the Constitution, on the presidential term) and a `README.md` listing its provisions and how often each changed.
 
 The text is in Spanish, as the Congreso, the Ministerio de Justicia, Editora Perú and El Peruano print it. An English translation is not part of this record.
 
